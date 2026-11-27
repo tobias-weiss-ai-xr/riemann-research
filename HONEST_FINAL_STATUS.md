@@ -112,3 +112,21 @@ gap (spectral radius on the critical vicinity), everything else mapped.**
 *Open problems tracked in `prethought/open-problems/bridges.yaml`.
 Gap details in `research/GAP_ANALYSIS.md`; solution audit in
 `research/SOLUTION_TO_GAPS.md`.*
+
+---
+
+## 🆕 EXTERNAL DEVELOPMENT: CLAIMED GRH PROOF (NOVEMBER 2026)
+
+On 20 November 2026, Levent Alpöge (Anthropic) announced a Lean 4 formal proof
+of the Riemann Hypothesis and of the Generalized Riemann Hypothesis for Dirichlet
+L-functions, developed with Claude. The Lean and Mathlib communities certified
+the formal proof on 21 November 2026. A readable mathematical write-up is
+pending; mathematical review is ongoing.
+
+This corpus does not reproduce or verify that proof. It records the claim and
+pointers (see `research/GRH_SOLUTION_2026.md` and the papers added to
+`papers.yaml`).
+
+The corpus's own transfer-operator route to RH remains a research program with
+one unproven spectral-radius gap; it is not superseded by the external claim
+until the claim is fully digested and accepted.
