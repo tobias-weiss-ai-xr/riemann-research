@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-26  
-**Corpus:** 5,428 papers across 6 categories
+**Generated:** 2026-11-27  
+**Corpus:** 5,429 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -16,7 +16,7 @@
 | 3 | Machine Learning | 733 |
 | 4 | RH Equivalences & Bridges | 701 |
 | 5 | Dynamical Systems | 260 |
-| 6 | Proof & Formalization | 35 |
+| 6 | Proof & Formalization | 36 |
 
 **Time span:** 1859–2026 (median year 2006)
 **Dominant aspects:** L-Functions & Zeta (1483), Cayley Graphs (1360), GNNs on Cayley Graphs (519)
@@ -32,7 +32,7 @@
 | Spectral Theory | 1522 | 473 | 139 | +240% | 31% | 39.4 |
 | Dynam Systems | 260 | 78 | 26 | +200% | 30% | 6.5 |
 | Equivalences | 701 | 267 | 95 | +181% | 38% | 22.2 |
-| Formalization | 35 | 22 | 0 | — | 63% | 1.8 |
+| Formalization | 36 | 23 | 0 | — | 64% | 1.9 |
 
 ---
 
@@ -41,8 +41,8 @@
 | Cell | Papers |
 |------|--------:|
 | `formalization/l-functions` | 1 |
-| `formalization/lean-riemann` | 3 |
 | `machine-learning/gnn-fullgraph` | 4 |
+| `formalization/lean-riemann` | 4 |
 | `spectral-theory/brandt-pizer` | 4 |
 | `formalization/lean-foundation` | 13 |
 | `dynam-systems/selberg-zeta` | 17 |
@@ -116,13 +116,13 @@
 
 ### Proof & Formalization (`formalization`)
 
-**Corpus size:** 35 papers
+**Corpus size:** 36 papers
 
 **Recent papers:**
 
 - [2026-11] Announcement concerning the Riemann hypothesis — https://alpo.ge/remark.pdf
+- [2026-11] GRH for Dirichlet L-functions, in Lean 4 (shortened proof) — https://github.com/lsernau/grh-lean
 - [2026-10] On the single-family pairing constant for L(s, χ₅): conditional bounds, numerical evidence, and — https://doi.org/10.5281/zenodo.23793084
-- [2026-08] A Weighted Upwind Vector Kinetic Lattice Boltzmann Method For Hyperbolic Conservation Laws — https://arxiv.org/abs/2608.04283
 
 ---
 

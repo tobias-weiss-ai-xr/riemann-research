@@ -37,3 +37,37 @@ Independently, Alessandro Maria Masullo (Stanford) posted a 940-page human-writt
 The Lean proof is machine-checked but its mathematical ideas are still being digested by the community. Clay Millennium Prize recognition requires publication and general acceptance. This corpus does not reproduce or verify the proof; it records the claim and pointers.
 EOF
 echo done
+## Simplification to ~76,000 lines (25–26 November 2026)
+
+Luke Sernau and colleagues at Anthropic, with Claude, published `grh-lean`
+(https://github.com/lsernau/grh-lean) on 25 November 2026, rewriting the
+Alpöge proof into two editions:
+
+- compact edition: about 76,000 lines of Lean across 792 files
+  (about 113,000 lines including comments and blanks)
+- readable edition: about 300,000 lines across 801 files
+  (about 477,000 lines including comments and blanks)
+
+This is roughly a 99.5% (about 224-to-1) reduction from the original
+17.4 million lines. The compact edition builds in 1–2 hours on a 12-core,
+24 GB machine with cached Mathlib, versus about 21 hours on a high-end
+cloud machine for the original.
+
+Method, as described by Sernau:
+
+1. Unroll every definition into one long, flat proof so that steps hidden
+   behind module boundaries become visible together.
+2. Simplify across those boundaries, merging redundant steps.
+3. Re-package (fold back) the result into a structured project.
+4. Replace some sub-arguments entirely with new proofs, for example
+   eliminating the portion depending on the Vandiver conjecture.
+
+Both editions were checked by Lean's kernel and by independent checkers
+(nanoda, con-leche, con-ron, Comparator v4.35.0). Michael Rubinstein
+independently checked the compact edition. The theorem statements are
+identical to those of the original development.
+
+The reduction makes the proof far more auditable (about 76 working days at
+1,000 lines per day instead of about 68 working years), but it does not
+by itself provide a human mathematical understanding; a readable
+mathematical account is still being produced.

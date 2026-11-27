@@ -100,7 +100,7 @@
   {
    "id": "formalization",
    "name": "Proof & Formalization",
-   "count": 35,
+   "count": 36,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -114,18 +114,18 @@
     "2022": 1,
     "2023": 1,
     "2025": 3,
-    "2026": 19
+    "2026": 20
    },
    "momentum": {
     "id": "formalization",
     "name": "Formalization",
-    "total": 35,
-    "recent": 22,
+    "total": 36,
+    "recent": 23,
     "prior": 0,
     "growth_pct": null,
-    "recent_share": 0.629,
-    "papers_per_month": 1.8,
-    "score": 62.9
+    "recent_share": 0.639,
+    "papers_per_month": 1.9,
+    "score": 63.9
    }
   },
   {
@@ -308,7 +308,7 @@
   {
    "id": "lean-riemann",
    "name": "Lean Formalization of RH",
-   "count": 3
+   "count": 4
   },
   {
    "id": "ml-hecke",
@@ -26759,6 +26759,11 @@
   ],
   [
    "2026-11",
+   "formalization",
+   "lean-riemann"
+  ],
+  [
+   "2026-11",
    "machine-learning",
    "gnn-cayley"
   ],
@@ -27578,7 +27583,7 @@
    "recent": 381,
    "total": 551,
    "burst_score": 1.73,
-   "recent_share": 0.1759
+   "recent_share": 0.1758
   },
   {
    "keyword": "autonomous",
@@ -27591,7 +27596,7 @@
    "keyword": "evaluation",
    "recent": 119,
    "total": 193,
-   "burst_score": 1.55,
+   "burst_score": 1.54,
    "recent_share": 0.0549
   },
   {
@@ -27613,7 +27618,7 @@
    "recent": 485,
    "total": 892,
    "burst_score": 1.36,
-   "recent_share": 0.2239
+   "recent_share": 0.2238
   },
   {
    "keyword": "system",
@@ -27634,14 +27639,14 @@
    "recent": 90,
    "total": 188,
    "burst_score": 1.2,
-   "recent_share": 0.0416
+   "recent_share": 0.0415
   },
   {
    "keyword": "learning",
    "recent": 191,
    "total": 402,
    "burst_score": 1.19,
-   "recent_share": 0.0882
+   "recent_share": 0.0881
   },
   {
    "keyword": "real-world",
@@ -27659,10 +27664,10 @@
   },
   {
    "keyword": "method",
-   "recent": 465,
-   "total": 1074,
+   "recent": 466,
+   "total": 1075,
    "burst_score": 1.09,
-   "recent_share": 0.2147
+   "recent_share": 0.215
   },
   {
    "keyword": "novel",

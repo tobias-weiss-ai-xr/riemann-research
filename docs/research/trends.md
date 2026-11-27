@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-11-26  
-**Window:** since 2025-11 — 2166 of 5428 papers
+**Generated:** 2026-11-27  
+**Window:** since 2025-11 — 2167 of 5429 papers
 
 ## 🔥 Keyword Bursts
 
@@ -20,7 +20,7 @@
 | dataset | 97 | 196 | 1.2× |
 | tool | 90 | 188 | 1.2× |
 | real-world | 37 | 78 | 1.2× |
-| method | 465 | 1074 | 1.1× |
+| method | 466 | 1075 | 1.1× |
 | application | 292 | 744 | 1.0× |
 
 ## 📈 Fastest-Growing Cells
@@ -31,8 +31,8 @@
 | `formalization/l-functions` | 1 | 1 | 100% |
 | `formalization/lean-foundation` | 11 | 13 | 85% |
 | `spectral-theory/ramanujan` | 41 | 51 | 80% |
+| `formalization/lean-riemann` | 3 | 4 | 75% |
 | `machine-learning/ml-zeros` | 33 | 47 | 70% |
-| `formalization/lean-riemann` | 2 | 3 | 67% |
 | `equivalences/hilbert-polya` | 105 | 185 | 57% |
 | `number-theory/modular-forms` | 170 | 311 | 55% |
 | `machine-learning/gnn-cayley` | 274 | 519 | 53% |

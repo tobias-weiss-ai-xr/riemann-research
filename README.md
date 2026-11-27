@@ -6694,6 +6694,7 @@ pip install dgraph-io
 ##### 2026
 
 - [2026] **Announcement concerning the Riemann hypothesis** *personal website (alpo.ge)* [[paper](https://alpo.ge/remark.pdf)]
+- [2026] **GRH for Dirichlet L-functions, in Lean 4 (shortened proof)** *GitHub repository (Apache-2.0)* [[paper](https://github.com/lsernau/grh-lean)] [[code](https://github.com/lsernau/grh-lean)] [[project](https://mrubinst.github.io/grh-lean-compact-check/)]
 - [2026] **Graphic Matroid Secretary without the Graph** [[paper](https://arxiv.org/abs/2608.11413)]
 
 ##### 2012
