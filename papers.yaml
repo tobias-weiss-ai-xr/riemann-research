@@ -104709,3 +104709,119 @@ papers:
     from the cited literature. Julio Cesar Santana Valderrama Version 1.0 - September 2026 Preliminary research report - not
     peer reviewed HexaLegendre - Version 1.0 - September 2026 P'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'BZ-RH: A Lean-Verified Conditional Theorem for the Riemann Hypothesis (Hilbert-Pólya Approach)'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24691022
+  category: formalization
+  subcategory: hecke
+  authors:
+  - Ivan Silva
+  abstract: 'A machine-verified conditional theorem for the Riemann Hypothesis, formalized in Lean 4 and independently checked
+    by the nanoda type checker (v0.4.16). The theorem BZ.vonNeumannRH proves Mathlib''s own RiemannHypothesis — the same definition
+    used in the Alpöge formalization (November 2026) — under the hypothesis that every nontrivial zero of the Riemann zeta
+    function satisfies the Hilbert-Pólya correspondence rho = 1/2 + i*lambda for real lambda. Verification (November 30, 2026):-
+    Lean default kernel: accepts- nanoda v0.4.16 (independent Rust kernel): accepts- Comparator: "Your solution is okay!"-
+    Axioms: propext, Quot.sound, Classical.choice only- No sorryAx, no illegal axioms This is a CONDITIONAL theorem, not an
+    unconditional proof of RH. The hypothesis (Hilbert-Pólya correspondence) is not proven; it is one of the deepest open
+    problems in mathematics. The underlying Base-Zero (BZ) operator framework (assumptions A1-A4) is RH-independent, requiring
+    only self-adjointness of the generator, trace-class control of the kernel, and prime-power weight decay with sigma > 1.
+    Computational evidence: 256-bit MPI trace sum verification (38 stable digits), FFT explicit formula check, unitarity test
+    (L-hat = 10^-13 at zero noise). Priority: A public-friendly version was published on September 15, 2025 — 14 months before
+    the Alpöge/Anthropic announcement. Prior record: 5 books, 27 Zenodo publications in the BZ framework, including Navier-Stokes
+    formal verification (DOI: 10.5281/zenodo.22689025). AI Assistance: The BZ framework was conceived and directed by the
+    author. AI systems (OpenAI GPT series, locally deployed models, and Anthropic Claude for Lean formalization) assisted
+    with implementation. The author takes full responsibility. Repository: https://github.com/ivan33609/bz-rh'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: A Lean 4 Formalization of the 1+2 Problem under Dirichlet GRH for N ≥ 4 × 10¹⁸
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24667646
+  category: formalization
+  subcategory: hecke
+  authors:
+  - Zhengwang Luo
+  - Xidan Song
+  - Contributors from Million Youth's Goldbach Organization
+  abstract: 'We formalize in Lean 4 (v4.36.0) with Mathlib a conditional form of Chen''s theorem. Assuming the Generalized
+    Riemann Hypothesis (GRH) for Dirichlet $L$-functions, every even integer $N \ge 4\times10^{18}$ can be written as $N =
+    p + m$ with $p$ prime and $\Omega(m) \le 2$ (Theorem 1.1). The numerical verification of the Goldbach conjecture below
+    $4\times10^{18}$ by Oliveira e Silva, Herzog and Pardi enters as the explicit hypothesis SmallEvenPremise; with it, the
+    same statement holds for every even $N \ge 4$ (Corollary 1.2). The GRH hypothesis and the target statements are checked
+    against Challenge.lean by Iff.rfl. The range $N \ge 4\times10^{18}$ is treated in three parts. On $[4\times10^{18}, 10^{1600}]$
+    we use a switching sieve on $1{,}885$ cells. On $[10^{1600}, 10^{25000}]$ a plain linear sieve suffices, on $551$ coarser
+    cells. Above $10^{25000}$ an asymptotic argument combines a smoothed explicit formula, the Bordignon–Johnston–Starichkova
+    linear sieve and a Selberg $\Lambda^2$ bound with a bilinear dispersion estimate for semiprimes. The explicit prime-number
+    estimates are proved from GRH inside Lean, among them $|\psi(x)-x| \le \frac{199}{5000}\sqrt{x}\log^2 x$ for $x \ge e^{19}$.
+    The prime tables, which cover all $9{,}950{,}345$ odd primes up to $178{,}482{,}300$, are certified by the kernel. Every
+    numerical certificate is checked by the Lean kernel, without floating-point arithmetic, without native_decide and without
+    Lean dependencies beyond Mathlib. The main results depend only on the axioms propext, Classical.choice and Quot.sound.
+    MSC 2020: Primary 11P32; Secondary 11N36, 68V20. Keywords: Chen''s theorem, Goldbach problem, $1+2$ representation, Generalized
+    Riemann Hypothesis, Lean 4, Mathlib, formal verification, linear sieve, Selberg sieve, explicit formulas.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Project HiveMind: A System Design for Decentralized Sparse Mixture-of-Experts Training with DiLoCo-Style Outer Optimization
+    on 8 GB Consumer GPUs'
+  date: 2026-10
+  url: https://doi.org/10.5281/zenodo.23597697
+  category: formalization
+  subcategory: l-functions
+  authors:
+  - Xavier Callens
+  abstract: 'Preprint and evidence bundle of Project HiveMind (Version 4.4.0): a system design for decentralized sparse Mixture-of-Experts
+    training and closed-loop neuro-symbolic weight control on 8 GB consumer GPUs, integrating Decoupled DiLoCo quorum aggregation
+    (Google DeepMind), PA-CGAD staleness gating, FoMoE partial expert replication, DeMo/SparseLoCo 2-bit compression, MuLoCo
+    inner preconditioning, a looped MoE backbone, the biomimetic Bi-Layer Honeybee Agent Mesh (AMCP-Kafka & ABC MoE), multi-division
+    Vision-MoE (V-MoE), live two-host E8/A1 & planetary-scale readiness (PS-01..PS-11), the Reine-Cortex (QueenCortex) zero-gradient
+    NeuroController with Phéromones Royales closed-loop governance, real-life LLM-JEPA / Semantic Tube Prediction (STP) diagnostics
+    and opportunities, and 188 zero-sorry Lean 4 declarations (171 in HiveMindSpec.lean + 14 arbitrary-dimension real-valued
+    theorems in ReineCortexNeuroController.lean + 3 Mathlib RDA theorems). Version 4.4.0 Highlights (Reine-Cortex NeuroController,
+    Phéromones Royales Architecture, Real-Life Multi-Model Vaults & LLM-JEPA Opportunities):1. Four-Tier Eusocial Governance
+    Architecture (La Ruche / Gelée Royale / Phéromones Royales): Unifies La Ruche (8-Alvéole MoE content vault), Les Abeilles
+    Butineuses (volunteer consumer-GPU DiLoCo/QLoRA foragers), Les Abeilles Nourrices (0 MiB GPU VRAM CPU weight-space surgeons
+    running Trophallaxie incremental TIES differencing, associative low-RSS (sB)(AP_0) AlphaEdit prose-nullspace projection,
+    prefix-cached Leave-One-Alvéole-Out causal knockout, and Riemannian Fisher-whitened ker(G_D0) + safe-τ≥1 folded RMSNorm
+    calibration), and La Reine (Reine-Cortex / QueenCortex) enforcing monotone ANSE Operculation (ΔE < 0, D_0 ≤ +1.0%, 10^6
+    Maximum Pain atomic rollback, SingleShotVaultLock) and broadcasting signed QueenPheromoneDirective packets governing anchor
+    freezing, Ghost Sink mitosis, router mode, and normalized Boltzmann/UCB next-round foraging weights p_d.2. Real-Life Multi-Model
+    Results Across 6 Open-Weight Model Families & 10 Locked Holdout Vaults (0 MiB GPU VRAM, 0 Gradient Steps): Resolves Campaign
+    2''s B3 general-prose gate on CrowdGPT-MoE-8x-3B (PILOT1 vault_skip160: -0.554969 nats at E_0=+0.119%, 6.35× deeper than
+    uniform interpolation; 21-way disjoint PILOT6 vault_skip800: -0.535510 nats), rescues discarded Campaign 3 C3 Arm A (PILOT5:
+    -0.159464 nats, 6/6<0% across all splits), rescues failing sequentially chained IBM Granite-3.1-1B 32-expert MoE (+0.17297
+    → -0.008324 nats, ECE -20.59%) and Granite-3.1-3B 40-expert MoE (+0.06116 → -0.01287 nats while cutting host RSS -65.5%
+    from 20.6 to 7.1 GiB), reduces dense Qwen2.5-1.5B ECE by -46.8% at 0.0000995% parameter DOF and Qwen3.5-0.8B 4-gram reasoning
+    loops by -15.4%, and improves live 8-Alvéole La Ruche v2.6.0 (PILOT10: -0.009267 nats, PPL 261.46 → 259.05, ||G_D0 δw||_2
+    = 1.16e-9) while emitting real Phéromones Royales (anchoring code_python/math_reasoning, flagging physics_sim/systems_rust
+    Ghost Sinks, prioritizing formal_lean4 at 25.94%).3. Expanded Lean 4 Formal Verification (188 Zero-sorry Declarations):
+    Expands lean4/HiveMindSpec.lean from 166 to 171 theorems (Season 35 WSP invariants), paired with 14 arbitrary-dimension
+    real-valued theorems and exact obstructions (+2624/4225 > 0 unwhitened Fisher ascent; L=8 > 0 cross-arm graft collapse)
+    in ReineCortexNeuroController.lean (companion monograph DOI 10.5281/zenodo.24542441) plus 3 Mathlib RDA theorems.4. Real-Life
+    LLM-JEPA & STP Diagnostics + Four Falsifiable Reine-Cortex × JEPA Opportunities (J1–J4): Consolidates measured Tesla T4
+    receipts (P1 cosine collapse +0.90 nat prose drift, 600s autoresearch H1–H6 anti-collapse screen restoring safety ≤3.446
+    nat, E-STP-1/1b/2 keeping gate M4 closed, P0 domain deficits led by Python code +3.84 nat and math +2.44 nat) and formulates
+    four falsifiable opportunities: (J1) P_0-nullspace post-JEPA Gelée Royale rescue, (J2) pre-registered E15-J/P2 paired-view
+    docstring↔code and theorem↔Lean 4 proof fine-tuning, (J3) frozen latent JEPA world-model critic E_JEPA inside ANSE Operculation
+    and Phéromones Royales, and (J4) hash-deterministic BOINC JepaSpec replay, JEPA-encoded MoE routing, and Gen-3 D1–D5 research
+    slices.5. First HiveLean-2026 (JEPA-LeanLM) Training Campaign on Tesla T4, 6-Suite Held-Out Benchmark & Public Scientific
+    Formalization Results (Subsection 15.6): Executes 70 harvesting waves (127,076 decontaminated zero-sorry Lean 4 pairs
+    across 15 open corpora: Anthropic FLT, Anthropic/Alpöge Riemann Hypothesis, OpenAI Navier-Stokes/Euler/Math/PrimeGaps,
+    PNT+, Robin1984, PhysLean, TnLean, Atlas-Lean, Lean-SLT, Lean-Quantum, and MechanicaFluidorum) and 14 Tesla T4 training
+    stages (47,963 trained pairs, 113.9 MiB peak VRAM). Across 192 disjoint held-out theorems (6 suites) and 30 Tri-Axial
+    Epistemic Traps, P_0-projected Geodesic STP (J_stp) achieves +0.9165 nats mid-row gain (+0.2024 nats mid-row advantage
+    = 11.4× SFT) and Paired-View LLM-JEPA (J_pairs) achieves 98.44% Recall@5 and RankMe = 75.40 with exact 0.0000 nats general-prose
+    drift and 30/30 (100%) traps rejected (vs. -2.1160 nats prose forgetting on unprojected SFT). Validates Option A (J_pairs
+    fast retrieval, ~31 ms) and Option B (jepa-leanlm:latest raw tactic completion on local Ollama, 0.58–10.66 s) by synthesizing
+    and verifying 10 new zero-sorry Lean 4 theorems across public scientific programs: String Theory K3×T^2 / K3×K3 & O7^-/D7
+    Tadpole cancellation (SocrateAI-Scientific-DualScaleSimulator), Astrophysics K3 Fuzzy Dark Matter & Swampland LVS 2×2
+    Sylvester Hessian trace/mixing stability (SocrateAI-Scientific-Agora-K3-DarkMatter), and 3D Navier-Stokes open-boundary
+    dyadic shell energy-flux cascades (SocrateAI-Scientific-MechanicaFluidorum). Establishes five general community value
+    pillars (V1 sub-ms cross-domain premise retrieval for IDE assistants, V2 zero-elaboration J_stp trajectory critic pruning
+    dead MCTS branches, V3 continual formal-math adaptation with 0.0000 nats forgetting via (sB)(AP_0), V4 universal anti-reward-hacking
+    firewall combining comparator + nanoda_lib + J_stp surprise, and V5 democratized 8–16 GB consumer-GPU proving in La Ruche)
+    and six pre-registered next-generation research directions (HL-1..HL-6: full 250k+ Mathlib4 FP8 HNSW MCP index, JEPA-MCTS
+    with PyPantograph, tri-modal Code↔Spec↔Proof alignment, tactic-AST H-Net dynamic chunking, nocturnal Phéromones Royales
+    proof-mining, and the open 500-theorem HiveSciLean-Bench).6. Version 4.3.0 & Earlier Foundations Retained: Live two-host
+    E8/A1 verification, November 2026 field campaigns (Section 14), E20 & >200-node international launch forecast, Vision-MoE
+    & 18-month roadmap, Bi-Layer Honeybee Agent Mesh, and 47-node WAN swarm validation. The JSON artifacts in this record
+    (including v4.4.0_reine_cortex_neurocontroller_jepa_bundle.zip) are the sole source of every number in the PDF (scripted
+    provenance lock PROV-01..PROV-88 in paper/autoevolve_peer_review_pipeline.py; is_peer_review: false). Source commit: unspecified
+    of the HiveMind repository on GitHub (xaviercallens/HiveMind). DOI is pre-reserved at draft time and printed in the PDF
+    footer.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
