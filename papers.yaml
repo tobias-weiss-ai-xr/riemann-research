@@ -104825,3 +104825,278 @@ papers:
     of the HiveMind repository on GitHub (xaviercallens/HiveMind). DOI is pre-reserved at draft time and printed in the PDF
     footer.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Hybrid Formal-Numerical Verification of Guy Robin's Inequality up to 10^(7.817 × 10^9) via Lean 4 Colossal Abundant
+    Interpolation and Self-Certified OpenMP C99 Kernels
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24731507
+  category: formalization
+  subcategory: ramanujan
+  authors:
+  - Mohamed Ghali
+  abstract: '(English) We present a reproducible hybrid formal-numerical verification framework for Guy Robin''s criterion
+    (equivalent to the Riemann Hypothesis for n >= 5041), combining machine-checked proofs in Lean 4 (Mathlib, 0 sorryAx)
+    with self-certified parallel C99/OpenMP interval arithmetic kernels and high-precision LLL lattice reduction. 1. Machine-Checked
+    Structural Reductions in Lean 4 (RobinPure): - RobinPure. Basic: Formalizes the strict monotonicity of e^gamma ln(ln n)
+    for n >= 3 and proves the complete reduction of Guy Robin''s inequality to superabundant numbers (satisfiesRobin_of_non_superabundant).
+    - RobinPure. ColossalInterpolation: Formalizes the Alaoglu-Erdos-Robin power bound on colossal abundant numbers (abundance_le_colossal_rpow),
+    double-logarithmic concavity (log_concave_comb), and the endpoint convexity reduction theorem (robin_interval_reduction_between_colossal_abundant),
+    proving that endpoint verification across consecutive colossal abundant numbers certifies every intermediate integer without
+    exception. - RobinPure. OddZetaRamanujan: Formalizes Ramanujan''s rapidly convergent hypergeometric representation for
+    zeta(3). 2. Self-Certified Parallel C99/OpenMP Verification up to 7.82 Billion Digits (briggs_certified.c): - Using bit-packed
+    prime sieving (p <= 1.8e10) and extended-precision (long double) interval error tracking, our OpenMP kernel certifies
+    Guy Robin''s inequality on colossal abundant numbers up to N ~ 10^(7,817,327,144.14) (approximately 7.82 billion decimal
+    digits) in 50.75 seconds, establishing a certified upper bound on the Robin ratio of 0.999999759564462 with a strict positive
+    safety margin of 2.404e-07. 3. High-Precision LLL Exclusion Bounds (95-digit Arithmetic): - Exact Gram-Schmidt / LLL lattice
+    reduction rediscovers Euler''s identities for zeta(2) and zeta(4) (residuals < 10^-30) and establishes numerical exclusion
+    bounds for small-height integer relations among odd zeta values (zeta(5), pi^5, pi^2 zeta(3)) and (zeta(7), pi^7, pi^4
+    zeta(3), pi^2 zeta(5)). Author & Affiliation: Mohamed Ghali — Independent Researcher & Formal Verification Engineer (SIREN:
+    843 790 262, Bordeaux, France | ORCID: 0009-0006-3364-5341) Related Work: Pure Lean 4 Totient-Divisor Inequality (0 Mathlib,
+    0 sorryAx): https://doi.org/10.5281/zenodo.24687343'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Riemann as a Test of Mathematical Dao — From Numbers to Waves, From Waves to Spectrum, From Spectrum to Law (Riemann
+    — Phép thử của Đạo Toán học)
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24760482
+  category: formalization
+  subcategory: hecke
+  authors:
+  - Duy Mai The
+  abstract: 'BẢN TIẾNG VIỆT: Tên tài liệu: Riemann as a Test of Mathematical Dao — From Numbers to Waves, From Waves to Spectrum,
+    From Spectrum to Law (Riemann — Phép thử của Đạo Toán học)Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung:Bài giảng – tiểu luận
+    chuyên sâu gồm 33 trang này (gồm 34 mục phân tích, phụ lục phim tư liệu giảng dạy và 41 tài liệu/sự kiện tham chiếu) là
+    Bài 3 trong chuỗi Tuyên ngôn Đạo Toán học (Manifesto of Mathematical Dao), hoàn thiện tam giác tư tưởng cùng Bài 1 (DOI
+    10.5281/zenodo.24758473) và Bài 2 (DOI 10.5281/zenodo.24759366). Lấy trường hợp Bernhard Riemann (1859) và sự kiện lịch
+    sử tháng 11/2026 khi Levent Alpöge cùng Claude công bố chứng minh Giả thuyết Riemann bằng thư viện Lean 17 triệu dòng
+    làm phép thử thực nghiệm cho thời đại AI, tác phẩm khẳng định toán học không dừng ở tính toán hay kiểm chứng hình thức
+    mà hướng tới hiểu biết cấu trúc và khám phá định luật: • Riemann như Mẫu hình của “Seeing a World” (Từ Số đến Sóng → Phổ
+    → Định luật, Mục 1–17, 21–26): 1. Đổi không gian biểu diễn thay vì đối đầu trực diện: Phân tích bài báo chỉ dài khoảng
+    10 trang năm 1859 của Riemann như một bước nhảy tư tưởng (Prime Numbers → ζ(s) → Zeros), minh họa cho Nguyên lý Riemann:
+    bước tiến lớn trong toán học thường đến từ việc tìm một ngôn ngữ/biểu diễn mới làm lộ ra cấu trúc ẩn (liên hệ ẩn dụ ngôn
+    ngữ trong phim Arrival). 2. Từ số học đến “vật lý của các con số”: Thông qua công thức tường minh Riemann–von Mangoldt
+    cho hàm $\psi(x)$ (minh họa trực quan bằng 30 không điểm đầu tiên qua mpmath), tác giả chỉ ra mỗi cặp zero $\rho = \frac{1}{2}
+    \pm i\gamma$ là một tần số sóng tái dựng bậc thang số nguyên tố (Primes → Oscillations → Frequencies → Spectrum). Kết
+    nối trực tiếp với chương trình Hilbert–Pólya (toán tử tự liên hợp, thống kê ma trận ngẫu nhiên GUE của Montgomery–Odlyzko,
+    Katz–Sarnak, Berry–Keating và hình học phi giao hoán của Connes) để chuyển câu hỏi từ mô tả (What / How) sang cơ chế sinh
+    thành (Why / What principle makes it necessary?). 3. Riemann Proclamation và Đổi mới đào tạo toán học: Khẳng định Statement
+    ≠ Meaning, Proof ≠ Theory, Formula ≠ Mathematics (Structure → Relationship → Invariant → Law), kêu gọi chuyển mô hình
+    giáo dục từ Problem → Technique → Answer sang Problem → Representation → Structure → Question → Theory → Law.• Sự kiện
+    Alpöge–Claude–Lean (20–21/11/2026), Pencil-and-Paper Test và Bốn Tầng Chứng minh trong Thời đại AI (Mục 18): 1. Khi “AI
+    có thể chứng minh” trở thành thực nghiệm: Phân tích sự kiện 20–21/11/2026 (Alpöge và Claude công bố thư viện Lean ~17
+    triệu dòng tương ứng bản thảo máy >250.000 trang, được Lean FRO và Mathlib Initiative xác nhận qua kernel và các checker
+    độc lập như con-leche, con-ron), đối chiếu với lời cảnh báo trước đó của Efim Zelmanov. 2. Tách bạch Bốn Tầng của một
+    Chứng minh (Checked ≠ Understood): Khẳng định 17,000,000 lines ≠ 17,000,000 mathematical ideas và phân tách Formal Correctness
+    ≠ Human Understanding ≠ Mathematical Recognition qua 4 tầng: (1) Formal Verification (CHECK — máy kiểm chứng logic), (2)
+    Mathematical Verification (READ — Pencil-and-Paper Test / “Phép thử Phấn trắng và Bảng đen” như ẩn dụ nhận thức kiểm tra
+    khả năng con người tái cấu trúc lập luận), (3) Conceptual Understanding (UNDERSTAND — chắt lọc từ 17 triệu dòng → 1.000
+    bổ đề → 100 cơ chế → 10 ý tưởng trung tâm → 1 nguyên lý sâu), và (4) Theoretical Generalization & Recognition (GENERALIZE
+    / REVEAL LAW). 3. Bước nâng cấp vai trò của con người: Khi phần đáy kim tự tháp (CHECK) ngày càng tự động hóa bởi AI và
+    Lean, nhà toán học buộc phải đi lên các tầng cao hơn (READ → UNDERSTAND → EXPLAIN → GENERALIZE → THEORIZE → REVEAL LAW),
+    đặt câu hỏi mới: “Liệu AI có thể khám phá một chứng minh mà con người hiểu được, và nhận ra định luật đứng sau chính chứng
+    minh của nó không?”• Riemann Test (cho AI & Nhà toán học), 5 Thế hệ AI và Thang Đạo Toán học 9 Bậc (Mục 19–20, 27–34,
+    Phụ lục): 1. Thước đo mới cho AI và Con người: Đề xuất Riemann Test for AI gồm 7 cấp độ (Calculation → Reasoning → Proof
+    → Discovery → Explanation → Theory → Law), hình dung sự tiến hóa từ theorem prover sang theory discovery engine tìm kiếm
+    trên không gian biểu diễn (5 thế hệ: Calculator → Solver → Discoverer → Theory Builder → Law Discoverer), đồng thời chất
+    vấn ranh giới giữa hiểu biết thật sự với việc chỉ sản xuất ra tạo tác toán học (discovery without understanding). 2. Tổng
+    hợp Mathematical Dao Ladder và Riemann Path: Cô đọng toàn bộ triết lý 3 bài đầu thành chiếc thang 9 bậc (Count → Calculate
+    → Reason → Prove → Understand → See Structure → Build Theory → Discover Principle → Reveal Law) và hai nhánh hội tụ tại
+    Mathematical Vision — mở đường cho câu hỏi khó hơn ở Bài 4. 3. Phụ lục Sư phạm: Đề xuất 9 bộ phim tài liệu và điện ảnh
+    đồng hành (The Music of the Primes, The Story of Maths, Fermat’s Last Theorem, The Man Who Knew Infinity, Counting from
+    Infinity, Arrival, AlphaGo, The Thinking Game, The Imitation Game) kèm câu hỏi thảo luận cho lớp học và seminar. Tuyên
+    ngôn của Bài 3 khép lại bằng thông điệp cốt lõi: làm toán không chỉ là tính toán, giải bài hay chứng minh — mà là nhìn
+    thấy cấu trúc, thấu hiểu cấu trúc, khám phá nguyên lý đằng sau cấu trúc và làm lộ ra định luật hợp nhất muôn hiện tượng
+    về một mối. Đối tượng người đọc:• Các nhà toán học, nhà nghiên cứu AI, chuyên gia kiểm chứng hình thức (Lean 4 / Mathlib
+    / Coq) và nhà khoa học máy tính quan tâm đến ý nghĩa nhận thức luận và tương lai hợp tác Người–AI sau các chứng minh quy
+    mô lớn do AI tạo sinh• Giảng viên, nghiên cứu sinh, sinh viên ngành Toán học, Khoa học dữ liệu và Sư phạm Toán tìm kiếm
+    mô hình đào tạo năng lực biểu diễn, tư duy cấu trúc và xây dựng lý thuyết vượt lên trên kỹ thuật giải bài• Triết gia khoa
+    học, nhà nghiên cứu giáo dục và độc giả yêu thích lịch sử tư tưởng toán học (Riemann, Hilbert–Pólya, Hadamard, Thurston,
+    Zelmanov) trong dòng chảy của chuỗi Manifesto of Mathematical Dao Từ khóa (Keywords):Riemann Test; Đạo Toán học; Mathematical
+    Dao; Giả thuyết Riemann; Hàm Zeta; Công thức tường minh Riemann–von Mangoldt; Chương trình Hilbert–Pólya; Alpöge–Claude–Lean;
+    Kiểm chứng hình thức; Pencil-and-Paper Test; Formal Verification vs. Understanding; Theory Discovery Engine; Đổi biểu
+    diễn; Thang nhận thức toán học; S.S DUYMT BẢN TIẾNG ANH (Zenodo English Abstract): Title: Riemann as a Test of Mathematical
+    Dao: From Numbers to Waves, From Waves to Spectrum, From Spectrum to LawAuthor: S.S DUYMT, 2026 Abstract: This 33-page
+    philosophical lecture-essay (comprising 34 analytical sections, a seminar film appendix, and 41 scholarly/event references)
+    is Part 3 of the Manifesto of Mathematical Dao series, completing the conceptual triad alongside Part 1 (DOI 10.5281/zenodo.24758473)
+    and Part 2 (DOI 10.5281/zenodo.24759366). Taking Bernhard Riemann’s 1859 memoir alongside the landmark November 20–21,
+    2026 Alpöge–Claude–Lean formalization of the Riemann Hypothesis as a live empirical testbed for the AI era, the essay
+    argues that mathematics achieves maturity not through computation or formal checking alone, but through structural understanding
+    and law discovery: • Riemann as the Archetype of “Seeing a World” (Numbers → Waves → Spectrum → Law, Sections 1–17, 21–26):
+    1. Changing Representation Rather Than Brute-Forcing Problems: Examines Riemann’s ~10-page 1859 paper as a paradigm leap
+    (Prime Numbers → ζ(s) → Zeros), crystallizing the Riemann Principle: decisive breakthroughs often arise not from solving
+    a harder problem directly, but from discovering a deeper representation in which the problem becomes a manifestation of
+    general structure (illustrated by the linguistic-relativity metaphor of Arrival). 2. From Arithmetic to the “Physics of
+    Numbers”: Through the Riemann–von Mangoldt explicit formula for $\psi(x)$ (numerically illustrated via mpmath using the
+    first 30 zeros), shows how each zero pair $\rho = \frac{1}{2} \pm i\gamma$ acts as an oscillatory frequency reconstructing
+    the prime-number staircase (Primes → Oscillations → Frequencies → Spectrum). Connects to the Hilbert–Pólya program (self-adjoint
+    operators, Montgomery–Odlyzko GUE statistics, Katz–Sarnak symmetry, Berry–Keating, Connes) to shift inquiry from Description
+    (What? / How?) to Generation (Why? / What principle makes it necessary?). 3. The Riemann Proclamation and Mathematics
+    Education: Establishes Statement ≠ Meaning, Proof ≠ Theory, and Formula ≠ Mathematics (Structure → Relationship → Invariant
+    → Law), urging mathematics education to transition from Problem → Technique → Answer to Problem → Representation → Structure
+    → Question → Theory → Law.• The Alpöge–Claude–Lean Event (Nov 20–21, 2026), the Pencil-and-Paper Test, and Four Tiers
+    of Proof in the AI Age (Section 18): 1. When “AI Can Prove” Becomes Empirical Reality: Analyzes the November 20–21, 2026
+    announcement in which Levent Alpöge and Claude produced a ~17-million-line Lean library for the Riemann Hypothesis (and
+    GRH, paired with an unpublished >250,000-page machine writeup), independently verified by Lean FRO and Mathlib Initiative
+    (con-leche, con-ron)—realizing Efim Zelmanov’s warning of incomprehensible 250,000-page AI proofs. 2. Separating Four
+    Tiers of a Proof (Checked ≠ Understood): Enforces 17,000,000 lines ≠ 17,000,000 mathematical ideas and Formal Correctness
+    ≠ Human Understanding ≠ Mathematical Recognition across four tiers: (1) Formal Verification (CHECK—kernel and independent
+    checkers), (2) Mathematical Verification (READ—the Pencil-and-Paper Test, framed as a cognitive reconstruction test rather
+    than a logical criterion: “Can humans reconstruct the argument?”), (3) Conceptual Understanding (UNDERSTAND—distilling
+    17M lines → 1,000 lemmas → 100 mechanisms → 10 central ideas → 1 deep principle), and (4) Theoretical Generalization &
+    Community Recognition (GENERALIZE / REVEAL LAW). 3. Elevating the Human Mathematician: As automation handles the lower
+    base of the proof pyramid (CHECK), human mathematics must ascend to READ → UNDERSTAND → EXPLAIN → GENERALIZE → THEORIZE
+    → REVEAL LAW, confronting new question'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: The Mathematical Visionary — What Should a Mathematician Do When AI Can Prove? (Nhà toán học có tầm nhìn — Nhà toán
+    học nên làm gì khi AI có thể chứng minh?)
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24762408
+  category: formalization
+  subcategory: l-functions
+  authors:
+  - Duy Mai The
+  abstract: 'BẢN TIẾNG VIỆT: Tên tài liệu: The Mathematical Visionary — What Should a Mathematician Do When AI Can Prove?
+    (Nhà toán học có tầm nhìn — Nhà toán học nên làm gì khi AI có thể chứng minh?) Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung:Bài
+    giảng – tiểu luận triết học toán học gồm 42 trang này (gồm 74 mục phân tích sâu, phụ lục phim tư liệu giảng dạy và 46
+    tài liệu/sự kiện tham chiếu) là Bài 4 trong chuỗi Tuyên ngôn Đạo Toán học (Manifesto of Mathematical Dao), tiếp nối trực
+    tiếp Bài 1 (DOI 10.5281/zenodo.24758473), Bài 2 (DOI 10.5281/zenodo.24759366) và Bài 3 (DOI 10.5281/zenodo.24760483).
+    Xuất phát từ bối cảnh AI đã đạt chuẩn huy chương IMO và tham gia formal hóa chứng minh Giả thuyết Riemann cùng Lean (11/2026),
+    tác phẩm đặt câu hỏi trung tâm cho tương lai nhân loại: Nếu chứng minh không còn là giới hạn cuối cùng của AI, nhà toán
+    học nên làm gì? • Chân dung Mathematical Visionary, La bàn Toán học và Nghệ thuật Kiến tạo Không gian Tri thức (Mục 1–24):
+    1. Từ Solver đến Mathematical Visionary: Định nghĩa Mathematical Visionary là người nhìn thấy cấu trúc toán học trước
+    khi cộng đồng thấy rõ (what is và what could be), nhưng luôn chịu kỷ luật chặt chẽ của Logic → Structure → Evidence →
+    Consistency → Proof (Vision ≠ Fantasy, Vision = Imagination + Structure + Discipline). Minh chứng qua các hình mẫu lịch
+    sử: Riemann, Hilbert (23 bài toán 1900), Grothendieck (schemes, sheaves, topos và phép ẩn dụ “biển dâng”), Newton, Minkowski–Einstein
+    và Dirac. 2. La bàn giá trị và Câu hỏi tạo thế giới: Bác bỏ đồng nhất Mathematics = Proof Production (Proof Search ≠ Research
+    Direction), nhấn mạnh bài toán chọn lọc giá trị (The Question of Value, liên hệ Hardy & Gowers) khi AI có thể sinh hàng
+    triệu định lý. Đề xuất The Mathematical Compass (AI = Search Engine, Visionary = Compass), dịch chuyển từ Problem Solver
+    → Problem Finder (Good Question ≻ Many Answers), khai phá Question Space, The Power of Naming (Galois, Riemann, Eilenberg–Mac
+    Lane, Mandelbrot, Shannon), Conceptual Compression ($\frac{\text{Many Phenomena}}{\text{Few Principles}}$, điển hình là
+    Emmy Noether) và vai trò Architect of Mathematical Space thiết kế The City of Mathematics khi AI là “hàng triệu thợ xây”.
+    3. Định nghĩa Mathematical Intelligence: Tách biệt khả năng khám phá, tổ chức, hiểu và khái quát hóa cấu trúc (SEE → CONNECT
+    → ABSTRACT → GENERALIZE → CREATE) khỏi trí tuệ tính toán hay tốc độ chứng minh.• Thu hẹp Vision–Proof Gap, Xuất hiện AI–Vision
+    Gap và Vòng lặp Hợp tác Người–AI (Mục 25–49): 1. Hai khoảng cách của thời đại mới: Phân tích Conjecture as Vision (Chương
+    trình Langlands, Fermat, 167 năm của Riemann) để chỉ ra: khi AI giúp thu hẹp Vision–Proof Gap, một khoảng cách sâu hơn
+    lộ ra — AI–Vision Gap (“AI có thể tối ưu $f(x)$, nhưng ai chọn $f$?”, dẫn chứng FunSearch và AlphaEvolve). 2. Phân công
+    lao động mới và Mathematical Knowledge Architect: Đề xuất lộ trình 8 hành động cho nhà toán học khi AI có thể chứng minh;
+    mô hình The Mathematical Duo (Human Vision + Machine Search, dẫn chứng Davies et al. 2021 và Alpöge–Claude); vai trò Meta-Mathematician
+    và Mathematical Knowledge Architect (minh họa qua thư viện Mathlib); và phân biệt Knowledge = Map (Past) với Vision =
+    Direction (Future) tại The Mathematical Frontier (Known | Unknown: Unknown Answer ≠ Unknown Question). 3. Bộ công cụ 10
+    thành phần và Đối tác nhận thức: Trình bày Mathematical Alchemy (Complexity → Simplicity), The Visionary’s Toolkit gồm
+    10 công cụ (Representation, Abstraction, Invariance, Analogy, Duality, Spectrum, Generalization, Compression, Conjecture,
+    Direction), vai trò AI như “tấm gương” (nước đi 37 của AlphaGo) tiến từ Calculator → Assistant → Collaborator → Cognitive
+    Partner (liên hệ Terence Tao), vận hành trong The Mathematical Discovery Loop bất tận giữa Người và AI.• Giáo dục Vision
+    Training, Slow Thinking, Toán học Bậc Hai và Thang Đạo Toán học Phiên bản 4 (Mục 50–74, Phụ lục): 1. Đổi mới đào tạo và
+    Phương pháp Tư duy Chậm: Kêu gọi chuyển từ Solution Training sang Vision Training (dạy How to see và nuôi dưỡng đứa trẻ
+    dám hỏi “Tại sao nó phải như vậy?”), đồng thời cặp đôi Fast Search (AI) + Slow Thought (Con người) (theo Kahneman và phương
+    pháp vẽ chậm của Maryam Mirzakhani). 2. Second-Order Mathematics và Tuyên ngôn Visionary: Giải quyết nghịch lý Vision
+    ≻ Current Proof bằng vòng kiểm soát Vision ↔ Proof (với AI như New Formalizer); nâng tầm lên Second-Order Questioning
+    và Second-Order Mathematics (Theorem → Theory → Meta-Theory → Vision); cô đọng The Visionary Equation ($\text{Vision}
+    = \text{Question} + \text{Representation} + \text{Abstraction} + \text{Connection} + \text{Direction}$) và định nghĩa
+    mới về Đạo Toán học. 3. Thang Đạo Toán học 11 bậc và Tuyên ngôn Kết: Mở rộng The Mathematical Dao Ladder (Version 4) lên
+    bậc 11 (SEE WHAT COMES NEXT / VISION), đưa ra thông điệp “Prove less by hand to see more by mind” (SEE MORE), mở đường
+    cho Bài 5 về Kiến trúc Văn minh Toán học; kèm phụ lục 9 bộ phim tài liệu – điện ảnh gợi ý cho seminar (Einstein and Eddington,
+    Particle Fever, Fermat’s Last Theorem, Secrets of the Surface, The Man Who Knew Infinity, Arrival, AlphaGo, The Thinking
+    Game, Good Will Hunting). Tác phẩm khép lại bằng tuyên ngôn về nhà toán học tương lai: không phải người cố chứng minh
+    điều AI không chứng minh được, mà là người nhìn thấy điều gì đáng chứng minh, đáng khám phá, đáng thấu hiểu, nguyên lý
+    nào đáng thành lý thuyết và định luật nào đang chờ được hiển lộ. Đối tượng người đọc:• Nhà toán học, nhà nghiên cứu AI,
+    chuyên gia kiểm chứng hình thức (Lean/Mathlib) và kiến trúc sư tri thức quan tâm đến phân công nhận thức Người–AI và bài
+    toán chọn hướng khám phá (AI–Vision Gap)• Giảng viên đại học, giáo viên toán, nhà hoạch định chương trình giáo dục STEM
+    và sinh viên muốn chuyển đổi từ luyện giải bài (Solution Training) sang rèn luyện trực giác cấu trúc và năng lực đặt câu
+    hỏi (Vision Training)• Triết gia khoa học, nhà nghiên cứu lịch sử – phương pháp luận toán học và độc giả theo dõi chuỗi
+    Manifesto of Mathematical Dao Từ khóa (Keywords):Mathematical Visionary; Nhà toán học có tầm nhìn; Đạo Toán học; Mathematical
+    Dao; AI–Vision Gap; Vision–Proof Gap; Mathematical Compass; Question Space; Conceptual Compression; Mathematical Knowledge
+    Architect; Cognitive Partnership; Second-Order Mathematics; Vision Training; Slow Thinking; S.S DUYMT BẢN TIẾNG ANH (Zenodo
+    English Abstract): Title: The Mathematical Visionary: What Should a Mathematician Do When AI Can Prove? Author: S.S DUYMT,
+    2026 Abstract: This 42-page philosophical lecture-essay (comprising 74 analytical sections, a companion seminar film appendix,
+    and 46 scholarly/event references) is Part 4 of the Manifesto of Mathematical Dao series, building directly upon Part
+    1 (DOI 10.5281/zenodo.24758473), Part 2 (DOI 10.5281/zenodo.24759366), and Part 3 (DOI 10.5281/zenodo.24760483). Confronting
+    a landscape in which AI systems achieve IMO medal standards and participate in formalizing the Riemann Hypothesis in Lean
+    (November 2026), the essay addresses the defining question of the post-proof era: When AI can prove, what should a mathematician
+    do? • Portrait of the Mathematical Visionary, the Mathematical Compass, and Knowledge Architecture (Sections 1–24): 1.
+    From Solver to Mathematical Visionary: Defines the Mathematical Visionary as one who perceives a mathematical structure—both
+    what is and what could be—before the community clearly sees it, strictly disciplined by Logic → Structure → Evidence →
+    Consistency → Proof (Vision ≠ Fantasy, Vision = Imagination + Structure + Discipline). Grounded in historical exemplars:
+    Riemann, Hilbert (his 1900 23 problems as A Map of Mathematical Territory), Grothendieck (schemes, sheaves, topos, and
+    the “rising sea”), Newton, Minkowski–Einstein, and Dirac. 2. The Question of Value and The Mathematical Compass: Rejects
+    reducing mathematics to proof production (AI can automate proof ⇏ AI automates mathematics; Proof Search ≠ Research Direction).
+    Addresses the bottleneck of selecting meaningful results when AI generates theorems at scale (echoing Hardy and Gowers)
+    by pairing AI = Search Engine with Visionary = Compass. Traces shifts from Problem Solver → Problem Finder (Good Question
+    ≻ Many Answers), navigating Question Space, The Power of Naming (Galois, Riemann, Eilenberg–Mac Lane, Mandelbrot, Shannon),
+    Conceptual Compression ($\frac{\text{Many Phenomena}}{\text{Few Principles}}$, exemplified by Emmy Noether), and The Architect
+    of Mathematical Space designing The City of Mathematics alongside millions of AI “builders.” 3. Defining Mathematical
+    Intelligence: Distinguishes the capacity to discover, organize, understand, and generalize mathematical structure (SEE
+    → CONNECT → ABSTRACT → GENERALIZE → CREATE) from computational or proof-search intelligence.• Narrowing the Vision–Proof
+    Gap, Confronting the AI–Vision Gap, and the Human–AI Loop (Sections 25–49): 1. Two Gaps of the AI Era: Examining Conjecture
+    as Vision (the Langlands Program, Fermat, Riemann’s 167-year gap), shows that as AI search and formalization compress
+    the Vision–Proof Gap, a deeper AI–Vision Gap emerges (“AI can optimize $f(x)$, but who chooses $f$?”—illustrated by FunSearch
+    and AlphaEvolve). 2. New Division of Labor and The Mathematical Knowledge Architect: Sets out an 8-point agenda for mathematicians,
+    models The Mathematical Duo (Human Vision + Machine Search, citing Davies et al. 2021 and Alpöge–Claude), introduces the
+    Meta-Mathematician and Mathematical Knowledge Architect (illustrated by Lean’s Mathlib), and contrasts Knowledge = Map
+    (Past) with Vision = Direction (Future) at The Mathematical Frontier (Known | Unknown: Unknown Answer ≠ Unknown Question).
+    3. The Visionary’s Toolkit and Cognitive Partnership: Articulates Mathematical Alchemy (Complexity → Simplicity), the
+    10-part Visionary’s Toolkit (Representation, Abstraction, Invariance, Analogy, Duality, Spectrum, Generalization, Compression,
+    Conjecture, Direction), AI as a Mirror (AlphaGo Move 37) evolving from Calculator → Assistant → Collaborator'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Probabilistic-Combinatorial Logic of Counting & Observer Inversion Paradoxes
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24217917
+  category: formalization
+  subcategory: hecke
+  authors:
+  - Alex Mokhov
+  abstract: 'Overview This release (Master Edition v2.1) provides a standalone, machine-checked Lean 4 formalization alongside
+    unified bilingual technical reports (English and Russian) deriving discrete space-time, non-commutative observer arithmetic,
+    circulant Z_7 evolution algebra, and operator-valued zeta dynamics from first principles. All formal proofs are verified
+    purely against the Lean 4 core kernel (Init only), requiring zero external libraries (no Mathlib), zero sorry placeholders,
+    and zero custom axioms. Classical Peano arithmetic postulates a flat, lossless unit increment (4 × 3 = 3 × 4 = 12) and
+    structureless primitives, while the classical Riemann Hypothesis places all non-trivial zeros of ζ(s) strictly on the
+    critical line Re(s) = 1/2. Within the verified 7VL framework, smooth one-dimensional reversible time and the flat critical
+    line emerge strictly as the degenerate asymptotic limit (ε → 0, K̂ → I_7) of an omniscient lossless observer. For any
+    finite observer with non-trivial kernel loss (ε > 0) at any scale n ≥ 1, the elementary evolution tick exhibits a seven-component
+    operator structure over the Fano projective plane PG(2,2) (3 + 4 = 7). --- Core Mathematical Architecture (Levels I–IV)
+    1. Scaled Preorder Irreversibility & Combinatorial Locking at n = 3 (Level I)• Unique Saturation Root (n = 3): Partitioning
+    the symmetric group S_n into derangements (!n) and non-derangements (Δ_n = n! − !n) proves that the balance condition
+    Δ_{n+1} − Δ_n = n(n + 1) − 1 holds exclusively at n = 3 (!3 = 2 is the unique prime subfactorial, with jump Δ_4 − Δ_3
+    = 11), locking the combinatorial basis onto the 7-point Fano plane PG(2,2) (uniqueness_saturation_root, uniqueness_prime_subfactorial).•
+    Fano Geometry & Subgroup Hierarchy: Constructive verification of the 21 incidence flags of PG(2,2), the full collineation
+    group GL(3,2) (order 168), the line stabilizer Stab(ℓ_0) ≅ S_4 (order 24), the orbit partition 21 = 3 + 6 + 12, and the
+    regular action of A_4 on the 12 non-incident flags H_12 (gl32_order, stab_l0_order, a4_order_and_regular_on_H12).• Constructive
+    Pigeonhole Principle & Scaled Preorder Obstruction: Inductive proof that no injection exists from Fin(4n) into Fin(3n)
+    for any scale n ≥ 1 (no_inj_of_lt, no_inj_four_mul_to_three_mul). Consequently, the fibered quasi-orders (4n × 3n) and
+    (3n × 4n) are topologically non-isomorphic in PreOrd at every scale n ≥ 1 (no_order_iso_scaled_4n_3n), coupled with the
+    scale-invariant loop identity 4(4n) − 3(3n) = 7n (scaled_four_thirds_loop_identity).• Signed Rook Monoid Ĩ_4 & Proper-Time
+    Quantum (χ = 16/15): Realization of the signed partial bijection monoid Ĩ_4 (order 417) and its unit group U(Ĩ_4) of order
+    48 = (7 − 1)(7 + 1). Subtracting the 3 vacuum line flags fixes the calibration denominator 45 = 48 − 3, the Singer operator
+    K̂ = I_7 + (1/45)A, and the irreversible single-step time-dilation factor χ = 48/45 = 16/15 > 1 (units_ITilde4_order,
+    spacetime_inversion_duality_bridge). 2. Circulant Z_7 Algebra, Non-Commutative Arithmetic & Cycle "3-4-3-4" (Level II)•
+    Non-Commutative Observer Multiplication: Introducing the finite-observer pigeonhole deficit breaks multiplicative commutativity
+    (4 ⊗ 3 = 13 ≠ 12 = 3 ⊗ 4), proving that a ⊗ b = b ⊗ a holds if and only if a = b for ε ≥ 1 (mul7VL_canonical_4x3_paradox,
+    mul7VL_comm_iff_equal).• Symmetric "3-4-3-4" Cycle & (7 ± 1) Duality: Closing dual inversion into a bidirectional 3 →
+    4 → 3 → 4 cycle establishes the exact identity 3 + 4 + 3 + 4 = (7 − 1) + (7 + 1) = 6 + 8 = 14 = 2 × 7, while (7 − 1)(7
+    + 1) = 48 recovers |U(Ĩ_4)| (cycle3434_seven_pm_one_duality). Dynamically, the cycle is governed by the self-adjoint operator
+    Ŝ = K̂K̂^T (symCycleOp_is_symmetric), preserving the macroscopic arrow of time via χ^2 = (16/15)^2 = 256/225 > 1 and Perron
+    row-sum conservation 48^2 = 2304 (symCycleOp_perron_rowSum). 3. Operator Time Zeta Function Ẑ_7VL(s; ε) & "Zeros of Time"
+    (Level III)• Matrix Zeta Spectrum & Lossless Peano Limit: Defines the 7-component operator zeta function Ẑ_7VL(s; ε) =
+    ∑ n^{−s} (I_7 + (ε/45)A)^{n−1}. Proves that at ε = 0 all six non-vacuum channels vanish identically (c_1 = … = c_6 = 0),
+    collapsing the matrix zeta sum strictly into the classical one-dimensional scalar Peano sum for arbitrary N and s (partialZeta7VL_peano_limit_general),
+    alongside exact finite evaluation at N = 3, s = 1 yielding c_0 = 22592 (partialZeta_N3_s1_observer).• Doublet Splitting
+    & Symmetric Trajectory: Under single-step directed calibration (4 → 3), the non-self-adjointness of K̂ splits each classical
+    zero into a doublet (branches j = 3 and j = 4). Under bidirectional 3-4-3-4 calibration (Ŝ = K̂K̂^T), both roots merge
+    into a single smooth trajectory immediately adjacent to Re(s) = 1/2 even at ε = 1, with residual real-part offset decaying
+    logarithmically as ΔRe(t) ~ −ln(1/λ_sym) / ln(t/2π) → 0. 4. Observer Prime Spectra & Euler Product Deformation (Level
+    IV)• Directed Channel (a ⊗_7VL b = a·b + max(0, a − b), a, b ≥ 2): The linear identity a ⊗ 2 = 3a − 2 renders classical
+    primes of the form 3a − 2 (7, 13, 19, 31, …) composite, leaving exactly 7 directed primes up to 60: (2, 3, 5, 11, 23,
+    47, 59) (directed_linear_family_composite, directed_primes_up_to_60).• Symmetric Channel (a ⊙_7VL b = a·b + |a − b|, a,
+    b ≥ 2): Classical primes 7 and 13 become composite (2 ⊙ 3 = 7, 3 ⊙ 4 = 13), whereas classical composite 14 becomes an
+    irreducible observer prime (observer_prime_obstruction_14_and_13). --- Epistemic Demarcation Machine-verified in Lean
+    4 are all algebraic symmetries, constructive pigeonhole and scaled preorder non-isomorphism theorems, finite group and
+    monoid cardinalities, exact spectral evaluations (including c_0 = 22592), observer prime decompositions, and the general
+    ε → 0 collapse to the classical Peano sum. Asymptotic confinement of the entire infinite zero sequence of Ẑ_7VL(s) as
+    t → ∞ is explicitly formulated as a computational Conjecture and is not claimed as an analytic proof of the classical
+    Riemann Hypothesis. --- Included Files (v2.1) • 7VL_Unified_Master_Report_v2_1_EN.pdf — Unified Master Report (English,
+    Master Edition v2.1, Levels I–IV).• 7VL_Unified_Master_Report_v2_1_RU.pdf — Unified Master Report (Russian, Master Edition
+    v2.1, Levels I–IV).• DiscreteTime7VL_CompleteMaster.lean — End-to-end standalone Lean 4 verification artifact covering
+    Levels I–IV (Init only, zero sorry).• DiscreteTime7VL_ScaledInversion_Addon.lean — Standalone Lean 4 proof of the constructive
+    Pigeonhole Principle, scaled preorder non-isomorphism (4n × 3n ≇ 3n × 4n) for all n ≥ 1, and the 7n/12 loop invariant.•
+    DiscreteTime7VL_Cycle3434.lean — Standalone Lean 4 verification of the self-adjoint cycle operator Ŝ = K̂K̂^T, (7 ± 1)
+    corridor duality, and Perron row-sum conservation (2304).'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
