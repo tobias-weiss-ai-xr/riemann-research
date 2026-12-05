@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-27  
-**Corpus:** 5,429 papers across 6 categories
+**Generated:** 2026-12-05  
+**Corpus:** 5,622 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,15 +11,15 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Number Theory | 2177 |
-| 2 | Spectral Theory & Graphs | 1522 |
-| 3 | Machine Learning | 733 |
-| 4 | RH Equivalences & Bridges | 701 |
+| 1 | Number Theory | 2269 |
+| 2 | Spectral Theory & Graphs | 1549 |
+| 3 | RH Equivalences & Bridges | 739 |
+| 4 | Machine Learning | 735 |
 | 5 | Dynamical Systems | 260 |
-| 6 | Proof & Formalization | 36 |
+| 6 | Proof & Formalization | 70 |
 
 **Time span:** 1859–2026 (median year 2006)
-**Dominant aspects:** L-Functions & Zeta (1483), Cayley Graphs (1360), GNNs on Cayley Graphs (519)
+**Dominant aspects:** L-Functions & Zeta (1563), Cayley Graphs (1382), GNNs on Cayley Graphs (521)
 
 ---
 
@@ -27,12 +27,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Machine Learning | 733 | 358 | 34 | +953% | 49% | 29.8 |
-| Number Theory | 2177 | 968 | 222 | +336% | 44% | 80.7 |
-| Spectral Theory | 1522 | 473 | 139 | +240% | 31% | 39.4 |
-| Dynam Systems | 260 | 78 | 26 | +200% | 30% | 6.5 |
-| Equivalences | 701 | 267 | 95 | +181% | 38% | 22.2 |
-| Formalization | 36 | 23 | 0 | — | 64% | 1.9 |
+| Formalization | 70 | 55 | 2 | +2650% | 79% | 4.6 |
+| Machine Learning | 735 | 357 | 36 | +892% | 49% | 29.8 |
+| Number Theory | 2269 | 1032 | 231 | +347% | 46% | 86.0 |
+| Spectral Theory | 1549 | 486 | 133 | +265% | 31% | 40.5 |
+| Equivalences | 739 | 297 | 97 | +206% | 40% | 24.8 |
+| Dynam Systems | 260 | 77 | 26 | +196% | 30% | 6.4 |
 
 ---
 
@@ -40,14 +40,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `formalization/l-functions` | 1 |
+| `formalization/spectral-gaps` | 1 |
+| `number-theory/spectral-gaps` | 1 |
+| `formalization/ramanujan` | 3 |
 | `machine-learning/gnn-fullgraph` | 4 |
 | `formalization/lean-riemann` | 4 |
 | `spectral-theory/brandt-pizer` | 4 |
+| `formalization/l-functions` | 11 |
 | `formalization/lean-foundation` | 13 |
-| `dynam-systems/selberg-zeta` | 17 |
-| `formalization/verification` | 18 |
-| `machine-learning/ml-zeros` | 47 |
 
 ---
 
@@ -56,49 +56,49 @@
 
 ### Number Theory (`number-theory`)
 
-**Corpus size:** 2177 papers
+**Corpus size:** 2269 papers
 
 **Recent papers:**
 
-- [2026-11] A Fully Polynomial Approximation Algorithm for the Sherrington-Kirkpatrick Model — https://arxiv.org/abs/2611.05446
-- [2026-11] A secondary term in the first moment of primitive cubic Dirichlet L-functions — https://arxiv.org/abs/2611.01451
-- [2026-11] Almost primes in short intervals and averages of long Dirichlet polynomial approximations to (ζ — https://arxiv.org/abs/2611.05000
+- [2026-12] The Riemann Hypothesis for humans — https://arxiv.org/abs/2612.03144
+- [2026-12] Explicit estimates for primes in arithmetic progressions in short intervals under GRH — https://arxiv.org/abs/2612.01218
+- [2026-12] Leading Digits of Primes: Closed Forms to All Orders, Divergence and the Riemann Hypothesis — https://arxiv.org/abs/2612.00674
 
 ---
 
 ### Spectral Theory & Graphs (`spectral-theory`)
 
-**Corpus size:** 1522 papers
+**Corpus size:** 1549 papers
 
 **Recent papers:**
 
+- [2026-12] An Upper Bound for the Codegree Graph, and Triangle-Free Codegree Graphs — https://arxiv.org/abs/2612.02667
 - [2026-11] The Isomorphism Problem for Cayley Graphs on Monogenic Semigroups — https://arxiv.org/abs/2611.13417
 - [2026-11] Full-Rank Constructions of Explicit Lossless Expanders and Good Small-Set qLTCs — https://arxiv.org/abs/2611.02963
-- [2026-11] Odd-ordered Cayley graphs satisfy Erdős--Gyárfás — https://arxiv.org/abs/2611.05060
-
----
-
-### Machine Learning (`machine-learning`)
-
-**Corpus size:** 733 papers
-
-**Recent papers:**
-
-- [2026-11] Good Views Are Not Enough: Global Counterexamples for Gaussian-Regularized JEPAs — https://arxiv.org/abs/2611.12137
-- [2026-11] Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypothesis Vacuous — https://arxiv.org/abs/2611.16182
-- [2026-10] Dimension-Free Decentralized Nonsmooth Nonconvex Stochastic Optimization — https://arxiv.org/abs/2610.05789
 
 ---
 
 ### RH Equivalences & Bridges (`equivalences`)
 
-**Corpus size:** 701 papers
+**Corpus size:** 739 papers
 
 **Recent papers:**
 
-- [2026-11] An Elementary Proof of the Binary Goldbach Conjecture — https://arxiv.org/abs/2611.09007
-- [2026-11] Anticyclotomic Iwasawa theory at potentially ordinary primes — https://arxiv.org/abs/2611.03195
-- [2026-11] Arithmetic theta products and doubling at arbitrary level — https://arxiv.org/abs/2611.08243
+- [2026-12] Kudla--Rapoport conjecture for the product of Drinfeld spaces — https://arxiv.org/abs/2612.03101
+- [2026-12] Computation of global fundamental classes — https://arxiv.org/abs/2612.05109
+- [2026-12] Improved sieve for the finite range of the 1+2 Goldbach problem — https://arxiv.org/abs/2612.02559
+
+---
+
+### Machine Learning (`machine-learning`)
+
+**Corpus size:** 735 papers
+
+**Recent papers:**
+
+- [2026-12] Grab, Drop, Glue: Formalizing Deep Learning's Data Flows — https://arxiv.org/abs/2612.04311
+- [2026-11] Good Views Are Not Enough: Global Counterexamples for Gaussian-Regularized JEPAs — https://arxiv.org/abs/2611.12137
+- [2026-11] Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypothesis Vacuous — https://arxiv.org/abs/2611.16182
 
 ---
 
@@ -116,13 +116,13 @@
 
 ### Proof & Formalization (`formalization`)
 
-**Corpus size:** 36 papers
+**Corpus size:** 70 papers
 
 **Recent papers:**
 
-- [2026-11] Announcement concerning the Riemann hypothesis — https://alpo.ge/remark.pdf
-- [2026-11] GRH for Dirichlet L-functions, in Lean 4 (shortened proof) — https://github.com/lsernau/grh-lean
-- [2026-10] On the single-family pairing constant for L(s, χ₅): conditional bounds, numerical evidence, and — https://doi.org/10.5281/zenodo.23793084
+- [2026-12] Hybrid Formal-Numerical Verification of Guy Robin's Inequality up to 10^(7.817 × 10^9) via Lean — https://doi.org/10.5281/zenodo.24731507
+- [2026-12] Riemann as a Test of Mathematical Dao — From Numbers to Waves, From Waves to Spectrum, From Spe — https://doi.org/10.5281/zenodo.24760482
+- [2026-12] The Mathematical Visionary — What Should a Mathematician Do When AI Can Prove? (Nhà toán học có — https://doi.org/10.5281/zenodo.24762408
 
 ---
 

@@ -265,6 +265,7 @@ pip install dgraph-io
   - [Ramanujan Property](#ramanujan-property)
   - [Brandt & Pizer Matrices](#brandt-&-pizer-matrices)
 - [📚 Number Theory](#number-theory)
+  - [Spectral Gaps](#spectral-gaps)
   - [Hecke Operators](#hecke-operators)
   - [L-Functions & Zeta](#l-functions-&-zeta)
   - [Modular Forms](#modular-forms)
@@ -282,6 +283,9 @@ pip install dgraph-io
   - [Weil Criterion](#weil-criterion)
   - [Granville / Goldbach-Bridge](#granville-/-goldbach-bridge)
 - [📚 Proof & Formalization](#proof-&-formalization)
+  - [Spectral Gaps](#spectral-gaps)
+  - [Ramanujan Property](#ramanujan-property)
+  - [Hecke Operators](#hecke-operators)
   - [L-Functions & Zeta](#l-functions-&-zeta)
   - [Lean & Mathlib](#lean-&-mathlib)
   - [Lean Formalization of RH](#lean-formalization-of-rh)
@@ -293,6 +297,7 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **An Upper Bound for the Codegree Graph, and Triangle-Free Codegree Graphs** [[paper](https://arxiv.org/abs/2612.02667)]
 - [2026] **The Isomorphism Problem for Cayley Graphs on Monogenic Semigroups** [[paper](https://arxiv.org/abs/2611.13417)]
 - [2026] **Full-Rank Constructions of Explicit Lossless Expanders and Good Small-Set qLTCs** [[paper](https://arxiv.org/abs/2611.02963)]
 - [2026] **Odd-ordered Cayley graphs satisfy Erdős--Gyárfás** [[paper](https://arxiv.org/abs/2611.05060)]
@@ -304,6 +309,15 @@ pip install dgraph-io
 - [2026] **On the number of tiles in [n]^d** [[paper](https://arxiv.org/abs/2611.05321)]
 - [2026] **Distinguishing invariants of Cayley Graphs, Hamming graphs, and wreath product actions** [[paper](https://arxiv.org/abs/2611.07497)]
 - [2026] **Hamilton cycles in bicirculants with non-coprime connection sets** [[paper](https://arxiv.org/abs/2611.05531)]
+- [2026] **Rigidity in the Lichnerowicz inequality for word-length semigroups** [[paper](https://arxiv.org/abs/2611.27204)]
+- [2026] **Random Walks on Vertex-Transitive Graphs with Moderate Growth** [[paper](https://arxiv.org/abs/2611.41534)]
+- [2026] **Regular subgroups of wreath products and Cayley Cartesian products** [[paper](https://arxiv.org/abs/2611.21555)]
+- [2026] **Sparse Additive Spanners and the Cost Spectra of Group Actions** [[paper](https://arxiv.org/abs/2611.32607)]
+- [2026] **Normal edge-transitive bi-Cayley graphs of prime valency over nonabelian simple groups** [[paper](https://arxiv.org/abs/2611.31759)]
+- [2026] **Quadratic unitary Cayley graphs over finite commutative rings** [[paper](https://arxiv.org/abs/2611.28672)]
+- [2026] **Cayley Regression for Finite Groups with a Cyclic Subgroup of Index Two** [[paper](https://arxiv.org/abs/2611.28659)]
+- [2026] **Almost all vertex-transitive graphs and digraphs are Cayley** [[paper](https://arxiv.org/abs/2611.23641)]
+- [2026] **On Q-Polynomial Graphs and Entrywise Closure of Their Adjacency Algebras** [[paper](https://arxiv.org/abs/2611.35480)]
 - [2026] **Cayley graph diameters for fixed cycle types are eventually quasipolynomial** [[paper](https://arxiv.org/abs/2610.08385)]
 - [2026] **Coloring Monomial Cayley Graphs: The One-Parameter Case** [[paper](https://arxiv.org/abs/2610.09474)]
 - [2026] **Watkins's conjecture holds for all infinite groups** [[paper](https://arxiv.org/abs/2610.01049)]
@@ -326,6 +340,16 @@ pip install dgraph-io
 - [2026] **The achromatic number of Paley graphs, Peisert graphs, and related Cayley graphs** [[paper](https://arxiv.org/abs/2610.27510)]
 - [2026] **Additive energy and Fourier complexity of graphs** [[paper](https://arxiv.org/abs/2610.31807)]
 - [2026] **On subgroup perfect codes and regular sets in generalized Cayley graphs** [[paper](https://arxiv.org/abs/2611.00893)]
+- [2026] **A complete classification of perfect state transfer in Grover walks on abelian Cayley graphs** [[paper](https://arxiv.org/abs/2610.21946)]
+- [2026] **Cayley graphs of abelian groups, circular colorings and discrete fundamental groups** [[paper](https://arxiv.org/abs/2610.21940)]
+- [2026] **Subgroup Perfect Codes in Bi-Cayley Graphs** [[paper](https://arxiv.org/abs/2610.16235)]
+- [2026] **Toward Maximizing Algebraic Connectivity via Density-Dependent Backbone Construction and Reinforcement Learning Completion** [[paper](https://arxiv.org/abs/2610.12697)]
+- [2026] **Minor exclusion and planar rigidity** [[paper](https://arxiv.org/abs/2610.12576)]
+- [2026] **D^L, D^Q Spectrum and Eigenvalue-free Interval of Cayley Graphs over Finite Nilpotent Groups** [[paper](https://arxiv.org/abs/2610.13429)]
+- [2026] **Invariant factors from products of cyclotomic polynomials, with applications** [[paper](https://arxiv.org/abs/2610.19205)]
+- [2026] **Conformal dimension and self-similar groups** [[paper](https://arxiv.org/abs/2610.19260)]
+- [2026] **Global transfer systems and endopurity of subgroups** [[paper](https://arxiv.org/abs/2610.22141)]
+- [2026] **Transposition Cayley Spectra and Subgraph Counts** [[paper](https://arxiv.org/abs/2610.14373)]
 - [2026] **A nearly linear bound for the Lovász conjecture** [[paper](https://arxiv.org/abs/2609.38135)]
 - [2026] **Character sums on an oriented singer conic and explicit Ramanujan double covers** [[paper](https://arxiv.org/abs/2609.14332)]
 - [2026] **Composing group automorphisms with colour-preserving automorphisms of Cayley graphs** [[paper](https://arxiv.org/abs/2609.09580)]
@@ -341,6 +365,7 @@ pip install dgraph-io
 - [2026] **Solvability of Semilinear Elliptic Equations on Infinite Graphs** [[paper](https://arxiv.org/abs/2609.07994)]
 - [2026] **Structural Characterizations and Algebraic Realizations of a Family of Regular Integral Graphs** [[paper](https://arxiv.org/abs/2609.25957)]
 - [2026] **The energy of a family of mirror di-Cayley (sum) graphs: equienergy and moments** [[paper](https://arxiv.org/abs/2609.30327)]
+- [2026] **The lattice covering density of the regular octahedron** [[paper](https://arxiv.org/abs/2609.23210)]
 - [2026] **\tilde{O}ptimal Distributed Maximum Flow Approximation in Undirected Planar Graphs** [[paper](https://arxiv.org/abs/2608.09500)]
 - [2026] **A central limit theorem for prime geodesics on random surfaces of large genus** [[paper](https://arxiv.org/abs/2608.17265)]
 - [2026] **A Reconstructed-Laplacian Method for the Surface Biharmonic Equation on Parametric Meshes** [[paper](https://arxiv.org/abs/2608.16139)]
@@ -1010,6 +1035,7 @@ pip install dgraph-io
 - [2023] **Negative first moment of quadratic twists of L-functions** [[paper](https://arxiv.org/abs/2303.05055)]
 - [2023] **Signless Laplacian energies of non-commuting graphs of finite groups and related results** [[paper](https://arxiv.org/abs/2303.17795)]
 - [2023] **The Generalized Riemann Hypothesis from zeros of the zeta function** [[paper](https://arxiv.org/abs/2303.09510)]
+- [2023] **Hot Topic “My Fandom &gt; Your Fandom” t-shirt** [[paper](https://doi.org/10.3998/mpub.12315327.cmp.7)]
 - [2023] **Double Sum involving Product of Appell-Type Bernoulli and Euler Polynomials** [[paper](https://arxiv.org/abs/2302.14508)]
 - [2023] **Hecke operators for higher rank Drinfeld modular forms** [[paper](https://arxiv.org/abs/2302.06316)]
 - [2023] **Jacob's ladders and vector operator producing new generations of L_2-orthogonal systems connected with the Riemann's ζ(\frac 12+it) function** [[paper](https://arxiv.org/abs/2302.07508)]
@@ -1744,12 +1770,16 @@ pip install dgraph-io
 - [2026] **Spectral gaps and mixing rates of primitive matrices** [[paper](https://arxiv.org/abs/2611.10951)]
 - [2026] **Supercritical level-set percolation on finite graphs** [[paper](https://arxiv.org/abs/2611.05299)]
 - [2026] **Sampling Colorings on G(n, d/n) via Glauber Dynamics** [[paper](https://arxiv.org/abs/2611.12444)]
+- [2026] **Expansion in powers of simple groups of Lie type** [[paper](https://arxiv.org/abs/2611.21492)]
+- [2026] **Controlled analytic properties and the Baum-Connes conjecture** [[paper](https://arxiv.org/abs/2611.36244)]
+- [2026] **Measurable equidecomposability and the Banach--Ruziewicz problem over locally compact non-Archimedean valued fields** [[paper](https://arxiv.org/abs/2611.34308)]
 - [2026] **A finite threshold for the double-comet conjecture** [[paper](https://arxiv.org/abs/2610.02913)]
 - [2026] **Extremal spectral gap of regular graphs with bounded vertex connectivity** [[paper](https://arxiv.org/abs/2610.02992)]
 - [2026] **Aleshin graphs are expanders** [[paper](https://arxiv.org/abs/2610.30662)]
 - [2026] **Local-to-Global Theorems Based on Cones with Applications to Graph Coloring** [[paper](https://arxiv.org/abs/2610.37721)]
 - [2026] **Band Random Graphs: Connectivity, Geometry, and Transport** [[paper](https://arxiv.org/abs/2610.42107)]
 - [2026] **Projections in reduced group C*-algebras with prescribed trace values in (0,1)** [[paper](https://arxiv.org/abs/2610.35674)]
+- [2026] **Signed dual graphs and face spectral gaps of Cayley 2-complexes** [[paper](https://arxiv.org/abs/2610.22916)]
 - [2026] **Connected graphs with minimum adjacency spectral gap** [[paper](https://arxiv.org/abs/2609.37774)]
 - [2026] **Depth-1 expanders on the unitary group and applications** [[paper](https://arxiv.org/abs/2609.01605)]
 - [2026] **Long-range expanders: construction and cutoff** [[paper](https://arxiv.org/abs/2609.14945)]
@@ -1914,6 +1944,7 @@ pip install dgraph-io
 ##### 2026
 
 - [2026] **The real eigenvalues of the non-backtracking Laplacian** [[paper](https://arxiv.org/abs/2611.02194)]
+- [2026] **Partial sums of Rogers-Ramanujan functions** [[paper](https://arxiv.org/abs/2611.26719)]
 - [2026] **The bivariate generating function for cylindric partitions of rank three** [[paper](https://arxiv.org/abs/2610.40079)]
 - [2026] **Arithmetic Conditions for the Invertibility of Circulant Matrices over Finite Fields** [[paper](https://arxiv.org/abs/2610.30830)]
 - [2026] **Excedances and Deficiencies of Integer Partitions** [[paper](https://arxiv.org/abs/2611.00435)]
@@ -2007,10 +2038,20 @@ pip install dgraph-io
 
 ### Number Theory
 
+#### Spectral Gaps
+
+##### 2026
+
+- [2026] **Finite-Size Structure of Spanning Trees on Free-Boundary Honeycomb Domains: Bulk, Boundary and Corner Contributions** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22282115)]
+
+[⬆ Back to top](#paper-list)
+
 #### Hecke Operators
 
 ##### 2026
 
+- [2026] **Universal modularity conjectures for elliptic modular forms: obstructions** [[paper](https://arxiv.org/abs/2612.04287)]
+- [2026] **Theta classes on modular curves and Euler systems II: A rank-zero p-adic Gross--Zagier formula and applications** [[paper](https://arxiv.org/abs/2612.04472)]
 - [2026] **Harper's beyond square-root conjecture for random matrices** [[paper](https://arxiv.org/abs/2611.09753)]
 - [2026] **Hecke Relations from Self-Duality** [[paper](https://arxiv.org/abs/2611.05002)]
 - [2026] **Improved first moments of primitive quartic and sextic Dirichlet L-functions** [[paper](https://arxiv.org/abs/2611.01452)]
@@ -2027,6 +2068,19 @@ pip install dgraph-io
 - [2026] **Motivic generating functions and L-derivatives of cohomological automorphic representations** [[paper](https://arxiv.org/abs/2611.10478)]
 - [2026] **Elliptic units, derived Heegner classes and the p-adic Birch and Swinnerton-Dyer quotient of CM elliptic curves of rank two** [[paper](https://arxiv.org/abs/2611.09192)]
 - [2026] **Local vanishing density of order 1 and Divisor moments** [[paper](https://arxiv.org/abs/2611.10489)]
+- [2026] **From the Formula for Everything Downward: Wave = Matter, Operators of Infinity, Physical Translation, the Izen-Riemann Theory, and Nov 2026 Lean GRH Synthesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24555877)]
+- [2026] **A Proof of the Riemann Hypothesis via a Self-Adjoint Dirac Operator in the Colombeau Algebra** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24482963)]
+- [2026] **An Asymptotic Diagonal Law for the Periodogram of the Riemann Zeros: Weil Amplitudes, Fejér Line Shape, and Arithmetic Support** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24465116)]
+- [2026] **Krein-Space Thresholds, Multiplicative Schmidt Separability, and the Two-Lock Boundary of Arithmetic Zeta Systems** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35134363)]
+- [2026] **Shifted moments of angular Hecke L-functions** [[paper](https://arxiv.org/abs/2611.29401)]
+- [2026] **On the Extended Riemann Hypothesis for Totally Real and CM Fields** [[paper](https://arxiv.org/abs/2612.00545)]
+- [2026] **\ell-adic properties of modular forms of half-integral weight with eta-quotient multipliers** [[paper](https://arxiv.org/abs/2611.36247)]
+- [2026] **The action of Hecke operators on Hermitian theta series** [[paper](https://arxiv.org/abs/2611.35807)]
+- [2026] **The Ceresa Cycle on X_0^+(p)** [[paper](https://arxiv.org/abs/2611.24868)]
+- [2026] **Half-integrality and an upper bound for slopes of Drinfeld cuspforms of level Γ_1(t^r)** [[paper](https://arxiv.org/abs/2611.27291)]
+- [2026] **Unexpected isogenies and isomorphisms between quotients of modular and Shimura curves** [[paper](https://arxiv.org/abs/2611.36132)]
+- [2026] **Modular knots obey the Chebotarev law for compact Lie groups** [[paper](https://arxiv.org/abs/2611.41471)]
+- [2026] **On k-sum-free subsets of {-n,...,n}** [[paper](https://arxiv.org/abs/2611.41617)]
 - [2026] **A zero-density estimate for the symmetric square L-functions in the weight aspect** [[paper](https://arxiv.org/abs/2610.37371)]
 - [2026] **All totally real abelian number fields of class number one are Euclidean** [[paper](https://arxiv.org/abs/2610.24900)]
 - [2026] **Arithmeticity of critical L-values for Hilbert-Siegel modular forms in the left half plane and s = 1** [[paper](https://arxiv.org/abs/2610.23037)]
@@ -2104,6 +2158,7 @@ pip install dgraph-io
 - [2026] **The Read-Budget of an L-Function √(Analytic Conductor) as the Universal Cost of a Read, from Elliptic Curves to the Critical Line — with the Rank, the Coefficient, and the Conductor Sorted into Their Layers** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21277034)]
 - [2026] **The Riemann Hypothesis as a Symmetry Requirement of the Physical Vacuum** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21285829)]
 - [2026] **Twisted Siegel-Weil formulas for GL_2 over non-Galois quartic CM fields** [[paper](https://arxiv.org/abs/2607.16893)]
+- [2026] **Revisiting Ammann bars: new aperiodic tile sets** [[paper](https://arxiv.org/abs/2607.14693)]
 - [2026] **A trace formula derivation of the functional equation for symmetric square L-functions** [[paper](https://arxiv.org/abs/2606.15729)]
 - [2026] **Counting the number of 1_{m}-preperiodic \mathcal{O}_{K}-points of a discrete dynamical system with applications from arithmetic statistics, VII** [[paper](https://arxiv.org/abs/2606.14468)]
 - [2026] **Counting zeros of Artin L-functions** [[paper](https://arxiv.org/abs/2606.31441)]
@@ -2471,6 +2526,19 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **The Riemann Hypothesis for humans** [[paper](https://arxiv.org/abs/2612.03144)]
+- [2026] **Explicit estimates for primes in arithmetic progressions in short intervals under GRH** [[paper](https://arxiv.org/abs/2612.01218)]
+- [2026] **Leading Digits of Primes: Closed Forms to All Orders, Divergence and the Riemann Hypothesis** [[paper](https://arxiv.org/abs/2612.00674)]
+- [2026] **Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis** [[paper](https://arxiv.org/abs/2612.00887)]
+- [2026] **Normalizations and recursions in the Lean proof of GRH** [[paper](https://arxiv.org/abs/2612.04205)] [[code](https://github.com/DataDotFoundation/Hook-RH)]
+- [2026] **A Restricted Primorial Criterion Equivalent to the Riemann Hypothesis** [[paper](https://arxiv.org/abs/2612.05104)]
+- [2026] **Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold** [[paper](https://arxiv.org/abs/2612.04977)]
+- [2026] **Primes between consecutive real powers under the Riemann hypothesis** [[paper](https://arxiv.org/abs/2612.04283)]
+- [2026] **Primon Gas Dynamics and Riemann Hypothesis for all Number Fields** [[paper](https://arxiv.org/abs/2612.01091)]
+- [2026] **Asymptotically Sharp Bounds for Zero-Cyclic Equalization of Binary Words** [[paper](https://arxiv.org/abs/2612.05172)]
+- [2026] **Report-and-Run: A Simple Optimal Algorithm for All-Pairs Shortest Paths in Sparse Graphs** [[paper](https://arxiv.org/abs/2612.03886)]
+- [2026] **Semilinear symplectic splitting subspaces and self-adjoint matrix atoms** [[paper](https://arxiv.org/abs/2612.01576)]
+- [2026] **Odd zeta values and the secant kernel, II: Euler--secant moment constants and the arithmetic of Gudermann pairs** [[paper](https://arxiv.org/abs/2612.03572)]
 - [2026] **A Fully Polynomial Approximation Algorithm for the Sherrington-Kirkpatrick Model** [[paper](https://arxiv.org/abs/2611.05446)]
 - [2026] **A secondary term in the first moment of primitive cubic Dirichlet L-functions** [[paper](https://arxiv.org/abs/2611.01451)]
 - [2026] **Almost primes in short intervals and averages of long Dirichlet polynomial approximations to (ζ'/ζ)^{k}** [[paper](https://arxiv.org/abs/2611.05000)]
@@ -2570,6 +2638,51 @@ pip install dgraph-io
 - [2026] **The Alpöge-Claude proof of the Riemann hypothesis explained for the Riemann zeta function** *working draft* [[paper](https://www.math.uwaterloo.ca/~mrubinst/zeta-paper.pdf)]
 - [2026] **A preliminary note on Alpöge's proposed proof of the Generalized Riemann Hypothesis** *IHES preprint* [[paper](https://www.ihes.fr/~rzhang/files/GRH%20note.pdf)]
 - [2026] **Outline of Alpöge's Proof of the Generalised Riemann Hypothesis** *Hexagon preprint* [[paper](https://hexagonmath.org/2611.00812v1)]
+- [2026] **In Pursuit of a Proof of the Riemann Hypothesis: From Schur Minors and Heat Collisions to Gaussian Detectors and Signed Primes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24454607)]
+- [2026] **Pre-registered Tests of a Weil-Form "Hall" on Epstein Zeta Functions: Predictions, Hashes, Logs and Code (25 Nov 2026)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24547812)]
+- [2026] **Distribution of primes in Galois extensions of global fields with explicit constant terms** [[paper](https://arxiv.org/abs/2611.20592)]
+- [2026] **Small Central L-Values of Prime Quadratic Twists of Elliptic Curves under the Generalized Riemann Hypothesis** [[paper](https://arxiv.org/abs/2611.38650)]
+- [2026] **Pair Correlation Conjecture for the Zeros of Artin L-functions I: Simple and Critical Zeros** [[paper](https://arxiv.org/abs/2611.20347)]
+- [2026] **The local Weil explicit formula and related structures** [[paper](https://arxiv.org/abs/2611.33001)]
+- [2026] **The Riemann Hypothesis and Prime Numbers -- A simple Introduction** [[paper](https://arxiv.org/abs/2611.25753)]
+- [2026] **The centre of mass of the primes and a reflection of Chebyshev's bias** [[paper](https://arxiv.org/abs/2611.32537)]
+- [2026] **Notes on an elementary proof of Weil II from Hexagon** [[paper](https://arxiv.org/abs/2611.30749)]
+- [2026] **On the Fujii conjectures** [[paper](https://arxiv.org/abs/2611.32862)]
+- [2026] **Two-Sided large oscillations of the argument of the Riemann zeta function and its iterates** [[paper](https://arxiv.org/abs/2611.19383)]
+- [2026] **Simple zeros of the Riemann zeta-function: a local multiplicity test and long mixed moments** [[paper](https://arxiv.org/abs/2611.34546)]
+- [2026] **Regular quadratic lattices are rare over real quadratic fields** [[paper](https://arxiv.org/abs/2611.27574)]
+- [2026] **The signs of products of central L-values of twists of modular forms** [[paper](https://arxiv.org/abs/2611.36069)]
+- [2026] **Rank-Two Attractors and Modularity for a Mirror Bicubic** [[paper](https://arxiv.org/abs/2611.30234)]
+- [2026] **Simultaneous Fermat pseudoprimes with two prime factors: rank-dependent logarithmic savings and sifted base-3 proportions** [[paper](https://arxiv.org/abs/2611.40082)]
+- [2026] **Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps** [[paper](https://arxiv.org/abs/2611.39424)]
+- [2026] **An Explicit Version of Serre's Open Image Theorem for Galois Number Fields** [[paper](https://arxiv.org/abs/2611.19556)]
+- [2026] **On the number of elite primes** [[paper](https://arxiv.org/abs/2611.19610)]
+- [2026] **Prime-Power Expansions and Boundary Corrections for the Secular Coefficients of Riemann-Zero Windows** [[paper](https://arxiv.org/abs/2611.26149)]
+- [2026] **Beyond 4: Improved Competitive Traveling Repairperson** [[paper](https://arxiv.org/abs/2611.21943)]
+- [2026] **Breaking 0.70 in Prophet Secretary Using Only the Mean: A Simple Two-Stage Running-Max Algorithm and Precommitted Limits** [[paper](https://arxiv.org/abs/2611.40741)]
+- [2026] **How to Round Spiky Balls into Submission -- And Faster Algorithms For The Closest Vector Problem** [[paper](https://arxiv.org/abs/2611.32605)]
+- [2026] **Deterministic Approximate Counting Beyond Bounded Degree** [[paper](https://arxiv.org/abs/2611.41741)]
+- [2026] **Tight Analysis for Online Generalized Network Design with Power Functions** [[paper](https://arxiv.org/abs/2611.30912)]
+- [2026] **Efficient algorithms for uniformly sampling four- and five-colorings of grid regions** [[paper](https://arxiv.org/abs/2611.35288)]
+- [2026] **New stronger bounds for online coloring k-colorable graphs** [[paper](https://arxiv.org/abs/2611.39505)]
+- [2026] **The Min-Cut Formulation of Ollivier-Ricci Curvature** [[paper](https://arxiv.org/abs/2611.32528)]
+- [2026] **Degree-o(n) optimality of Approximate Message Passing** [[paper](https://arxiv.org/abs/2611.35830)]
+- [2026] **On the Complexity of Envy Cycle Elimination** [[paper](https://arxiv.org/abs/2611.24167)]
+- [2026] **Weighted Flow Time Does Not Admit Constant-Competitive Randomized Algorithms** [[paper](https://arxiv.org/abs/2611.30319)]
+- [2026] **On sums of angles in integer geometry** [[paper](https://arxiv.org/abs/2611.38382)]
+- [2026] **Large values of quadratic Dirichlet L-functions at bounded height** [[paper](https://arxiv.org/abs/2611.38706)]
+- [2026] **Rational point counts arising in the modular isomorphism problem** [[paper](https://arxiv.org/abs/2611.38589)]
+- [2026] **Moments of Symmetric-Power Coefficients at Powers of Friable Integers** [[paper](https://arxiv.org/abs/2611.40553)]
+- [2026] **Quantum modularity and resurgence of the q-Pochhammer symbol** [[paper](https://arxiv.org/abs/2611.36965)]
+- [2026] **The Semi--Fibonacci Partition Tree** [[paper](https://arxiv.org/abs/2611.25331)]
+- [2026] **Exponential generating functions of multiple polylogarithms at arbitrary integer indices** [[paper](https://arxiv.org/abs/2611.26063)]
+- [2026] **Degree three unramified cohomology of homogeneous spaces with finite stabilisers** [[paper](https://arxiv.org/abs/2611.31042)]
+- [2026] **Restricted linear congruences over finite-norm Dedekind domains** [[paper](https://arxiv.org/abs/2611.39747)]
+- [2026] **An explicit Cassels--Tate pairing in characteristic 2 and the parity of 2-Selmer ranks** [[paper](https://arxiv.org/abs/2611.27040)]
+- [2026] **A 2-adic Kida-type formula for chromatic Selmer groups of elliptic curves and applications to quadratic twists** [[paper](https://arxiv.org/abs/2611.32770)]
+- [2026] **Smale's Mean Values And Geometric Mean Values** [[paper](https://arxiv.org/abs/2611.31546)]
+- [2026] **Linear bounds and restricted moments in Waring's problem** [[paper](https://arxiv.org/abs/2611.38306)]
+- [2026] **The Estermann Problem with Almost Proportional Summands** [[paper](https://arxiv.org/abs/2611.20151)]
 - [2026] **3SUM Made Simpler (Without Matrix Multiplication), k-SUM Hypothesis Refuted for Odd k, and Real 3SUM/APSP Derandomized** [[paper](https://arxiv.org/abs/2610.42012)]
 - [2026] **A GL_3 level analog of Selberg's result for S(t)** [[paper](https://arxiv.org/abs/2610.23201)]
 - [2026] **A Better-than-2 Approximation for k-Median Part II: Stable Instances** [[paper](https://arxiv.org/abs/2610.17172)]
@@ -2705,6 +2818,10 @@ pip install dgraph-io
 - [2026] **Differential Privacy for Generalized Entropy Indices of Income Inequality** [[paper](https://arxiv.org/abs/2611.00888)]
 - [2026] **Open dynamics with a moving hole: inhomogeneous IFS and exponential separation condition** [[paper](https://arxiv.org/abs/2610.31128)]
 - [2026] **Localized Weil Positivity and Spectral Weak-Direction Tests: A Reproducible Research Record (October 2026)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23679157)]
+- [2026] **A Verification Note on "An Explicit Log-Free Zero Density Estimate for the Riemann Zeta-Function"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23131176)]
+- [2026] **Harada Mathematical Research: Preliminary Technical Disclosure** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23255028)]
+- [2026] **A complete proof of the Atiyah–Singer Theorem within the triune structure of the monograph The Law of the Unity of Being of the Triune Substance, Volume 2.** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23216370)]
+- [2026] **Improved average and almost-all bounds for G(n)** [[paper](https://arxiv.org/abs/2610.10177)]
 - [2026] **A_1 - Coulomb branches over finite fields and Selberg Character sums** [[paper](https://arxiv.org/abs/2609.01443)]
 - [2026] **A 59/33 Cut-LP Guarantee for Matching Augmentation** [[paper](https://arxiv.org/abs/2609.26531)]
 - [2026] **A finite arithmetic form of Robin's inequality and its equivalence to the Riemann hypothesis** [[paper](https://arxiv.org/abs/2609.26787)]
@@ -2772,6 +2889,8 @@ pip install dgraph-io
 - [2026] **Trivial zeros of zeta functions of type A_r** [[paper](https://arxiv.org/abs/2609.28354)]
 - [2026] **Two Legendre-symbol determinants of Sun and Bernoulli numbers** [[paper](https://arxiv.org/abs/2609.23684)]
 - [2026] **Upper bounds for arithmetic functions over polynomial values via Chebotarev--Sato--Tate distributions** [[paper](https://arxiv.org/abs/2609.07080)]
+- [2026] **UNIFIED TRANSDUCTION ARCHITECTURE** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22307993)]
+- [2026] **Trinity Octopus ZT** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22796300)]
 - [2026] **A Boolean polynomial operator for the Collatz 3n+1 problem** [[paper](https://arxiv.org/abs/2608.25791)]
 - [2026] **A new hyperbolicity wedge and a joint semicircle limit for Jensen polynomials of Riemann's ξ-function** [[paper](https://arxiv.org/abs/2608.08682)]
 - [2026] **A New Lower Bound for Online Vertex Cover under Vertex Arrivals** [[paper](https://arxiv.org/abs/2608.09210)]
@@ -2835,6 +2954,11 @@ pip install dgraph-io
 - [2026] **Verified Interval SDP and Domain-Separated Sum-of-Squares Minorants for Critical Line Proportions of the Riemann Zeta Function** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21915211)]
 - [2026] **Weil positivity in compact windows: certified two-sided bounds and a Landau--Widom decay law** [[paper](https://arxiv.org/abs/2608.24827)]
 - [2026] **Weyl Subconvexity for GL_2 with Simple Supercuspidal Ramification** [[paper](https://arxiv.org/abs/2608.04982)]
+- [2026] **General Overview of Sexagesimal Harmony Mathematics (MAS): Principles, Structure, and Multidisciplinary Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21793342)]
+- [2026] **E-LOGOS M10 Euler Products, Logarithmic Transport, and the Analytic Boundary of the Riemann Zeta Function** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22110658)]
+- [2026] **High-Order Center Failures of the Derivative Laguerre Inequalities for the Riemann Xi Kernel** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21947735)]
+- [2026] **THE ABSOLUTE ZERO MAP: EXACT LOCATION OF ZEROS WITH 0% ERROR AND EXPERIMENTAL VERIFICATION** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22102362)]
+- [2026] **Intermediate-Range Estimates for Short Weyl Sums and Waring's Problem with Almost Proportional Summands** [[paper](https://arxiv.org/abs/2608.25787)]
 - [2026] **"An Empirical Amplitude Law for the Spectral Form Factor of Riemann Zeta Zeros at Prime Frequencies"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21408248)]
 - [2026] **A Complex-Analytic Law for Riemann Zeta Zeros at Prime Frequencies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21408416)]
 - [2026] **A decades-long breakthrough in zero-density estimates and primes in short intervals** [[paper](https://arxiv.org/abs/2607.04632)]
@@ -3012,6 +3136,7 @@ pip install dgraph-io
 - [2026] **The Schwarz function and the shrinking of the Szegő curve: electrostatic, hydrodynamic, and random matrix models** [[paper](https://arxiv.org/abs/2604.07832)]
 - [2026] **The Thue-Morse Transform** [[paper](https://arxiv.org/abs/2604.06243)]
 - [2026] **Zero-Freeness of the Hard-Core Model with Bounded Connective Constant** [[paper](https://arxiv.org/abs/2604.02746)]
+- [2026] **La Hipótesis de Riemann como Cancelación de Información en el Plano Complejo: Aplicación del Operador de Asimetría Av a la Función Zeta"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19804605)]
 - [2026] **A conditional bound for the least prime in an arithmetic progression** [[paper](https://arxiv.org/abs/2603.25612)]
 - [2026] **A Wasserstein metric approach to generalized Skewes' numbers. I. Prime number races** [[paper](https://arxiv.org/abs/2603.20093)]
 - [2026] **Beyond Endoscopy for GL(3, \mathbb{Q}): Isolation of the residual spectrum via Poisson Summation** [[paper](https://arxiv.org/abs/2603.21506)]
@@ -4041,6 +4166,8 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **Quantitativity in the Unbounded Denominators Conjecture** [[paper](https://arxiv.org/abs/2612.00929)]
+- [2026] **Explicit denominator bounds for primitive Beilinson-Flach Euler systems** [[paper](https://arxiv.org/abs/2612.05691)]
 - [2026] **Geometrization of Kottwitz-Shelstad transfer and Vogan's conjecture on local Arthur packets** [[paper](https://arxiv.org/abs/2611.03342)]
 - [2026] **On the Irreducibility of Locally Analytic Vectors in Certain Banach Representations of D^\times** [[paper](https://arxiv.org/abs/2611.04514)]
 - [2026] **Irregular weight-one Eisenstein series and Euler systems** [[paper](https://arxiv.org/abs/2611.17210)]
@@ -4056,6 +4183,9 @@ pip install dgraph-io
 - [2026] **A sharp bound for the a-number of a cyclic cover of \mathbb{P}^1** [[paper](https://arxiv.org/abs/2611.16449)]
 - [2026] **Parabolic induction and pullback of perverse sheaves on Vogan varieties** [[paper](https://arxiv.org/abs/2611.14156)]
 - [2026] **The Fourier kernel and invariant trace formula of \rm{GL}(3)** [[paper](https://arxiv.org/abs/2611.11135)]
+- [2026] **Modularity of Heegner Cycles and Arithmetic Inner Products on Kuga-Sato Varieties** [[paper](https://arxiv.org/abs/2611.31153)]
+- [2026] **Quantum Variance of Holomorphic Modular Forms and Benjamini-Schramm Convergence** [[paper](https://arxiv.org/abs/2611.30628)]
+- [2026] **Symplectic Noether-Lefschetz modularity** [[paper](https://arxiv.org/abs/2611.37860)]
 - [2026] **A Kohnen-Zagier Formula in Level 1** [[paper](https://arxiv.org/abs/2610.38051)]
 - [2026] **A trace Paley-Wiener theorem for GL_{n}(F)\backslash GL_{n}(E), with E/F a quadratic extension of non-Archimedean local fields** [[paper](https://arxiv.org/abs/2610.15432)]
 - [2026] **An Algebraic Proof of the Non-Modularity of Solutions to the Canonical Modular Differential Equation** [[paper](https://arxiv.org/abs/2610.05668)]
@@ -4814,8 +4944,10 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **Grab, Drop, Glue: Formalizing Deep Learning's Data Flows** [[paper](https://arxiv.org/abs/2612.04311)]
 - [2026] **Good Views Are Not Enough: Global Counterexamples for Gaussian-Regularized JEPAs** [[paper](https://arxiv.org/abs/2611.12137)]
 - [2026] **Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypothesis Vacuous** [[paper](https://arxiv.org/abs/2611.16182)]
+- [2026] **RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield** [[paper](https://arxiv.org/abs/2611.38505)]
 - [2026] **Dimension-Free Decentralized Nonsmooth Nonconvex Stochastic Optimization** [[paper](https://arxiv.org/abs/2610.05789)]
 - [2026] **Nonlocal Hamiltonian Dynamics on Sparse Lévy Graphs: Spectral Analysis and Multimodal Sampling** [[paper](https://arxiv.org/abs/2610.06904)]
 - [2026] **Population Scaling or Data Dilution? Dynamics of Local Topology Evolution in Decentralized Learning** [[paper](https://arxiv.org/abs/2610.05476)]
@@ -5694,8 +5826,14 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **On Common Zeros of Real-Rooted Exponential Sums via Lee-Yang Polynomials** [[paper](https://arxiv.org/abs/2612.03026)]
+- [2026] **Plancherel--Rotach asymptotics of unitary Hermite polynomials and distribution of Lee--Yang zeros of Curie-Weiss model** [[paper](https://arxiv.org/abs/2612.00653)]
+- [2026] **A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model** [[paper](https://arxiv.org/abs/2612.02542)]
 - [2026] **The Arc Threshold of the Two-Row Ising Torus: Exact Factorization, an Algebraic Critical Coupling, Uniformity in the Circumference, and the Rate of Convergence** [[paper](https://arxiv.org/abs/2611.04165)]
 - [2026] **A Prey-Predator Framework for Tumor-Immune Dynamics: Circuit-Based Modeling with Hilfer-Katugampola Fractional Derivatives** [[paper](https://arxiv.org/abs/2611.10727)]
+- [2026] **Interpolation of Reciprocal Powers and Complete Exponential Bell Polynomials** [[paper](https://arxiv.org/abs/2611.38053)]
+- [2026] **Theta-Eta Mellin Transforms, Shifted Reflections, and Rigorous Approximation Theory for a Variant Theta Construction** [[paper](https://arxiv.org/abs/2611.23356)]
+- [2026] **On Minima of 3D Lennard-Jones Lattice Energy and FCC-Tetragonal-Simple Hexagonal Phase Transitions** [[paper](https://arxiv.org/abs/2611.19696)]
 - [2026] **Coupling Independence Implies Zero-Freeness** [[paper](https://arxiv.org/abs/2610.12456)]
 - [2026] **Even and Odd Integer Values of the Secondary Zeta Function** [[paper](https://arxiv.org/abs/2610.19175)]
 - [2026] **Harmonic numbers and Lerch functions behind falling factorial generating functions** [[paper](https://arxiv.org/abs/2610.18893)]
@@ -5977,6 +6115,9 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **Sinc Euclidean random matrices and superradiant multiplets in dense atomic clouds** [[paper](https://arxiv.org/abs/2612.02936)]
+- [2026] **Body-centred cubic and face-centred cubic lattices as minimizers of the three-dimensional Epstein zeta function** [[paper](https://arxiv.org/abs/2612.01679)]
+- [2026] **Continuous-time Riemann Quantum Walk** [[paper](https://arxiv.org/abs/2612.02253)]
 - [2026] **Classical and Quantum Dynamics in State Space: Projective Hilbert Space, Measurement, and Classical Emergence** [[paper](https://arxiv.org/abs/2611.02138)]
 - [2026] **Combinatorics of noncommutative harmonic oscillator determinant** [[paper](https://arxiv.org/abs/2611.07626)]
 - [2026] **Lee-Yang theorems for q-deformed oscillators and doubly-scaled SYK** [[paper](https://arxiv.org/abs/2611.03624)]
@@ -5986,6 +6127,15 @@ pip install dgraph-io
 - [2026] **Semiclassical Asymptotics of Entanglement in Torus-Link States** [[paper](https://arxiv.org/abs/2611.11961)]
 - [2026] **Eigenvalue Crossings and Discontinuous BBP Transitions in Spiked Euclidean Random Matrices** [[paper](https://arxiv.org/abs/2611.15927)]
 - [2026] **The Music of the Primes** *draft posted on Ravi Vakil's blog* [[paper](https://math216.wordpress.com/wp-content/uploads/2026/11/the-music-of-the-primes.pdf)]
+- [2026] **Spectral Frontiers** [[paper](https://arxiv.org/abs/2612.00194)]
+- [2026] **Zeta function for a fuzzy cellular automaton** [[paper](https://arxiv.org/abs/2611.35891)]
+- [2026] **Operatorial Representations of Γ(s)ζ(s), Path Integrals, and the Berry-Keating Hamiltonian** [[paper](https://arxiv.org/abs/2612.00060)]
+- [2026] **\mathcal{N}=2^* Partition Function on \mathbb{S}^4 and Gauss-deformed Zeta functions** [[paper](https://arxiv.org/abs/2611.37723)]
+- [2026] **Positive diagonal congruence and weight transformations of Ihara zeta functions** [[paper](https://arxiv.org/abs/2611.36863)]
+- [2026] **Non-Hermitian Random Matrices: Study of Beta-Ensembles and Symmetry Classes** [[paper](https://arxiv.org/abs/2611.40872)]
+- [2026] **Statistical Properties of the q-Deformed Monolayer and Bilayer Graphene** [[paper](https://arxiv.org/abs/2611.21675)]
+- [2026] **A Quantum Model from the Riemann-Siegel Formula** [[paper](https://arxiv.org/abs/2611.31116)]
+- [2026] **Complex Product Random Matrices with Conjugate Mixing: From Quartic to Sextic Spectral Laws** [[paper](https://arxiv.org/abs/2611.36954)]
 - [2026] **A spectral theory of zeta functions of function fields** [[paper](https://arxiv.org/abs/2610.41115)]
 - [2026] **Almost-optimal bulk regularity conditions in the CLT for GβE** [[paper](https://arxiv.org/abs/2610.24211)]
 - [2026] **An unified approach for the (inverted) quantum harmonic oscillator and the Berry-Keating hamiltonian** [[paper](https://arxiv.org/abs/2610.08437)]
@@ -6214,6 +6364,8 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **Kudla--Rapoport conjecture for the product of Drinfeld spaces** [[paper](https://arxiv.org/abs/2612.03101)]
+- [2026] **Computation of global fundamental classes** [[paper](https://arxiv.org/abs/2612.05109)]
 - [2026] **Anticyclotomic Iwasawa theory at potentially ordinary primes** [[paper](https://arxiv.org/abs/2611.03195)]
 - [2026] **Arithmetic theta products and doubling at arbitrary level** [[paper](https://arxiv.org/abs/2611.08243)]
 - [2026] **Good rational functions up to degree six** [[paper](https://arxiv.org/abs/2611.03368)]
@@ -6221,6 +6373,22 @@ pip install dgraph-io
 - [2026] **A cyclotomic Artin-Tate formula and sphere packing for K3 surfaces** [[paper](https://arxiv.org/abs/2611.13468)]
 - [2026] **Optimal Sample Complexity for Genus-Two Zeta Functions from Noisy Random Euler Products** [[paper](https://arxiv.org/abs/2611.16358)]
 - [2026] **The uncertainty operator, the Weil ground state and the zeros of zeta: a numerical study and conditional positivity of the Weil quadratic form** [[paper](https://arxiv.org/abs/2611.13129)]
+- [2026] **Cameron--Martin theorem for SLE welding measures** [[paper](https://arxiv.org/abs/2611.24875)]
+- [2026] **On smooth projective hypersurfaces over Z** [[paper](https://arxiv.org/abs/2611.41105)]
+- [2026] **Kloosterman Sums for Powers of the Eta Multiplier through the Weil Representation** [[paper](https://arxiv.org/abs/2611.38576)]
+- [2026] **Matrix Criteria for Mordell--Weil Ranks of Quartic Twists of y^2=x^3+x with Root Number -1** [[paper](https://arxiv.org/abs/2611.31473)]
+- [2026] **The rational points of the non-split Cartan modular curve of level 121** [[paper](https://arxiv.org/abs/2611.25183)]
+- [2026] **On the invariants of L-functions of degree 2, II: twisted conductor** [[paper](https://arxiv.org/abs/2611.21046)]
+- [2026] **Supercuspidal representations and types via double covers and the Fourier--Weil representation** [[paper](https://arxiv.org/abs/2611.31396)]
+- [2026] **Simple ordinary geometrically split abelian varieties over finite fields** [[paper](https://arxiv.org/abs/2611.33638)]
+- [2026] **Limit laws for Siegel theta sums** [[paper](https://arxiv.org/abs/2611.34514)]
+- [2026] **Rank-two twists of the Fermat cubic with 3-primary Tate--Shafarevich group (\mathbb{Z}/3\mathbb{Z})^{2m}** [[paper](https://arxiv.org/abs/2611.29541)]
+- [2026] **Counting integral points of fixed degree and given height over function fields** [[paper](https://arxiv.org/abs/2611.19949)]
+- [2026] **Equivariant homomorphisms and Mordell--Weil groups of twists of Albanese varieties of cyclic multiple planes** [[paper](https://arxiv.org/abs/2611.19675)]
+- [2026] **On the boomerang spectrum of the APN power function x^{q+2} over \F_{q^2}** [[paper](https://arxiv.org/abs/2611.19619)]
+- [2026] **ECPack.wl: A Mathematica Package for Elliptic Curves over the Rationals and Finite Fields** [[paper](https://arxiv.org/abs/2611.20548)] [[code](https://github.com/DhamakedarDarsh/Mathematica-Code-and-worked-out-notebooks-for-Elliptic-Curves)]
+- [2026] **Joint quadratic base changes of elliptic surfaces with torsion Z/4Z and Z/2Z x Z/6Z** [[paper](https://arxiv.org/abs/2611.20161)]
+- [2026] **An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two** [[paper](https://arxiv.org/abs/2611.38910)]
 - [2026] **\ell-Independence, slopes, and weights of \ell-adic cohomology groups of rigid spaces** [[paper](https://arxiv.org/abs/2610.17852)]
 - [2026] **A cubic Chabauty criterion for hyperelliptic curves** [[paper](https://arxiv.org/abs/2610.03255)]
 - [2026] **Arithmetic Siegel--Weil formula on the product of modular curves** [[paper](https://arxiv.org/abs/2610.20575)]
@@ -6466,10 +6634,12 @@ pip install dgraph-io
 
 ##### 2026
 
+- [2026] **Improved sieve for the finite range of the 1+2 Goldbach problem** [[paper](https://arxiv.org/abs/2612.02559)]
 - [2026] **An Elementary Proof of the Binary Goldbach Conjecture** [[paper](https://arxiv.org/abs/2611.09007)]
 - [2026] **Additive Relations and Betti Growth in Goldbach Rings** [[paper](https://arxiv.org/abs/2611.14580)]
 - [2026] **A Goldbach-Type Problem for the Unitary Möbius Function** [[paper](https://arxiv.org/abs/2611.10499)]
 - [2026] **Random Chowla and Goldbach Conjectures** [[paper](https://arxiv.org/abs/2611.14579)]
+- [2026] **Landau's problems through ratios of L-functions** [[paper](https://arxiv.org/abs/2611.18825)]
 - [2026] **6 powers of 2 in the Linnik--Goldbach problem** [[paper](https://arxiv.org/abs/2610.15784)]
 - [2026] **Goldbach Representations in Quantum Optics and Metrology** [[paper](https://arxiv.org/abs/2610.38675)]
 - [2026] **Logarithmic exponential sums with multiplicative coefficients** [[paper](https://arxiv.org/abs/2610.22081)]
@@ -6652,11 +6822,66 @@ pip install dgraph-io
 
 ### Proof & Formalization
 
+#### Spectral Gaps
+
+##### 2026
+
+- [2026] **Messina Nullification Framework v3; Volume 2: Riemann Hypothesis and Analytic Number Theory** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18902324)]
+
+[⬆ Back to top](#paper-list)
+
+#### Ramanujan Property
+
+##### 2026
+
+- [2026] **Hybrid Formal-Numerical Verification of Guy Robin's Inequality up to 10^(7.817 × 10^9) via Lean 4 Colossal Abundant Interpolation and Self-Certified OpenMP C99 Kernels** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24731507)]
+- [2026] **The Art of Mathematical Smuggling: Alpöge's Secret and the Virtues of a Stolen Proof : Bridging Automorphic Forms and Formal Verification** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24482551)]
+- [2026] **Lean4-Formalized Unconditional Proof of the Strong Goldbach Conjecture 1+1 — Based on the Circle Method, von Mangoldt Weight Substitution, Laplace–Mellin Duality, and Ramanujan–Mertens Cancellation and the Two-Dimensional Oscillatory Integral** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23086460)]
+
+[⬆ Back to top](#paper-list)
+
+#### Hecke Operators
+
+##### 2026
+
+- [2026] **Riemann as a Test of Mathematical Dao — From Numbers to Waves, From Waves to Spectrum, From Spectrum to Law (Riemann — Phép thử của Đạo Toán học)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24760482)]
+- [2026] **The Connes approach to the Riemann Hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24785154)]
+- [2026] **The Riemann Hypothesis: A Mathematical Reconstruction of the 2026 Lean Formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24445937)]
+- [2026] **Schoenfeld's bounds for psi and theta from the formalized Riemann hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24606896)]
+- [2026] **Riemann Hypothesis Proved (Alpöge 2026): Independent Lean 4 Rebuild and ERH Proved for All Quadratic Fields** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24422615)]
+- [2026] **Kähler–Ricker H2 Spectral Preconditioning, Marchenko–Pastur Gram Optimality, and Formal Lean 4 Bridges for the Generalized Riemann Hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24416691)]
+- [2026] **Finite-Kernel Formalization and Deterministic Numerical Auditing of L-EFM Spectral Bounds and Riemann Consequences** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24483911)]
+- [2026] **Radical identity testing is in coRP** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24662849)]
+- [2026] **Exact Residue Ledgers, LCM–Totient Identities, and Absolute-Deficit Dynamics for Robin's Inequality** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24457009)]
+- [2026] **BZ-RH: A Lean-Verified Conditional Theorem for the Riemann Hypothesis (Hilbert-Pólya Approach)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24691022)]
+- [2026] **A Lean 4 Formalization of the 1+2 Problem under Dirichlet GRH for N ≥ 4 × 10¹⁸** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24667646)]
+- [2026] **Probabilistic-Combinatorial Logic of Counting & Observer Inversion Paradoxes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24217917)]
+- [2026] **The Seven Millennium Problems — Closed Cells and Empty Cells, Certified Computations around the Riemann Hypothesis and Formal Verification in the Lean Kernel** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23750189)]
+- [2026] **A kernel-checked bound Lambda <= 9/32 for the de Bruijn-Newman constant from OpenAI's quasi-Riemann hypothesis; v1.1: Lambda <= 0.2811857 from Liu's improved half-plane** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23269134)]
+- [2026] **Newman's conjecture, kernel-checked: Lambda >= 0 for the de Bruijn-Newman constant in Lean 4 along Dobner's proof** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23287832)]
+- [2026] **A kernel-checked proof of Dusart's bound for the sum of 1/p from a published explicit Chebyshev estimate** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23426420)]
+- [2026] **A Machine-Checked Hilbert–Pólya Spectral Reduction for the Riemann Hypothesis and the Equivalence of Its Existential Form with RH (Lean 4 / Mathlib)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22824882)]
+- [2026] **Weil positivity on a window of width log 5: Lean formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23031522)]
+- [2026] **Translation of the Lean proof: The Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-Functions by Levent Alpoge** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21201271)]
+- [2026] **[SUPERSEDED — DO NOT CITE] Ars Magna: Geometrically Ordered Dynamics — Information Tension, Sovereign Cognition, and Machine-Verified Foundations** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21277227)]
+
+[⬆ Back to top](#paper-list)
+
 #### L-Functions & Zeta
 
 ##### 2026
 
+- [2026] **The Mathematical Visionary — What Should a Mathematician Do When AI Can Prove? (Nhà toán học có tầm nhìn — Nhà toán học nên làm gì khi AI có thể chứng minh?)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24762408)]
+- [2026] **On the Exceptional Set in the Binary Goldbach Problem in Arithmetic Progressions of Arbitrary Modulus under GRH, and Its Formalization in Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24630114)]
+- [2026] **A Sharpened Conditional Lower Bound on the Proportion of Distinct Zeros of zeta(s) via Extended Cubic Schur-Horn Majorization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24657737)]
+- [2026] **Certified Fourier bounds for the least quadratic nonresidue** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24408856)]
 - [2026] **On the single-family pairing constant for L(s, χ₅): conditional bounds, numerical evidence, and a Lean 4 formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23793084)]
+- [2026] **RHFormalization: Reducing the Riemann Hypothesis to an Operator Boundedness Condition, Machine-Certified in Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23264067)]
+- [2026] **Riemann Hypothesis via Self-Dual Trace Confinement: A Conditional Closure** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20713534)]
+- [2026] **Riemann Hypothesis Proof via Causal Scattering on the Modular Surface under Topological Vacuum Electrodynamics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23446312)]
+- [2026] **Project HiveMind: A System Design for Decentralized Sparse Mixture-of-Experts Training with DiLoCo-Style Outer Optimization on 8 GB Consumer GPUs** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23597697)]
+- [2026] **Decoding the Critical Threshold: From Geometric Closure to Pure Spectral Horizons A Unified Methodological Architecture for Riemann, Birch–Swinnerton-Dyer, Navier–Stokes, Yang–Mills, and Hodge** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23425499)]
+- [2026] **SIDE-kernel: Lean 4 formalization of the SIDE reduction of the Riemann Hypothesis by mechanism exclusion** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19674312)]
 
 [⬆ Back to top](#paper-list)
 

@@ -44,18 +44,18 @@
     "id": "dynam-systems",
     "name": "Dynam Systems",
     "total": 260,
-    "recent": 78,
+    "recent": 77,
     "prior": 26,
-    "growth_pct": 200.0,
-    "recent_share": 0.3,
-    "papers_per_month": 6.5,
-    "score": 230.0
+    "growth_pct": 196.2,
+    "recent_share": 0.296,
+    "papers_per_month": 6.4,
+    "score": 225.8
    }
   },
   {
    "id": "equivalences",
    "name": "RH Equivalences & Bridges",
-   "count": 701,
+   "count": 739,
    "trajectory": {
     "1935": 1,
     "1999": 1,
@@ -83,24 +83,24 @@
     "2023": 43,
     "2024": 70,
     "2025": 96,
-    "2026": 252
+    "2026": 290
    },
    "momentum": {
     "id": "equivalences",
     "name": "Equivalences",
-    "total": 701,
-    "recent": 267,
-    "prior": 95,
-    "growth_pct": 181.1,
-    "recent_share": 0.381,
-    "papers_per_month": 22.2,
-    "score": 219.2
+    "total": 739,
+    "recent": 297,
+    "prior": 97,
+    "growth_pct": 206.2,
+    "recent_share": 0.402,
+    "papers_per_month": 24.8,
+    "score": 246.4
    }
   },
   {
    "id": "formalization",
    "name": "Proof & Formalization",
-   "count": 36,
+   "count": 70,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -114,24 +114,24 @@
     "2022": 1,
     "2023": 1,
     "2025": 3,
-    "2026": 20
+    "2026": 54
    },
    "momentum": {
     "id": "formalization",
     "name": "Formalization",
-    "total": 36,
-    "recent": 23,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.639,
-    "papers_per_month": 1.9,
-    "score": 63.9
+    "total": 70,
+    "recent": 55,
+    "prior": 2,
+    "growth_pct": 2650.0,
+    "recent_share": 0.786,
+    "papers_per_month": 4.6,
+    "score": 2728.6
    }
   },
   {
    "id": "machine-learning",
    "name": "Machine Learning",
-   "count": 733,
+   "count": 735,
    "trajectory": {
     "2006": 1,
     "2008": 1,
@@ -151,24 +151,24 @@
     "2023": 41,
     "2024": 92,
     "2025": 36,
-    "2026": 353
+    "2026": 355
    },
    "momentum": {
     "id": "machine-learning",
     "name": "Machine Learning",
-    "total": 733,
-    "recent": 358,
-    "prior": 34,
-    "growth_pct": 952.9,
-    "recent_share": 0.488,
+    "total": 735,
+    "recent": 357,
+    "prior": 36,
+    "growth_pct": 891.7,
+    "recent_share": 0.486,
     "papers_per_month": 29.8,
-    "score": 1001.7
+    "score": 940.3
    }
   },
   {
    "id": "number-theory",
    "name": "Number Theory",
-   "count": 2177,
+   "count": 2269,
    "trajectory": {
     "1859": 1,
     "1974": 1,
@@ -197,24 +197,24 @@
     "2023": 110,
     "2024": 240,
     "2025": 234,
-    "2026": 910
+    "2026": 1002
    },
    "momentum": {
     "id": "number-theory",
     "name": "Number Theory",
-    "total": 2177,
-    "recent": 968,
-    "prior": 222,
-    "growth_pct": 336.0,
-    "recent_share": 0.445,
-    "papers_per_month": 80.7,
-    "score": 380.5
+    "total": 2269,
+    "recent": 1032,
+    "prior": 231,
+    "growth_pct": 346.8,
+    "recent_share": 0.455,
+    "papers_per_month": 86.0,
+    "score": 392.3
    }
   },
   {
    "id": "spectral-theory",
    "name": "Spectral Theory & Graphs",
-   "count": 1522,
+   "count": 1549,
    "trajectory": {
     "1973": 1,
     "1995": 1,
@@ -241,21 +241,21 @@
     "2020": 67,
     "2021": 76,
     "2022": 87,
-    "2023": 120,
+    "2023": 121,
     "2024": 139,
     "2025": 130,
-    "2026": 450
+    "2026": 476
    },
    "momentum": {
     "id": "spectral-theory",
     "name": "Spectral Theory",
-    "total": 1522,
-    "recent": 473,
-    "prior": 139,
-    "growth_pct": 240.3,
-    "recent_share": 0.311,
-    "papers_per_month": 39.4,
-    "score": 271.4
+    "total": 1549,
+    "recent": 486,
+    "prior": 133,
+    "growth_pct": 265.4,
+    "recent_share": 0.314,
+    "papers_per_month": 40.5,
+    "score": 296.8
    }
   }
  ],
@@ -268,12 +268,12 @@
   {
    "id": "cayley-graphs",
    "name": "Cayley Graphs",
-   "count": 1360
+   "count": 1382
   },
   {
    "id": "gnn-cayley",
    "name": "GNNs on Cayley Graphs",
-   "count": 519
+   "count": 521
   },
   {
    "id": "gnn-fullgraph",
@@ -283,22 +283,22 @@
   {
    "id": "granville",
    "name": "Granville / Goldbach-Bridge",
-   "count": 127
+   "count": 129
   },
   {
    "id": "hecke",
    "name": "Hecke Operators",
-   "count": 384
+   "count": 420
   },
   {
    "id": "hilbert-polya",
    "name": "Hilbert-Pólya Conjecture",
-   "count": 185
+   "count": 197
   },
   {
    "id": "l-functions",
    "name": "L-Functions & Zeta",
-   "count": 1483
+   "count": 1563
   },
   {
    "id": "lean-foundation",
@@ -323,17 +323,17 @@
   {
    "id": "modular-forms",
    "name": "Modular Forms",
-   "count": 311
+   "count": 316
   },
   {
    "id": "nyman-beurling",
    "name": "Nyman-Beurling Criterion",
-   "count": 207
+   "count": 213
   },
   {
    "id": "ramanujan",
    "name": "Ramanujan Property",
-   "count": 51
+   "count": 55
   },
   {
    "id": "selberg-zeta",
@@ -343,7 +343,7 @@
   {
    "id": "spectral-gaps",
    "name": "Spectral Gaps",
-   "count": 107
+   "count": 113
   },
   {
    "id": "transfer-operator",
@@ -358,7 +358,7 @@
   {
    "id": "weil",
    "name": "Weil Criterion",
-   "count": 182
+   "count": 200
   }
  ],
  "timeline": [
@@ -10423,6 +10423,11 @@
    "cayley-graphs"
   ],
   [
+   "2023-03",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
    "2023-04",
    "dynam-systems",
    "transfer-operator"
@@ -18029,6 +18034,11 @@
   ],
   [
    "2026-03",
+   "formalization",
+   "spectral-gaps"
+  ],
+  [
+   "2026-03",
    "machine-learning",
    "gnn-cayley"
   ],
@@ -18925,6 +18935,11 @@
   [
    "2026-04",
    "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-04",
+   "formalization",
    "verification"
   ],
   [
@@ -19096,6 +19111,11 @@
    "2026-04",
    "number-theory",
    "hecke"
+  ],
+  [
+   "2026-04",
+   "number-theory",
+   "l-functions"
   ],
   [
    "2026-04",
@@ -21750,6 +21770,16 @@
   [
    "2026-07",
    "formalization",
+   "hecke"
+  ],
+  [
+   "2026-07",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-07",
+   "formalization",
    "lean-foundation"
   ],
   [
@@ -21861,6 +21891,11 @@
    "2026-07",
    "machine-learning",
    "ml-zeros"
+  ],
+  [
+   "2026-07",
+   "number-theory",
+   "hecke"
   ],
   [
    "2026-07",
@@ -22966,6 +23001,31 @@
    "2026-08",
    "number-theory",
    "hecke"
+  ],
+  [
+   "2026-08",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-08",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-08",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-08",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-08",
+   "number-theory",
+   "l-functions"
   ],
   [
    "2026-08",
@@ -23919,6 +23979,16 @@
   ],
   [
    "2026-09",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-09",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-09",
    "machine-learning",
    "gnn-cayley"
   ],
@@ -24425,7 +24495,12 @@
   [
    "2026-09",
    "number-theory",
-   "modular-forms"
+   "l-functions"
+  ],
+  [
+   "2026-09",
+   "number-theory",
+   "l-functions"
   ],
   [
    "2026-09",
@@ -24546,6 +24621,21 @@
    "2026-09",
    "number-theory",
    "modular-forms"
+  ],
+  [
+   "2026-09",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-09",
+   "number-theory",
+   "spectral-gaps"
+  ],
+  [
+   "2026-09",
+   "spectral-theory",
+   "cayley-graphs"
   ],
   [
    "2026-09",
@@ -24945,7 +25035,57 @@
   [
    "2026-10",
    "formalization",
+   "hecke"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-10",
+   "formalization",
    "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "formalization",
+   "ramanujan"
   ],
   [
    "2026-10",
@@ -26320,7 +26460,22 @@
   [
    "2026-10",
    "number-theory",
-   "modular-forms"
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-10",
+   "number-theory",
+   "l-functions"
   ],
   [
    "2026-10",
@@ -26446,6 +26601,61 @@
    "2026-10",
    "number-theory",
    "modular-forms"
+  ],
+  [
+   "2026-10",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "cayley-graphs"
   ],
   [
    "2026-10",
@@ -26586,6 +26796,11 @@
    "2026-10",
    "spectral-theory",
    "ramanujan"
+  ],
+  [
+   "2026-10",
+   "spectral-theory",
+   "spectral-gaps"
   ],
   [
    "2026-10",
@@ -26661,6 +26876,56 @@
    "2026-11",
    "equivalences",
    "granville"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "granville"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "hilbert-polya"
   ],
   [
    "2026-11",
@@ -26720,6 +26985,46 @@
   [
    "2026-11",
    "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
    "weil"
   ],
   [
@@ -26751,6 +27056,126 @@
    "2026-11",
    "equivalences",
    "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "l-functions"
   ],
   [
    "2026-11",
@@ -26764,6 +27189,16 @@
   ],
   [
    "2026-11",
+   "formalization",
+   "ramanujan"
+  ],
+  [
+   "2026-11",
+   "machine-learning",
+   "gnn-cayley"
+  ],
+  [
+   "2026-11",
    "machine-learning",
    "gnn-cayley"
   ],
@@ -26855,6 +27290,296 @@
   [
    "2026-11",
    "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "number-theory",
    "l-functions"
   ],
   [
@@ -27421,6 +28146,66 @@
    "2026-11",
    "number-theory",
    "modular-forms"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-11",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "cayley-graphs"
   ],
   [
    "2026-11",
@@ -27485,6 +28270,26 @@
   [
    "2026-11",
    "spectral-theory",
+   "ramanujan"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "spectral-gaps"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "spectral-gaps"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
+   "spectral-gaps"
+  ],
+  [
+   "2026-11",
+   "spectral-theory",
    "spectral-gaps"
   ],
   [
@@ -27506,12 +28311,172 @@
    "2026-11",
    "spectral-theory",
    "spectral-gaps"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "granville"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "hilbert-polya"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "nyman-beurling"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-12",
+   "equivalences",
+   "weil"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "ramanujan"
+  ],
+  [
+   "2026-12",
+   "machine-learning",
+   "gnn-cayley"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "modular-forms"
+  ],
+  [
+   "2026-12",
+   "spectral-theory",
+   "cayley-graphs"
   ]
  ],
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 67
+   "papers": 117
   },
   {
    "name": "MED",
@@ -27531,6 +28496,10 @@
   },
   {
    "name": "ICLR 2024",
+   "papers": 2
+  },
+  {
+   "name": "Figshare",
    "papers": 2
   },
   {
@@ -27564,117 +28533,113 @@
   {
    "name": "Grundlehren der mathematischen Wissenschaften 215, Springer",
    "papers": 1
-  },
-  {
-   "name": "AND",
-   "papers": 1
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "benchmark",
-   "recent": 115,
-   "total": 159,
-   "burst_score": 1.81,
-   "recent_share": 0.0531
+   "recent": 121,
+   "total": 165,
+   "burst_score": 1.79,
+   "recent_share": 0.0525
   },
   {
    "keyword": "framework",
-   "recent": 381,
-   "total": 551,
-   "burst_score": 1.73,
-   "recent_share": 0.1758
+   "recent": 395,
+   "total": 577,
+   "burst_score": 1.67,
+   "recent_share": 0.1714
   },
   {
    "keyword": "autonomous",
    "recent": 12,
    "total": 18,
-   "burst_score": 1.67,
-   "recent_share": 0.0055
+   "burst_score": 1.63,
+   "recent_share": 0.0052
   },
   {
    "keyword": "evaluation",
-   "recent": 119,
-   "total": 193,
-   "burst_score": 1.54,
-   "recent_share": 0.0549
+   "recent": 124,
+   "total": 199,
+   "burst_score": 1.52,
+   "recent_share": 0.0538
   },
   {
    "keyword": "human",
-   "recent": 36,
-   "total": 63,
-   "burst_score": 1.43,
-   "recent_share": 0.0166
+   "recent": 44,
+   "total": 72,
+   "burst_score": 1.49,
+   "recent_share": 0.0191
   },
   {
    "keyword": "scalable",
-   "recent": 17,
-   "total": 31,
+   "recent": 18,
+   "total": 32,
    "burst_score": 1.37,
    "recent_share": 0.0078
   },
   {
    "keyword": "model",
-   "recent": 485,
-   "total": 892,
-   "burst_score": 1.36,
-   "recent_share": 0.2238
-  },
-  {
-   "keyword": "system",
-   "recent": 325,
-   "total": 653,
-   "burst_score": 1.25,
-   "recent_share": 0.15
-  },
-  {
-   "keyword": "dataset",
-   "recent": 97,
-   "total": 196,
-   "burst_score": 1.24,
-   "recent_share": 0.0448
+   "recent": 516,
+   "total": 933,
+   "burst_score": 1.35,
+   "recent_share": 0.224
   },
   {
    "keyword": "tool",
-   "recent": 90,
-   "total": 188,
-   "burst_score": 1.2,
-   "recent_share": 0.0415
+   "recent": 107,
+   "total": 208,
+   "burst_score": 1.26,
+   "recent_share": 0.0464
+  },
+  {
+   "keyword": "system",
+   "recent": 348,
+   "total": 684,
+   "burst_score": 1.24,
+   "recent_share": 0.151
+  },
+  {
+   "keyword": "analysis",
+   "recent": 243,
+   "total": 508,
+   "burst_score": 1.17,
+   "recent_share": 0.1055
+  },
+  {
+   "keyword": "dataset",
+   "recent": 95,
+   "total": 198,
+   "burst_score": 1.17,
+   "recent_share": 0.0412
   },
   {
    "keyword": "learning",
-   "recent": 191,
-   "total": 402,
-   "burst_score": 1.19,
-   "recent_share": 0.0881
+   "recent": 193,
+   "total": 406,
+   "burst_score": 1.16,
+   "recent_share": 0.0838
   },
   {
    "keyword": "real-world",
    "recent": 37,
    "total": 78,
-   "burst_score": 1.19,
-   "recent_share": 0.0171
-  },
-  {
-   "keyword": "analysis",
-   "recent": 227,
-   "total": 484,
-   "burst_score": 1.18,
-   "recent_share": 0.1048
+   "burst_score": 1.16,
+   "recent_share": 0.0161
   },
   {
    "keyword": "method",
-   "recent": 466,
-   "total": 1075,
-   "burst_score": 1.09,
-   "recent_share": 0.215
+   "recent": 484,
+   "total": 1101,
+   "burst_score": 1.07,
+   "recent_share": 0.2101
   },
   {
-   "keyword": "novel",
-   "recent": 105,
-   "total": 263,
-   "burst_score": 1.0,
-   "recent_share": 0.0485
+   "keyword": "review",
+   "recent": 37,
+   "total": 89,
+   "burst_score": 1.01,
+   "recent_share": 0.0161
   }
  ]
 }
