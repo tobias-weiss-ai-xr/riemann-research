@@ -105100,3 +105100,60 @@ papers:
     DiscreteTime7VL_Cycle3434.lean — Standalone Lean 4 verification of the self-adjoint cycle operator Ŝ = K̂K̂^T, (7 ± 1)
     corridor duality, and Perron row-sum conservation (2304).'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: The Connes approach to the Riemann Hypothesis
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24785154
+  category: formalization
+  subcategory: hecke
+  authors:
+  - chatelet bertrand
+  abstract: 'We give a formalized account of the strategy towards the Riemann Hypothesis (RH) proposed inConnes’s “Letter
+    to Riemann” (arXiv:2602.04022). The starting point is the restriction of the Weilquadratic form to test functions supported
+    in a nite interval [λ⁻¹, λ] ; extremizing this formproduces a function θ_x whose Mellin transform has all its zeros on
+    the critical line, by a generaltheorem of Connes–van Suijlekom (Theorem 6.1). Using only the primes ≤ 13 , this procedurereproduces
+    the rst fty zeros of ζ(s) with accuracies ranging from 2.6 × 10⁻⁵⁵ to 10⁻³ .We then establish the chainTheorem 6.1 ⟹ (Hurwitz)
+    ⟹ RH ⟹ B1 / B2 / B3,where B1, B2, B3 denote respectively Weil positivity, Frobenius purity over ₁ , and arithmeticpositivity.
+    Every step of this chain is elementary spectral analysis and classical complex analysis,and is machine-checked in Lean
+    4 (Mathlib) with 0 sorry . The chain is therefore conditional ontwo inputs that are not re-proved here: the real-zeros
+    theorem (Theorem 6.1) of Connes–vanSuijlekom — the single deep input — and the classical convergence estimates (Theorem
+    6.4) onprolate wave functions (Slepian–Pollak–Landau 1961, Landau–Widom 1980). “Machine-checked with0 sorry ” is thus
+    not the same as “unconditional”: in the formalization both inputs appear as namedaxioms on the dependency path of riemannHypothesis_proved
+    ( #print axioms , Appendix A), so thatevery theorem resting on'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Decoding the Critical Threshold: From Geometric Closure to Pure Spectral Horizons A Unified Methodological Architecture
+    for Riemann, Birch–Swinnerton-Dyer, Navier–Stokes, Yang–Mills, and Hodge'
+  date: 2026-10
+  url: https://doi.org/10.5281/zenodo.23425499
+  category: formalization
+  subcategory: l-functions
+  authors:
+  - M bouacha
+  abstract: 'Anchored in the exact geometric mass of ζ(2) = π²/6 and its analytic reflection ζ(-1) = -1/12 across the critical
+    line Re(s) = 1/2, this work establishes a universal five-stage methodology—combining modular partitioning, analytic symmetry,
+    and deterministic bias subtraction—to isolate pure spectral regularity in complex mathematical systems. By systematically
+    filtering out structural drifts and local degeneracies (such as prime-square biases modulo 12, obstructed sieve channels,
+    diagonal spectral spikes, periodic orbit scars, cylindrical neckpinches, turbulent vortex stretching, trapped horizon
+    interiors, or topological torsion), the framework reveals a shared critical threshold across fourteen fundamental domains:
+    the Riemann Hypothesis (RH/GRH), the Poincaré–Perelman Theorem, the Birch and Swinnerton-Dyer (BSD) Conjecture, the 3D
+    Navier–Stokes regularity problem, Yang–Mills mass gap theory, the Hodge Conjecture, Montgomery’s Pair Correlation Conjecture,
+    the Mertens–Möbius oscillation bound, the Elliott–Halberstam Conjecture, the Twin Prime Conjecture, Kac’s inverse spectral
+    problem, Quantum Unique Ergodicity (QUE), 3D incompressible Euler global regularity, and the Weak Cosmic Censorship Conjecture.
+    Once deterministic obstructions are subtracted via conservative surgical operators, each system reduces to an exact equilibrium
+    governed by its underlying spectral or geometric invariants. Universal Correspondence with Poincaré–Perelman: Remarkably,
+    applying this five-stage architecture to the Poincaré Conjecture yields an exact structural match. In three spatial dimensions
+    (d = 3), parabolic Ricci flow scaling places the critical regularity threshold precisely at \(s_c = d/2 - 1 = 1/2\)—mirroring
+    both the Riemann critical line Re(s) = 1/2 and the 3D Navier–Stokes scaling index. Furthermore, the Hamilton–Perelman
+    surgical procedure directly embodies our double-subtraction operator: by subtracting the round spherical background metric
+    and excising anisotropic cylindrical neckpinches (S² × ℝ) via smooth D³ caps, all topological and curvature biases cancel
+    out, isolating pure exponential convergence to the 3-sphere S³. Formal Verification in Lean 4 (Mathlib)The algebraic architecture,
+    bias-subtraction operator E(x; q, a), and asymptotic spectral hierarchy linking the Generalized Riemann Hypothesis (GRH)
+    to the classical Riemann Hypothesis (RH) have been formally verified in Lean 4 against Mathlib. Specifically, the formalization
+    certifies the analytic reflection \(\zeta(2) = \pi^2/6 \leftrightarrow \zeta(-1) = -1/12\), proves the exact cancellation
+    of quadratic residue weights across \((\mathbb{Z}/q\mathbb{Z})^\times\) (including the explicit +3/8 and -1/8 bias coefficients
+    modulo 12), and establishes the global conservation law connecting individual modular residuals E(x; q, a) to the global
+    prime residual \(E_{\mathrm{RH}}(x) = \pi(x) - R(x)\). Using asymptotic O-notation (Asymptotics.IsBigO), the proof rigorously
+    demonstrates that modular GRH spectral confinement (\(E(x; q, a) = O(x^{1/2 + \varepsilon})\) across all invertible residue
+    classes) implies global RH spectral confinement (\(E_{\mathrm{RH}}(x) = O(x^{1/2 + \varepsilon})\)), compiling cleanly
+    with zero remaining goals and zero warnings (No goals / No messages.) under standard mathematical axioms (propext, Classical.choice,
+    Quot.sound).'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
