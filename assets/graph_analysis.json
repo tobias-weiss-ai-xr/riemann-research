@@ -100,7 +100,7 @@
   {
    "id": "formalization",
    "name": "Proof & Formalization",
-   "count": 70,
+   "count": 78,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -114,18 +114,18 @@
     "2022": 1,
     "2023": 1,
     "2025": 3,
-    "2026": 54
+    "2026": 62
    },
    "momentum": {
     "id": "formalization",
     "name": "Formalization",
-    "total": 70,
-    "recent": 55,
+    "total": 78,
+    "recent": 63,
     "prior": 2,
-    "growth_pct": 2650.0,
-    "recent_share": 0.786,
-    "papers_per_month": 4.6,
-    "score": 2728.6
+    "growth_pct": 3050.0,
+    "recent_share": 0.808,
+    "papers_per_month": 5.2,
+    "score": 3130.8
    }
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "number-theory",
    "name": "Number Theory",
-   "count": 2269,
+   "count": 2270,
    "trajectory": {
     "1859": 1,
     "1974": 1,
@@ -197,18 +197,18 @@
     "2023": 110,
     "2024": 240,
     "2025": 234,
-    "2026": 1002
+    "2026": 1003
    },
    "momentum": {
     "id": "number-theory",
     "name": "Number Theory",
-    "total": 2269,
-    "recent": 1032,
+    "total": 2270,
+    "recent": 1033,
     "prior": 231,
-    "growth_pct": 346.8,
+    "growth_pct": 347.2,
     "recent_share": 0.455,
-    "papers_per_month": 86.0,
-    "score": 392.3
+    "papers_per_month": 86.1,
+    "score": 392.7
    }
   },
   {
@@ -288,7 +288,7 @@
   {
    "id": "hecke",
    "name": "Hecke Operators",
-   "count": 420
+   "count": 425
   },
   {
    "id": "hilbert-polya",
@@ -298,7 +298,7 @@
   {
    "id": "l-functions",
    "name": "L-Functions & Zeta",
-   "count": 1563
+   "count": 1567
   },
   {
    "id": "lean-foundation",
@@ -27165,6 +27165,16 @@
   [
    "2026-11",
    "formalization",
+   "hecke"
+  ],
+  [
+   "2026-11",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-11",
+   "formalization",
    "l-functions"
   ],
   [
@@ -28370,6 +28380,36 @@
   [
    "2026-12",
    "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "formalization",
    "l-functions"
   ],
   [
@@ -28460,6 +28500,11 @@
   [
    "2026-12",
    "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
    "modular-forms"
   ],
   [
@@ -28476,7 +28521,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 117
+   "papers": 124
   },
   {
    "name": "MED",
@@ -28511,6 +28556,10 @@
    "papers": 2
   },
   {
+   "name": "Hexagon",
+   "papers": 2
+  },
+  {
    "name": "ArgMining@ACL",
    "papers": 1
   },
@@ -28529,10 +28578,6 @@
   {
    "name": "Communications in Mathematical Physics 34",
    "papers": 1
-  },
-  {
-   "name": "Grundlehren der mathematischen Wissenschaften 215, Springer",
-   "papers": 1
   }
  ],
  "keyword_bursts": [
@@ -28541,35 +28586,35 @@
    "recent": 121,
    "total": 165,
    "burst_score": 1.79,
-   "recent_share": 0.0525
+   "recent_share": 0.0523
   },
   {
    "keyword": "framework",
    "recent": 395,
    "total": 577,
    "burst_score": 1.67,
-   "recent_share": 0.1714
+   "recent_share": 0.1708
   },
   {
    "keyword": "autonomous",
    "recent": 12,
    "total": 18,
-   "burst_score": 1.63,
+   "burst_score": 1.62,
    "recent_share": 0.0052
   },
   {
    "keyword": "evaluation",
-   "recent": 124,
-   "total": 199,
-   "burst_score": 1.52,
-   "recent_share": 0.0538
+   "recent": 128,
+   "total": 203,
+   "burst_score": 1.54,
+   "recent_share": 0.0553
   },
   {
    "keyword": "human",
-   "recent": 44,
-   "total": 72,
-   "burst_score": 1.49,
-   "recent_share": 0.0191
+   "recent": 45,
+   "total": 73,
+   "burst_score": 1.5,
+   "recent_share": 0.0195
   },
   {
    "keyword": "scalable",
@@ -28583,26 +28628,26 @@
    "recent": 516,
    "total": 933,
    "burst_score": 1.35,
-   "recent_share": 0.224
+   "recent_share": 0.2231
   },
   {
    "keyword": "tool",
-   "recent": 107,
-   "total": 208,
+   "recent": 108,
+   "total": 209,
    "burst_score": 1.26,
-   "recent_share": 0.0464
+   "recent_share": 0.0467
   },
   {
    "keyword": "system",
-   "recent": 348,
-   "total": 684,
+   "recent": 349,
+   "total": 685,
    "burst_score": 1.24,
-   "recent_share": 0.151
+   "recent_share": 0.1509
   },
   {
    "keyword": "analysis",
-   "recent": 243,
-   "total": 508,
+   "recent": 244,
+   "total": 509,
    "burst_score": 1.17,
    "recent_share": 0.1055
   },
@@ -28611,35 +28656,35 @@
    "recent": 95,
    "total": 198,
    "burst_score": 1.17,
-   "recent_share": 0.0412
+   "recent_share": 0.0411
   },
   {
    "keyword": "learning",
    "recent": 193,
    "total": 406,
    "burst_score": 1.16,
-   "recent_share": 0.0838
+   "recent_share": 0.0834
   },
   {
    "keyword": "real-world",
    "recent": 37,
    "total": 78,
-   "burst_score": 1.16,
-   "recent_share": 0.0161
+   "burst_score": 1.15,
+   "recent_share": 0.016
   },
   {
    "keyword": "method",
-   "recent": 484,
-   "total": 1101,
+   "recent": 485,
+   "total": 1102,
    "burst_score": 1.07,
-   "recent_share": 0.2101
+   "recent_share": 0.2097
   },
   {
    "keyword": "review",
-   "recent": 37,
-   "total": 89,
-   "burst_score": 1.01,
-   "recent_share": 0.0161
+   "recent": 38,
+   "total": 90,
+   "burst_score": 1.03,
+   "recent_share": 0.0164
   }
  ]
 }
