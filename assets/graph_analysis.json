@@ -168,7 +168,7 @@
   {
    "id": "number-theory",
    "name": "Number Theory",
-   "count": 2270,
+   "count": 2269,
    "trajectory": {
     "1859": 1,
     "1974": 1,
@@ -197,18 +197,18 @@
     "2023": 110,
     "2024": 240,
     "2025": 234,
-    "2026": 1003
+    "2026": 1002
    },
    "momentum": {
     "id": "number-theory",
     "name": "Number Theory",
-    "total": 2270,
-    "recent": 1033,
+    "total": 2269,
+    "recent": 1032,
     "prior": 231,
-    "growth_pct": 347.2,
+    "growth_pct": 346.8,
     "recent_share": 0.455,
-    "papers_per_month": 86.1,
-    "score": 392.7
+    "papers_per_month": 86.0,
+    "score": 392.3
    }
   },
   {
@@ -298,7 +298,7 @@
   {
    "id": "l-functions",
    "name": "L-Functions & Zeta",
-   "count": 1567
+   "count": 1566
   },
   {
    "id": "lean-foundation",
@@ -28080,11 +28080,6 @@
   [
    "2026-11",
    "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-11",
-   "number-theory",
    "modular-forms"
   ],
   [
@@ -28607,7 +28602,7 @@
    "recent": 128,
    "total": 203,
    "burst_score": 1.54,
-   "recent_share": 0.0553
+   "recent_share": 0.0554
   },
   {
    "keyword": "human",
@@ -28628,7 +28623,7 @@
    "recent": 516,
    "total": 933,
    "burst_score": 1.35,
-   "recent_share": 0.2231
+   "recent_share": 0.2232
   },
   {
    "keyword": "tool",
@@ -28642,7 +28637,7 @@
    "recent": 349,
    "total": 685,
    "burst_score": 1.24,
-   "recent_share": 0.1509
+   "recent_share": 0.151
   },
   {
    "keyword": "analysis",
@@ -28663,13 +28658,13 @@
    "recent": 193,
    "total": 406,
    "burst_score": 1.16,
-   "recent_share": 0.0834
+   "recent_share": 0.0835
   },
   {
    "keyword": "real-world",
    "recent": 37,
    "total": 78,
-   "burst_score": 1.15,
+   "burst_score": 1.16,
    "recent_share": 0.016
   },
   {
@@ -28677,7 +28672,7 @@
    "recent": 485,
    "total": 1102,
    "burst_score": 1.07,
-   "recent_share": 0.2097
+   "recent_share": 0.2098
   },
   {
    "keyword": "review",

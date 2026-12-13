@@ -123768,21 +123768,6 @@ papers:
     of an operator and primes as closed orbits, uses Schauder bases as a main novelty,
     and derives GRH from a new trace formula. Announced hurriedly by Ravi Vakil on
     November 20, 2026; mathematical review ongoing.
-- title: The Alpöge-Claude proof of the Riemann hypothesis explained for the Riemann
-    zeta function
-  date: 2026-11
-  url: https://www.math.uwaterloo.ca/~mrubinst/zeta-paper.pdf
-  category: number-theory
-  subcategory: l-functions
-  authors:
-  - Michael Rubinstein
-  venue: working draft
-  code_url: ''
-  project_url: ''
-  abstract: A 164-page working guide to the Alpöge-Claude proof specialized to the
-    Riemann zeta function. It deduces RH from an inequality between weighted sums
-    over primes, called M, valid on intervals from Y to Y to the 3/2, plus two estimates
-    for Dirichlet characters, and documents which inputs are taken from the Lean development.
 - title: A preliminary note on Alpöge's proposed proof of the Generalized Riemann
     Hypothesis
   date: 2026-11
