@@ -74,3 +74,4 @@ _SCRATCH/
 kg/output/
 kg/state/
 verify-sources-report.json
+.hypothesis/
