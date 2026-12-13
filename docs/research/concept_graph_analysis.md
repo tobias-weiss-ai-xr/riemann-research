@@ -1,12 +1,12 @@
 # Concept Graph Analysis
 
-**Generated:** 126 nodes, 817 edges, 1 components, 2 communities (modularity -109.993). Edges = co-occurrence.
+**Generated:** 126 nodes, 817 edges, 1 components, 2 communities (modularity -109.921). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **Number Theory** — PR 0.1157, degree 61, df 2270
-- **riemann hypothesis** — PR 0.0752, degree 56, df 828
-- **zeta function** — PR 0.0651, degree 61, df 694
+- **Number Theory** — PR 0.1157, degree 61, df 2269
+- **riemann hypothesis** — PR 0.0751, degree 56, df 827
+- **zeta function** — PR 0.0650, degree 61, df 693
 - **Spectral Theory & Graphs** — PR 0.0640, degree 66, df 1549
 - **RH Equivalences & Bridges** — PR 0.0294, degree 40, df 739
 - **critical line** — PR 0.0283, degree 42, df 203
