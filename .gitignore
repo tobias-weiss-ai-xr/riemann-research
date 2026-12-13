@@ -79,3 +79,7 @@ verify-sources-report.json
 # pipeline outputs must be tracked (freshness gate compares them)
 !statistics.json
 !docs/papers.json
+!papers.json
+!concepts.json
+!concept_graph.json
+!concept_graph_analysis.json
