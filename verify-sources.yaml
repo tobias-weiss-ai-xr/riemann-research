@@ -5,6 +5,9 @@ inputs:
     id_field: title
     url_fields: [url, code_url, project_url]
 settings:
+  cache_file: verify-sources-cache.json
+  reverify_ok_after_days: 1095
+  reverify_botblock_after_days: 90
   timeout: 20
   workers: 4
   per_host_delay: 0.5
