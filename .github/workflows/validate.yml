@@ -61,7 +61,7 @@ jobs:
 
 
       - name: Install dependencies (incl. pytest)
-        run: pip install -r requirements.txt pytest
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt pytest
 
       - name: Run unit tests
         run: python3 -m pytest
@@ -77,7 +77,7 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt
 
       # arXiv discovery is the only fetcher that currently supports a self-
       # contained --create-pr flow, so it drives the weekly PR. The other
@@ -105,7 +105,7 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt
 
       - name: Generate papers.json + stats + reports
         run: |
