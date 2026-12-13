@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-08  
-**Window:** since 2025-12 — 2313 of 5631 papers
+**Generated:** 2026-12-13  
+**Window:** since 2025-12 — 2312 of 5630 papers
 
 ## 🔥 Keyword Bursts
 
@@ -41,6 +41,6 @@
 | `number-theory/modular-forms` | 174 | 316 | 55% |
 | `machine-learning/gnn-cayley` | 274 | 521 | 53% |
 | `equivalences/weil` | 98 | 200 | 49% |
-| `number-theory/l-functions` | 700 | 1553 | 45% |
+| `number-theory/l-functions` | 699 | 1552 | 45% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

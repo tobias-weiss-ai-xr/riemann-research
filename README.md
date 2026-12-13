@@ -2636,7 +2636,6 @@ pip install dgraph-io
 - [2026] **A Signed Fourier Multiset Criterion for Local Isolation of Zeta Zeros: Actual-State Allocation and Explicit Fourier Certificates** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24089688)]
 - [2026] **Halves of the Riemann zeta function II: alignment, genealogy, and where the arithmetic enters** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23971352)]
 - [2026] **A Study of the Riemann Hypothesis Based on Stationary‑Point Analysis of Quadruple Coherent Clusters** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23850632)]
-- [2026] **The Alpöge-Claude proof of the Riemann hypothesis explained for the Riemann zeta function** *working draft* [[paper](https://www.math.uwaterloo.ca/~mrubinst/zeta-paper.pdf)]
 - [2026] **A preliminary note on Alpöge's proposed proof of the Generalized Riemann Hypothesis** *IHES preprint* [[paper](https://www.ihes.fr/~rzhang/files/GRH%20note.pdf)]
 - [2026] **Outline of Alpöge's Proof of the Generalised Riemann Hypothesis** *Hexagon preprint* [[paper](https://hexagonmath.org/2611.00812v1)]
 - [2026] **In Pursuit of a Proof of the Riemann Hypothesis: From Schur Minors and Heat Collisions to Gaussian Detectors and Signed Primes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24454607)]
