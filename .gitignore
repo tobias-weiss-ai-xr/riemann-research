@@ -75,3 +75,7 @@ kg/output/
 kg/state/
 verify-sources-report.json
 .hypothesis/
+
+# pipeline outputs must be tracked (freshness gate compares them)
+!statistics.json
+!docs/papers.json
