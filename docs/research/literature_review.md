@@ -23,6 +23,34 @@
 
 ---
 
+## 📈 Research Momentum (Last 12 Months)
+
+| Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
+|----------|------:|---------:|----------:|-------:|----------:|----------:|
+| Formalization | 78 | 63 | 2 | +3050% | 81% | 5.2 |
+| Machine Learning | 735 | 357 | 36 | +892% | 49% | 29.8 |
+| Number Theory | 2269 | 1032 | 231 | +347% | 46% | 86.0 |
+| Spectral Theory | 1549 | 486 | 133 | +265% | 31% | 40.5 |
+| Equivalences | 739 | 297 | 97 | +206% | 40% | 24.8 |
+| Dynam Systems | 260 | 77 | 26 | +196% | 30% | 6.4 |
+
+---
+
+## 🕳️ Research Gaps (Thinnest Cells)
+
+| Cell | Papers |
+|------|--------:|
+| `formalization/spectral-gaps` | 1 |
+| `number-theory/spectral-gaps` | 1 |
+| `formalization/ramanujan` | 3 |
+| `machine-learning/gnn-fullgraph` | 4 |
+| `formalization/lean-riemann` | 4 |
+| `spectral-theory/brandt-pizer` | 4 |
+| `formalization/lean-foundation` | 13 |
+| `formalization/l-functions` | 14 |
+
+---
+
 
 ## Category Insights
 
