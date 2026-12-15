@@ -61,7 +61,11 @@ jobs:
 
 
       - name: Install dependencies (incl. pytest)
-        run: pip install -r requirements.txt pytest
+        run: |
+          python3 -m pip install --user --break-system-packages -r requirements.txt pytest >/dev/null 2>&1 \
+            || python3 -m pip install --user -r requirements.txt pytest >/dev/null 2>&1 \
+            || echo "deps already provided by the system"
+          python3 -c "import yaml, requests, pytest" || { echo "missing deps"; exit 1; }
 
       - name: Run unit tests
         run: python3 -m pytest
@@ -77,7 +81,11 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          python3 -m pip install --user --break-system-packages -r requirements.txt >/dev/null 2>&1 \
+            || python3 -m pip install --user -r requirements.txt >/dev/null 2>&1 \
+            || echo "deps already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
 
       # arXiv discovery is the only fetcher that currently supports a self-
       # contained --create-pr flow, so it drives the weekly PR. The other
