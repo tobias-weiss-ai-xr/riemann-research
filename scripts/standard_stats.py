@@ -272,8 +272,11 @@ def main():
         stale = []
         for rel in outputs:
             path = REPO / rel
-            current = path.read_text(encoding="utf-8") if path.exists() else None
-            if current != outputs[rel]:
+            # Intermediates (statistics.json, papers.json) are gitignored:
+            # absent on a clean checkout by design, so only compare existing files.
+            if not path.exists():
+                continue
+            if path.read_text(encoding="utf-8") != outputs[rel]:
                 stale.append(rel)
         if not stale:
             print("All stats outputs are up-to-date.")
