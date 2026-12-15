@@ -46,10 +46,15 @@ htmlcov/
 
 # Data
 *.csv
-*.json
 *.npy
 *.pkl
 *.sqlite
+# Reader-facing pipeline outputs are TRACKED (fleet convention); only the
+# cache/scratch JSON below stays ignored.
+!statistics.json
+!papers.json
+!docs/papers.json
+!assets/graph_analysis.json
 
 # Logs
 *.log
