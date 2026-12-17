@@ -100,7 +100,7 @@
   {
    "id": "formalization",
    "name": "Proof & Formalization",
-   "count": 78,
+   "count": 76,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -113,19 +113,19 @@
     "2021": 1,
     "2022": 1,
     "2023": 1,
-    "2025": 3,
+    "2025": 1,
     "2026": 62
    },
    "momentum": {
     "id": "formalization",
     "name": "Formalization",
-    "total": 78,
+    "total": 76,
     "recent": 63,
-    "prior": 2,
-    "growth_pct": 3050.0,
-    "recent_share": 0.808,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.829,
     "papers_per_month": 5.2,
-    "score": 3130.8
+    "score": 82.9
    }
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "number-theory",
    "name": "Number Theory",
-   "count": 2269,
+   "count": 2247,
    "trajectory": {
     "1859": 1,
     "1974": 1,
@@ -196,25 +196,25 @@
     "2022": 60,
     "2023": 110,
     "2024": 240,
-    "2025": 234,
-    "2026": 1002
+    "2025": 225,
+    "2026": 989
    },
    "momentum": {
     "id": "number-theory",
     "name": "Number Theory",
-    "total": 2269,
-    "recent": 1032,
-    "prior": 231,
-    "growth_pct": 346.8,
-    "recent_share": 0.455,
-    "papers_per_month": 86.0,
-    "score": 392.3
+    "total": 2247,
+    "recent": 1016,
+    "prior": 225,
+    "growth_pct": 351.6,
+    "recent_share": 0.452,
+    "papers_per_month": 84.7,
+    "score": 396.8
    }
   },
   {
    "id": "spectral-theory",
    "name": "Spectral Theory & Graphs",
-   "count": 1549,
+   "count": 1548,
    "trajectory": {
     "1973": 1,
     "1995": 1,
@@ -244,18 +244,18 @@
     "2023": 121,
     "2024": 139,
     "2025": 130,
-    "2026": 476
+    "2026": 475
    },
    "momentum": {
     "id": "spectral-theory",
     "name": "Spectral Theory",
-    "total": 1549,
-    "recent": 486,
+    "total": 1548,
+    "recent": 485,
     "prior": 133,
-    "growth_pct": 265.4,
-    "recent_share": 0.314,
-    "papers_per_month": 40.5,
-    "score": 296.8
+    "growth_pct": 264.7,
+    "recent_share": 0.313,
+    "papers_per_month": 40.4,
+    "score": 296.0
    }
   }
  ],
@@ -288,7 +288,7 @@
   {
    "id": "hecke",
    "name": "Hecke Operators",
-   "count": 425
+   "count": 422
   },
   {
    "id": "hilbert-polya",
@@ -298,12 +298,12 @@
   {
    "id": "l-functions",
    "name": "L-Functions & Zeta",
-   "count": 1566
+   "count": 1547
   },
   {
    "id": "lean-foundation",
    "name": "Lean & Mathlib",
-   "count": 13
+   "count": 11
   },
   {
    "id": "lean-riemann",
@@ -343,7 +343,7 @@
   {
    "id": "spectral-gaps",
    "name": "Spectral Gaps",
-   "count": 113
+   "count": 112
   },
   {
    "id": "transfer-operator",
@@ -16615,11 +16615,6 @@
   [
    "2025-10",
    "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-10",
-   "number-theory",
    "modular-forms"
   ],
   [
@@ -16721,16 +16716,6 @@
    "2025-11",
    "equivalences",
    "weil"
-  ],
-  [
-   "2025-11",
-   "formalization",
-   "lean-foundation"
-  ],
-  [
-   "2025-11",
-   "formalization",
-   "lean-foundation"
   ],
   [
    "2025-11",
@@ -16860,31 +16845,6 @@
   [
    "2025-11",
    "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-11",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-11",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-11",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-11",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2025-11",
-   "number-theory",
    "modular-forms"
   ],
   [
@@ -17036,21 +16996,6 @@
    "2025-12",
    "number-theory",
    "hecke"
-  ],
-  [
-   "2025-12",
-   "number-theory",
-   "hecke"
-  ],
-  [
-   "2025-12",
-   "number-theory",
-   "hecke"
-  ],
-  [
-   "2025-12",
-   "number-theory",
-   "l-functions"
   ],
   [
    "2025-12",
@@ -17336,16 +17281,6 @@
    "2026-01",
    "number-theory",
    "hecke"
-  ],
-  [
-   "2026-01",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-01",
-   "number-theory",
-   "l-functions"
   ],
   [
    "2026-01",
@@ -18420,11 +18355,6 @@
   [
    "2026-03",
    "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-03",
-   "number-theory",
    "modular-forms"
   ],
   [
@@ -19111,11 +19041,6 @@
    "2026-04",
    "number-theory",
    "hecke"
-  ],
-  [
-   "2026-04",
-   "number-theory",
-   "l-functions"
   ],
   [
    "2026-04",
@@ -20846,11 +20771,6 @@
    "2026-05",
    "spectral-theory",
    "ramanujan"
-  ],
-  [
-   "2026-05",
-   "spectral-theory",
-   "spectral-gaps"
   ],
   [
    "2026-05",
@@ -21946,36 +21866,6 @@
    "2026-07",
    "number-theory",
    "hecke"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "hecke"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-07",
-   "number-theory",
-   "l-functions"
   ],
   [
    "2026-07",
@@ -23001,21 +22891,6 @@
    "2026-08",
    "number-theory",
    "hecke"
-  ],
-  [
-   "2026-08",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-08",
-   "number-theory",
-   "l-functions"
-  ],
-  [
-   "2026-08",
-   "number-theory",
-   "l-functions"
   ],
   [
    "2026-08",
@@ -28516,7 +28391,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 124
+   "papers": 99
   },
   {
    "name": "MED",
@@ -28581,35 +28456,35 @@
    "recent": 121,
    "total": 165,
    "burst_score": 1.79,
-   "recent_share": 0.0523
+   "recent_share": 0.0527
   },
   {
    "keyword": "framework",
-   "recent": 395,
-   "total": 577,
+   "recent": 381,
+   "total": 558,
    "burst_score": 1.67,
-   "recent_share": 0.1708
+   "recent_share": 0.166
   },
   {
    "keyword": "autonomous",
    "recent": 12,
    "total": 18,
-   "burst_score": 1.62,
+   "burst_score": 1.63,
    "recent_share": 0.0052
   },
   {
    "keyword": "evaluation",
-   "recent": 128,
-   "total": 203,
-   "burst_score": 1.54,
-   "recent_share": 0.0554
+   "recent": 124,
+   "total": 198,
+   "burst_score": 1.53,
+   "recent_share": 0.054
   },
   {
    "keyword": "human",
-   "recent": 45,
-   "total": 73,
-   "burst_score": 1.5,
-   "recent_share": 0.0195
+   "recent": 43,
+   "total": 71,
+   "burst_score": 1.48,
+   "recent_share": 0.0187
   },
   {
    "keyword": "scalable",
@@ -28620,66 +28495,66 @@
   },
   {
    "keyword": "model",
-   "recent": 516,
-   "total": 933,
-   "burst_score": 1.35,
-   "recent_share": 0.2232
-  },
-  {
-   "keyword": "tool",
-   "recent": 108,
-   "total": 209,
-   "burst_score": 1.26,
-   "recent_share": 0.0467
+   "recent": 506,
+   "total": 919,
+   "burst_score": 1.34,
+   "recent_share": 0.2205
   },
   {
    "keyword": "system",
-   "recent": 349,
-   "total": 685,
+   "recent": 341,
+   "total": 674,
    "burst_score": 1.24,
-   "recent_share": 0.151
+   "recent_share": 0.1486
   },
   {
-   "keyword": "analysis",
-   "recent": 244,
-   "total": 509,
-   "burst_score": 1.17,
-   "recent_share": 0.1055
+   "keyword": "tool",
+   "recent": 102,
+   "total": 202,
+   "burst_score": 1.23,
+   "recent_share": 0.0444
   },
   {
    "keyword": "dataset",
    "recent": 95,
-   "total": 198,
-   "burst_score": 1.17,
-   "recent_share": 0.0411
+   "total": 194,
+   "burst_score": 1.2,
+   "recent_share": 0.0414
+  },
+  {
+   "keyword": "analysis",
+   "recent": 236,
+   "total": 498,
+   "burst_score": 1.16,
+   "recent_share": 0.1028
   },
   {
    "keyword": "learning",
    "recent": 193,
    "total": 406,
    "burst_score": 1.16,
-   "recent_share": 0.0835
+   "recent_share": 0.0841
   },
   {
    "keyword": "real-world",
    "recent": 37,
    "total": 78,
    "burst_score": 1.16,
-   "recent_share": 0.016
+   "recent_share": 0.0161
   },
   {
    "keyword": "method",
-   "recent": 485,
-   "total": 1102,
+   "recent": 479,
+   "total": 1096,
    "burst_score": 1.07,
-   "recent_share": 0.2098
+   "recent_share": 0.2087
   },
   {
    "keyword": "review",
-   "recent": 38,
-   "total": 90,
-   "burst_score": 1.03,
-   "recent_share": 0.0164
+   "recent": 37,
+   "total": 87,
+   "burst_score": 1.04,
+   "recent_share": 0.0161
   }
  ]
 }
