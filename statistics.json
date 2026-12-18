@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "total_papers": 5605,
+    "total_papers": 5650,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 6,
       "subcategories": 20,
       "total_cells": 120,
-      "filled_cells": 25,
-      "saturation": 20.8,
-      "empty_cells": 95
+      "filled_cells": 26,
+      "saturation": 21.7,
+      "empty_cells": 94
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -17,29 +17,29 @@
   "by_category": {
     "dynam-systems": 260,
     "equivalences": 739,
-    "formalization": 76,
+    "formalization": 95,
     "machine-learning": 735,
-    "number-theory": 2247,
-    "spectral-theory": 1548
+    "number-theory": 2272,
+    "spectral-theory": 1549
   },
   "by_subcategory": {
     "brandt-pizer": 4,
     "cayley-graphs": 1382,
-    "gnn-cayley": 521,
+    "gnn-cayley": 522,
     "gnn-fullgraph": 4,
     "granville": 129,
-    "hecke": 422,
+    "hecke": 437,
     "hilbert-polya": 197,
-    "l-functions": 1547,
-    "lean-foundation": 11,
+    "l-functions": 1572,
+    "lean-foundation": 13,
     "lean-riemann": 4,
     "ml-hecke": 163,
     "ml-zeros": 47,
     "modular-forms": 316,
     "nyman-beurling": 213,
-    "ramanujan": 55,
+    "ramanujan": 56,
     "selberg-zeta": 17,
-    "spectral-gaps": 112,
+    "spectral-gaps": 113,
     "transfer-operator": 243,
     "verification": 18,
     "weil": 200
@@ -85,14 +85,14 @@
     "2022": 201,
     "2023": 329,
     "2024": 564,
-    "2025": 515,
-    "2026": 2244
+    "2025": 526,
+    "2026": 2278
   },
   "by_cell": {
-    "number-theory/l-functions": 1533,
+    "number-theory/l-functions": 1555,
     "spectral-theory/cayley-graphs": 1382,
     "machine-learning/gnn-cayley": 521,
-    "number-theory/hecke": 397,
+    "number-theory/hecke": 400,
     "number-theory/modular-forms": 316,
     "dynam-systems/transfer-operator": 243,
     "equivalences/nyman-beurling": 213,
@@ -100,41 +100,42 @@
     "equivalences/hilbert-polya": 197,
     "machine-learning/ml-hecke": 163,
     "equivalences/granville": 129,
-    "spectral-theory/spectral-gaps": 110,
+    "spectral-theory/spectral-gaps": 111,
     "spectral-theory/ramanujan": 52,
     "machine-learning/ml-zeros": 47,
-    "formalization/hecke": 25,
+    "formalization/hecke": 37,
     "formalization/verification": 18,
     "dynam-systems/selberg-zeta": 17,
-    "formalization/l-functions": 14,
-    "formalization/lean-foundation": 11,
+    "formalization/l-functions": 17,
+    "formalization/lean-foundation": 13,
     "machine-learning/gnn-fullgraph": 4,
     "formalization/lean-riemann": 4,
     "spectral-theory/brandt-pizer": 4,
-    "formalization/ramanujan": 3,
+    "formalization/ramanujan": 4,
     "formalization/spectral-gaps": 1,
-    "number-theory/spectral-gaps": 1
+    "number-theory/spectral-gaps": 1,
+    "formalization/gnn-cayley": 1
   },
   "emerging_themes_12m": [
     {
       "keyword": "benchmark",
-      "papers": 121
+      "papers": 124
     },
     {
       "keyword": "framework",
-      "papers": 381
+      "papers": 399
     },
     {
       "keyword": "autonomous",
       "papers": 12
     },
     {
-      "keyword": "evaluation",
-      "papers": 124
+      "keyword": "human",
+      "papers": 52
     },
     {
-      "keyword": "human",
-      "papers": 43
+      "keyword": "evaluation",
+      "papers": 130
     },
     {
       "keyword": "scalable",
@@ -142,22 +143,33 @@
     },
     {
       "keyword": "model",
-      "papers": 506
-    },
-    {
-      "keyword": "system",
-      "papers": 341
+      "papers": 522
     },
     {
       "keyword": "tool",
-      "papers": 102
+      "papers": 112
     },
     {
-      "keyword": "dataset",
-      "papers": 95
+      "keyword": "system",
+      "papers": 351
+    },
+    {
+      "keyword": "analysis",
+      "papers": 248
     }
   ],
   "momentum": [
+    {
+      "id": "formalization",
+      "name": "Formalization",
+      "total": 95,
+      "recent": 80,
+      "prior": 2,
+      "growth_pct": 3900.0,
+      "recent_share": 0.842,
+      "papers_per_month": 6.7,
+      "score": 3984.2
+    },
     {
       "id": "machine-learning",
       "name": "Machine Learning",
@@ -172,24 +184,24 @@
     {
       "id": "number-theory",
       "name": "Number Theory",
-      "total": 2247,
-      "recent": 1016,
-      "prior": 225,
-      "growth_pct": 351.6,
-      "recent_share": 0.452,
-      "papers_per_month": 84.7,
-      "score": 396.8
+      "total": 2272,
+      "recent": 1035,
+      "prior": 231,
+      "growth_pct": 348.1,
+      "recent_share": 0.456,
+      "papers_per_month": 86.2,
+      "score": 393.7
     },
     {
       "id": "spectral-theory",
       "name": "Spectral Theory",
-      "total": 1548,
-      "recent": 485,
+      "total": 1549,
+      "recent": 486,
       "prior": 133,
-      "growth_pct": 264.7,
-      "recent_share": 0.313,
-      "papers_per_month": 40.4,
-      "score": 296.0
+      "growth_pct": 265.4,
+      "recent_share": 0.314,
+      "papers_per_month": 40.5,
+      "score": 296.8
     },
     {
       "id": "equivalences",
@@ -212,17 +224,6 @@
       "recent_share": 0.296,
       "papers_per_month": 6.4,
       "score": 225.8
-    },
-    {
-      "id": "formalization",
-      "name": "Formalization",
-      "total": 76,
-      "recent": 63,
-      "prior": 0,
-      "growth_pct": null,
-      "recent_share": 0.829,
-      "papers_per_month": 5.2,
-      "score": 82.9
     }
   ],
   "category_trajectory": {
@@ -303,8 +304,8 @@
       "2021": 1,
       "2022": 1,
       "2023": 1,
-      "2025": 1,
-      "2026": 62
+      "2025": 3,
+      "2026": 79
     },
     "machine-learning": {
       "2006": 1,
@@ -354,8 +355,8 @@
       "2022": 60,
       "2023": 110,
       "2024": 240,
-      "2025": 225,
-      "2026": 989
+      "2025": 234,
+      "2026": 1005
     },
     "spectral-theory": {
       "1973": 1,
@@ -386,125 +387,125 @@
       "2023": 121,
       "2024": 139,
       "2025": 130,
-      "2026": 475
+      "2026": 476
     }
   },
   "keyword_bursts": [
     {
       "keyword": "benchmark",
-      "recent": 121,
-      "total": 165,
+      "recent": 124,
+      "total": 168,
       "burst_score": 1.79,
-      "recent_share": 0.0527
+      "recent_share": 0.0532
     },
     {
       "keyword": "framework",
-      "recent": 381,
-      "total": 558,
-      "burst_score": 1.67,
-      "recent_share": 0.166
+      "recent": 399,
+      "total": 581,
+      "burst_score": 1.66,
+      "recent_share": 0.1711
     },
     {
       "keyword": "autonomous",
       "recent": 12,
       "total": 18,
-      "burst_score": 1.63,
-      "recent_share": 0.0052
-    },
-    {
-      "keyword": "evaluation",
-      "recent": 124,
-      "total": 198,
-      "burst_score": 1.53,
-      "recent_share": 0.054
+      "burst_score": 1.62,
+      "recent_share": 0.0051
     },
     {
       "keyword": "human",
-      "recent": 43,
-      "total": 71,
-      "burst_score": 1.48,
-      "recent_share": 0.0187
+      "recent": 52,
+      "total": 80,
+      "burst_score": 1.57,
+      "recent_share": 0.0223
+    },
+    {
+      "keyword": "evaluation",
+      "recent": 130,
+      "total": 205,
+      "burst_score": 1.54,
+      "recent_share": 0.0557
     },
     {
       "keyword": "scalable",
       "recent": 18,
       "total": 32,
-      "burst_score": 1.37,
-      "recent_share": 0.0078
+      "burst_score": 1.36,
+      "recent_share": 0.0077
     },
     {
       "keyword": "model",
-      "recent": 506,
-      "total": 919,
-      "burst_score": 1.34,
-      "recent_share": 0.2205
-    },
-    {
-      "keyword": "system",
-      "recent": 341,
-      "total": 674,
-      "burst_score": 1.24,
-      "recent_share": 0.1486
+      "recent": 522,
+      "total": 939,
+      "burst_score": 1.35,
+      "recent_share": 0.2238
     },
     {
       "keyword": "tool",
-      "recent": 102,
-      "total": 202,
-      "burst_score": 1.23,
-      "recent_share": 0.0444
+      "recent": 112,
+      "total": 213,
+      "burst_score": 1.27,
+      "recent_share": 0.048
+    },
+    {
+      "keyword": "system",
+      "recent": 351,
+      "total": 687,
+      "burst_score": 1.24,
+      "recent_share": 0.1505
+    },
+    {
+      "keyword": "analysis",
+      "recent": 248,
+      "total": 513,
+      "burst_score": 1.17,
+      "recent_share": 0.1063
     },
     {
       "keyword": "dataset",
       "recent": 95,
-      "total": 194,
-      "burst_score": 1.2,
-      "recent_share": 0.0414
-    },
-    {
-      "keyword": "analysis",
-      "recent": 236,
-      "total": 498,
+      "total": 198,
       "burst_score": 1.16,
-      "recent_share": 0.1028
+      "recent_share": 0.0407
     },
     {
       "keyword": "learning",
       "recent": 193,
       "total": 406,
-      "burst_score": 1.16,
-      "recent_share": 0.0841
+      "burst_score": 1.15,
+      "recent_share": 0.0828
     },
     {
       "keyword": "real-world",
       "recent": 37,
       "total": 78,
-      "burst_score": 1.16,
-      "recent_share": 0.0161
-    },
-    {
-      "keyword": "method",
-      "recent": 479,
-      "total": 1096,
-      "burst_score": 1.07,
-      "recent_share": 0.2087
+      "burst_score": 1.15,
+      "recent_share": 0.0159
     },
     {
       "keyword": "review",
-      "recent": 37,
-      "total": 87,
-      "burst_score": 1.04,
-      "recent_share": 0.0161
+      "recent": 43,
+      "total": 95,
+      "burst_score": 1.1,
+      "recent_share": 0.0184
+    },
+    {
+      "keyword": "method",
+      "recent": 490,
+      "total": 1107,
+      "burst_score": 1.07,
+      "recent_share": 0.2101
     }
   ],
   "source_breakdown": {
     "arxiv": 5437,
-    "doi": 151,
-    "other": 17
+    "doi": 195,
+    "other": 18
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 99
+      "papers": 143
     },
     {
       "name": "MED",
@@ -574,8 +575,8 @@
         "papers": 1
       },
       {
-        "cell": "formalization/ramanujan",
-        "papers": 3
+        "cell": "formalization/gnn-cayley",
+        "papers": 1
       },
       {
         "cell": "machine-learning/gnn-fullgraph",
@@ -590,33 +591,27 @@
         "papers": 4
       },
       {
-        "cell": "formalization/lean-foundation",
-        "papers": 11
+        "cell": "formalization/ramanujan",
+        "papers": 4
       },
       {
-        "cell": "formalization/l-functions",
-        "papers": 14
+        "cell": "formalization/lean-foundation",
+        "papers": 13
       },
       {
         "cell": "dynam-systems/selberg-zeta",
         "papers": 17
       },
       {
-        "cell": "formalization/verification",
-        "papers": 18
+        "cell": "formalization/l-functions",
+        "papers": 17
       }
     ],
     "white_space": [
       {
-        "cell": "formalization/hecke",
-        "total": 25,
-        "recent": 25,
-        "recent_share": 1.0
-      },
-      {
         "cell": "formalization/l-functions",
-        "total": 14,
-        "recent": 14,
+        "total": 17,
+        "recent": 17,
         "recent_share": 1.0
       },
       {
@@ -627,21 +622,21 @@
       },
       {
         "cell": "formalization/ramanujan",
-        "total": 3,
-        "recent": 3,
+        "total": 4,
+        "recent": 4,
         "recent_share": 1.0
-      },
-      {
-        "cell": "formalization/lean-foundation",
-        "total": 11,
-        "recent": 9,
-        "recent_share": 0.82
       },
       {
         "cell": "formalization/lean-riemann",
         "total": 4,
         "recent": 3,
         "recent_share": 0.75
+      },
+      {
+        "cell": "formalization/lean-foundation",
+        "total": 13,
+        "recent": 9,
+        "recent_share": 0.69
       },
       {
         "cell": "formalization/verification",

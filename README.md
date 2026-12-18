@@ -287,6 +287,7 @@ pip install dgraph-io
   - [Ramanujan Property](#ramanujan-property)
   - [Hecke Operators](#hecke-operators)
   - [L-Functions & Zeta](#l-functions-&-zeta)
+  - [GNNs on Cayley Graphs](#gnns-on-cayley-graphs)
   - [Lean & Mathlib](#lean-&-mathlib)
   - [Lean Formalization of RH](#lean-formalization-of-rh)
   - [Formal Verification](#formal-verification)
@@ -1796,6 +1797,7 @@ pip install dgraph-io
 - [2026] **Differential Spectral Damping Gap Adaptive Regularization for Ill-Conditioned Kernel Methods** [[paper](https://arxiv.org/abs/2606.23407)]
 - [2026] **Maximum spectral gap of regular graphs with bounded essential edge-connectivity** [[paper](https://arxiv.org/abs/2606.12948)]
 - [2026] **Spectral Gap for the Binary Fixed-Margin Swap Chain** [[paper](https://arxiv.org/abs/2606.22636)] [[code](https://github.com/guanyangwang/ktv-swap-lean)]
+- [2026] **Rigorous NEXUS-RH Framework: A Research Program** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20370441)]
 - [2026] **Spectral Flow Certificates for Depth-Aware Long-Range Propagation in Graph Neural Networks** [[paper](https://arxiv.org/abs/2607.21607)]
 - [2026] **A Proof of the Riemann Hypothesis via Even Dominance of the Weil Quadratic Form** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19536076)]
 - [2026] **Equality in Fill's spectral gap problem** [[paper](https://arxiv.org/abs/2604.03937)]
@@ -2154,6 +2156,7 @@ pip install dgraph-io
 - [2026] **Quadratic residue patterns of length 4 and 5** [[paper](https://arxiv.org/abs/2607.17418)]
 - [2026] **Signs of Square-Free Fourier Coefficients of Half-Integral weight cusp forms and the Congruent Number Problem** [[paper](https://arxiv.org/abs/2607.24263)]
 - [2026] **The Eichler--Selberg trace formula for Hilbert cusp forms, the class numbers of quartic CM fields, and their distributions** [[paper](https://arxiv.org/abs/2607.01957)]
+- [2026] **The Read-Budget of an L-Function √(Analytic Conductor) as the Universal Cost of a Read, from Elliptic Curves to the Critical Line — with the Rank, the Coefficient, and the Conductor Sorted into Their Layers** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21277034)]
 - [2026] **The Riemann Hypothesis as a Symmetry Requirement of the Physical Vacuum** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21285829)]
 - [2026] **Twisted Siegel-Weil formulas for GL_2 over non-Galois quartic CM fields** [[paper](https://arxiv.org/abs/2607.16893)]
 - [2026] **Revisiting Ammann bars: new aperiodic tile sets** [[paper](https://arxiv.org/abs/2607.14693)]
@@ -2204,6 +2207,8 @@ pip install dgraph-io
 
 ##### 2025
 
+- [2025] **A Self-Adjoint Operator for Riemann Zeros via φ-Weighted Toeplitz Positivity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18057950)]
+- [2025] **A Spectral Characterization of Riemann Zeros via φ-Weighted Toeplitz Matrices** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18057718)]
 - [2025] **Degeneracy and Sato-Tate groups of y^2=x^{p^2}-1** [[paper](https://arxiv.org/abs/2512.03299)]
 - [2025] **First Moment of Quadratic Hecke L-Functions with Lower Order Term** [[paper](https://arxiv.org/abs/2512.22509)]
 - [2025] **Second Moment of Central Values of Half-Integral Weight Modular Forms and Subconvexity** [[paper](https://arxiv.org/abs/2512.20483)]
@@ -2536,6 +2541,9 @@ pip install dgraph-io
 - [2026] **Semilinear symplectic splitting subspaces and self-adjoint matrix atoms** [[paper](https://arxiv.org/abs/2612.01576)]
 - [2026] **Odd zeta values and the secant kernel, II: Euler--secant moment constants and the arithmetic of Gudermann pairs** [[paper](https://arxiv.org/abs/2612.03572)]
 - [2026] **The Logarithmic Zeta Function over Primes: Σ_p (log p)^{−x}, Its Sheets, Zeros and Closed Forms** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24859079)]
+- [2026] **The Riemann Hypothesis: A Safe-Slice Working Paper** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25172687)]
+- [2026] **Connexion between Riemann and Twin Primes, and XXX Twin Prime little Conjectures** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25265024)]
+- [2026] **Local Weil Positivity, Canonical Systems, and Prime-Free Bochner Monotonicity for the Weight-One Newform f₂₃** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25028215)]
 - [2026] **A Fully Polynomial Approximation Algorithm for the Sherrington-Kirkpatrick Model** [[paper](https://arxiv.org/abs/2611.05446)]
 - [2026] **A secondary term in the first moment of primitive cubic Dirichlet L-functions** [[paper](https://arxiv.org/abs/2611.01451)]
 - [2026] **Almost primes in short intervals and averages of long Dirichlet polynomial approximations to (ζ'/ζ)^{k}** [[paper](https://arxiv.org/abs/2611.05000)]
@@ -2942,9 +2950,12 @@ pip install dgraph-io
 - [2026] **Support Contraction for Well-Supported Nash Equilibria** [[paper](https://arxiv.org/abs/2608.00453)]
 - [2026] **The \Omega_G Operator Proof: A Hybrid Hilbert Space Model for Multi-Channel Field Mechanics and Singular Regularization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21866825)]
 - [2026] **The Local Four-Square Problem over \mathbb{Z}_{p^k}** [[paper](https://arxiv.org/abs/2608.01999)]
+- [2026] **The Non-Linear Maier Matrix Method: Geometric Gnomons, Hessian Amplification, and the Spectral-Geometric Resonance of the Riemann Zeros** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21758720)]
+- [2026] **The Non-Linear Maier Matrix Topology: Geometric Gnomons, Hessian Amplification, and the Spectral-Geometric Resonance of the Riemann Zeros** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21759418)]
 - [2026] **The Number of Curves of Genus 2 with a Given Refined Humbert Invariant** [[paper](https://arxiv.org/abs/2608.24122)]
 - [2026] **The Spiral Convergence of the Polylogarithmic Deformation Family of the Riemann Zeta Function: Proof of the Riemann Hypothesis and the Simple Zeros Conjecture** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21960475)]
 - [2026] **Uniform bounds on prime levels of abelian division fields of elliptic curves over number fields without rationally defined CM** [[paper](https://arxiv.org/abs/2608.12709)]
+- [2026] **Verified Interval SDP and Domain-Separated Sum-of-Squares Minorants for Critical Line Proportions of the Riemann Zeta Function** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21915211)]
 - [2026] **Weil positivity in compact windows: certified two-sided bounds and a Landau--Widom decay law** [[paper](https://arxiv.org/abs/2608.24827)]
 - [2026] **Weyl Subconvexity for GL_2 with Simple Supercuspidal Ramification** [[paper](https://arxiv.org/abs/2608.04982)]
 - [2026] **General Overview of Sexagesimal Harmony Mathematics (MAS): Principles, Structure, and Multidisciplinary Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21793342)]
@@ -2992,11 +3003,15 @@ pip install dgraph-io
 - [2026] **On the Fractional Parts of Polynomials Modulo p** [[paper](https://arxiv.org/abs/2607.21259)]
 - [2026] **On the role of higher roots in prime ideal races** [[paper](https://arxiv.org/abs/2607.23150)]
 - [2026] **On the size of h-fold sumsets** [[paper](https://arxiv.org/abs/2607.29535)]
+- [2026] **Operator-Theoretic and Computational Realizations of the Riemann Hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21143338)]
+- [2026] **Operator-Theoretic and Computational Realizations of the Riemann Hypothesis Expanded** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21144644)]
+- [2026] **Operator-Theoretic Factorizations and the Positivity Constraints of Spectral Measures** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21251899)]
 - [2026] **p-adic multiple L-functions and twisted multiple Bernoulli numbers** [[paper](https://arxiv.org/abs/2607.04086)]
 - [2026] **Packing Linear Programs and Fractional Knapsack using Comparison Oracles** [[paper](https://arxiv.org/abs/2607.19557)]
 - [2026] **Perturbed Beta Corners Process** [[paper](https://arxiv.org/abs/2607.27810)]
 - [2026] **Query Complexity of Hypergraph Connectivity and Learnability using CUT Oracles** [[paper](https://arxiv.org/abs/2607.01216)]
 - [2026] **Ramanujan-type identities for alternating Hurwitz zeta functions** [[paper](https://arxiv.org/abs/2607.03490)]
+- [2026] **Recursive Harmonic Topology: A Unified Field Theory of Computational Ontology, Biological Resonance, And Interface Physics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21227816)]
 - [2026] **Redundant moments of non-melonic random tensor models: simplifying the tensor bootstrap** [[paper](https://arxiv.org/abs/2607.28518)]
 - [2026] **Riemann Hypothesis- Energy Zero-Tracking (WITH TEST CODE ) and Prime Synchronization (Part 2)** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.33086495.v1)]
 - [2026] **Riemann Hypothesis- Energy Zero-Tracking (WITH TEST CODE) and Prime Synchronization (Part 2)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21554790)]
@@ -3009,6 +3024,7 @@ pip install dgraph-io
 - [2026] **The Fine-Structure Hierarchy of Prime Biases and the Universal Dominance of -1 \pmod N** [[paper](https://arxiv.org/abs/2607.28931)]
 - [2026] **The mean value of the digits of 1/p** [[paper](https://arxiv.org/abs/2607.13663)]
 - [2026] **The Mirror: verified classical structure of the Riemann zeta function - checks, figures, and verification reports** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21495044)]
+- [2026] **The NEXUS-RH Framework: Arithmetic-Moment Stieltjes Pipeline and the Spectral Resolution of Riemann Zeros** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21154898)]
 - [2026] **Vertex volumes, lattice-minima tails, and height zeta functions for the standard arithmetic quotient of \operatorname{PGL}_d** [[paper](https://arxiv.org/abs/2607.28433)]
 - [2026] **A note on a conjecture of Ng** [[paper](https://arxiv.org/abs/2606.12376)]
 - [2026] **A note on large values of Dirichlet L-functions for characters of fixed order at 1/2&lt;σ\leq 1** [[paper](https://arxiv.org/abs/2606.09818)]
@@ -3120,6 +3136,7 @@ pip install dgraph-io
 - [2026] **Picking up the partial sums of the Möbius function problem with probabilistic number theory** [[paper](https://arxiv.org/abs/2604.23517)]
 - [2026] **Regularization of Divergent Power Sums via Fractional Extension of Differential Generators** [[paper](https://arxiv.org/abs/2604.23544)]
 - [2026] **Small gaps between consecutive zeros of the Riemann zeta-function** [[paper](https://arxiv.org/abs/2604.05733)]
+- [2026] **The Primorial Compile Algebra and Meta-Computational Ontology: Structural Completeness in Prime Gap Distributions** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19886655)]
 - [2026] **The Schwarz function and the shrinking of the Szegő curve: electrostatic, hydrodynamic, and random matrix models** [[paper](https://arxiv.org/abs/2604.07832)]
 - [2026] **The Thue-Morse Transform** [[paper](https://arxiv.org/abs/2604.06243)]
 - [2026] **Zero-Freeness of the Hard-Core Model with Bounded Connective Constant** [[paper](https://arxiv.org/abs/2604.02746)]
@@ -3145,6 +3162,7 @@ pip install dgraph-io
 - [2026] **p-adic L-functions for elliptic curves over global function fields** [[paper](https://arxiv.org/abs/2603.10576)]
 - [2026] **Paratrophic Determinants over \mathbb{Z}/N\mathbb{Z} via Discrete Fourier Transform** [[paper](https://arxiv.org/abs/2603.14795)]
 - [2026] **PhaseJumps: fast computation of zeros from planar grid samples** [[paper](https://arxiv.org/abs/2603.13158)]
+- [2026] **Quaternionic Spin from Painter's Idea Sketch** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18933731)]
 - [2026] **Relative integral spinor norm groups over dyadic local fields** [[paper](https://arxiv.org/abs/2603.01671)]
 - [2026] **Stability and Bifurcation Analysis of Nonlinear PDEs via Random Projection-based PINNs: A Krylov-Arnoldi Approach** [[paper](https://arxiv.org/abs/2603.21568)]
 - [2026] **The p-Dissection of a Product of Quintuple Products** [[paper](https://arxiv.org/abs/2603.04666)]
@@ -3186,7 +3204,9 @@ pip install dgraph-io
 - [2026] **On the Zeros of the Riemann Zeta Function with Two Ordinate Shifts** [[paper](https://arxiv.org/abs/2601.15610)]
 - [2026] **Online Linear Programming with Replenishment** [[paper](https://arxiv.org/abs/2601.14629)]
 - [2026] **Precision autotuning for linear solvers via contextual bandit-based RL** [[paper](https://arxiv.org/abs/2601.00728)]
+- [2026] **Riemann Hypothesis Proof via H4 Weierstrass Geometric Fields** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18136282)]
 - [2026] **The Zero-Density Convergence Theorem - A Spectral-Probabilistic Hybrid Approach** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18121391)]
+- [2026] **🔢 Riemann Hypothesis: Mathematical Proof via Weil Positivity Criterion** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18137446)]
 
 ##### 2025
 
@@ -3210,25 +3230,32 @@ pip install dgraph-io
 - [2025] **Secondary Term for the Mean Value of Maass Special L-values** [[paper](https://arxiv.org/abs/2512.24028)]
 - [2025] **Some explicit values of a q-multiple zeta function whose denominator power is not uniform** [[paper](https://arxiv.org/abs/2512.06672)]
 - [2025] **Spectral Reciprocity: A Fourier--Analytic Approach** [[paper](https://arxiv.org/abs/2512.03305)]
+- [2025] **The Horizon Project A Spectral Architecture for the Riemann Hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17883239)]
 - [2025] **Twisted character formula for toral supercuspidal representations** [[paper](https://arxiv.org/abs/2512.20525)]
 - [2025] **A round of Pintz to celebrate oscillations in sums** [[paper](https://arxiv.org/abs/2511.09978)]
 - [2025] **Asymptotic analysis of a Family of Painlevé Functions with Applications to CUE Derivative Moments** [[paper](https://arxiv.org/abs/2511.18118)]
 - [2025] **Asymptotic models for time-domain scattering by small particles of arbitrary shapes** [[paper](https://arxiv.org/abs/2511.11103)]
 - [2025] **Average hardness of SIVP for module lattices of fixed rank** [[paper](https://arxiv.org/abs/2511.13659)]
 - [2025] **Average shifted convolution sum for GL(d_1)\times GL(d_2)** [[paper](https://arxiv.org/abs/2511.23096)]
+- [2025] **Causal Unification of Goldbach via the Arithmetic Hamiltonian Hzeta** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17718231)]
 - [2025] **From Bound States to Resonances: A Computational Roadmap for Testing the Riemann Hypothesis via Quantum Scattering** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17682583)]
 - [2025] **Lower Bounds on High Moments of Twisted Fourier coefficients of Modular Forms** [[paper](https://arxiv.org/abs/2511.02344)]
 - [2025] **p-adic multiple zeta values and binomial multiple harmonic sums** [[paper](https://arxiv.org/abs/2511.23255)]
 - [2025] **Polynomial Algorithms for Simultaneous Unitary Similarity and Equivalence** [[paper](https://arxiv.org/abs/2511.19439)]
+- [2025] **Prime Deterministic Flow Law** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17766307)]
+- [2025] **Prime Fluctuations as an Arithmetic Schrödinger Flow: High-Precision Numerical Verification up to 10^{18} and Stability Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17641610)]
 - [2025] **Riemann Hypothesis for Non-Abelian Zeta Functions of Genus 2 Curves** [[paper](https://arxiv.org/abs/2511.06729)]
 - [2025] **Some error estimates for semidiscrete finite element approximations of stable solutions to mean field game systems** [[paper](https://arxiv.org/abs/2511.13352)]
 - [2025] **Stationary phase analysis for analytic newvectors and application to subconvexity problems** [[paper](https://arxiv.org/abs/2511.22644)]
+- [2025] **The Arithmetic Clock: A Physical Hamiltonian for Prime Numbers and its Additive Corollaries** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17716295)]
+- [2025] **The Prime Cosmic Web Law** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17766265)]
 - [2025] **The Riemann Hypothesis Emerges in Dynamical Quantum Phase Transitions** [[paper](https://arxiv.org/abs/2511.11199)]
 - [2025] **Uniform bounds on the level of cyclotomic division fields of elliptic curves** [[paper](https://arxiv.org/abs/2511.23381)]
 - [2025] **Variational Principles for the Helmholtz equation: application to Finite Element and Neural Network approximations** [[paper](https://arxiv.org/abs/2511.13217)]
 - [2025] **Variations of the Hardy Z-Function and the Montgomery Pair Correlation Conjecture** [[paper](https://arxiv.org/abs/2511.18275)]
 - [2025] **Zeta Spectral Triples** [[paper](https://arxiv.org/abs/2511.22755)]
 - [2025] **Zeta Zeros on the Critical Line** [[paper](https://arxiv.org/abs/2511.20059)]
+- [2025] **A Multi-Domain Resolution of the Generalized Riemann Hypothesis: Spectral Construction, Motivic Descent, and Topological Sealing via the (ARK) Agnostic Replication Kit** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19277353)]
 - [2025] **A Note on Algorithms for Computing p_n** [[paper](https://arxiv.org/abs/2510.16285)]
 - [2025] **A Novel Algorithm for Representing Positive Semi-Definite Polynomials as Sums of Squares with Rational Coefficients** [[paper](https://arxiv.org/abs/2510.01568)]
 - [2025] **A Unitary Resolution of the Generalized Riemann Hypothesis: Spectral Operator Realization, Motivic Descent, and the Topological Atiyah-Singer Seal via the (ARK) Agnostic Replication Kit** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19703407)]
@@ -6812,6 +6839,7 @@ pip install dgraph-io
 ##### 2026
 
 - [2026] **Hybrid Formal-Numerical Verification of Guy Robin's Inequality up to 10^(7.817 × 10^9) via Lean 4 Colossal Abundant Interpolation and Self-Certified OpenMP C99 Kernels** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24731507)]
+- [2026] **MATHPOLIS — VŨ TRỤ TOÁN HỌC: Tuyên ngôn về nhiệm vụ của toán học thời AI** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24982462)]
 - [2026] **The Art of Mathematical Smuggling: Alpöge's Secret and the Virtues of a Stolen Proof : Bridging Automorphic Forms and Formal Verification** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24482551)]
 - [2026] **Lean4-Formalized Unconditional Proof of the Strong Goldbach Conjecture 1+1 — Based on the Circle Method, von Mangoldt Weight Substitution, Laplace–Mellin Duality, and Ramanujan–Mertens Cancellation and the Two-Dimensional Oscillatory Integral** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23086460)]
 
@@ -6827,6 +6855,17 @@ pip install dgraph-io
 - [2026] **AST.LEFM and the Riemann Hypothesis: A Lean-Verified Tail Reformulation with Certified Computation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24859828)]
 - [2026] **AST.LEFM and the Riemann Hypothesis: A Lean-Verified Tail Reformulation with Certified Computation - v8.1** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24892208)]
 - [2026] **kerr-zeta-lean: Lean 4 formalizations in analytic number theory (the first zero of zeta; Tao's constant C₈ = 2/log γ₁; Lindelöf, Mertens, Liouville, von Koch; explicit formula; Hadamard product; Riemann–von Mangoldt)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24894730)]
+- [2026] **A Lean 4 Formalization of Landau's One-Sided Criterion for the Riemann Hypothesis via the Chebyshev Function ψ** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25007115)]
+- [2026] **A Lean 4 Formalization of Landau's One-Sided Criterion for the Generalized Riemann Hypothesis for Dirichlet L-Functions.** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25101427)]
+- [2026] **The Prime Number Theorem in the Exponent Ladder and a Twisted Scan to 1010: A Lean 4 Formalization with Numerical Evidence** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24970644)]
+- [2026] **The Strip and the Ladder Exponent for Dirichlet L-functions: A Lean 4 Formalization with Numerical Evidence** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24964741)]
+- [2026] **A zero of the Davenport–Heilbronn function off the critical line, proved in Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25022029)]
+- [2026] **Exact Zero-Float BigInt Hermite-Bezoutiant LDL^T and Bareiss Certification of Riemann-Jensen Polynomial Hyperbolicity (d = 2..8, n = 0..32) and Turan Inequalities in Pure Seeded Omega and Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24963293)]
+- [2026] **Independent Multi-Kernel Auditing, Specification Governance, and Human-Readable Distillation of Frontier Formal Mathematics: Evaluation on a Twelve-Conjecture, 15,848-Module Lean 4 Corpus** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25291846)]
+- [2026] **Verified, Faithful, Understood: An Independent Audit of the grh-compact Lean Proof and a Comparison with AST.LEFM** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24967353)]
+- [2026] **OEIS A186705(25) = 72 (25-point unit distances, conditional), Erdős Problem #373 and other abc consequences in Lean, with OEIS conjecture proofs (snapshot of 17 December 2026)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24971376)]
+- [2026] **The Conditions of Meaningful Verification: Artificial Intelligence, Formal Reasoning and Epistemic Authority** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25310689)]
+- [2026] **Automorphic, Arithmetic, and Dynamical Corollaries of Alpöge's 41 Statements: Even Icosahedral Maass Automorphy, Sublogarithmic Selmer Bounds, and Explicit KAM Small Divisors** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24978035)]
 - [2026] **The Riemann Hypothesis: A Mathematical Reconstruction of the 2026 Lean Formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24445937)]
 - [2026] **Schoenfeld's bounds for psi and theta from the formalized Riemann hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24606896)]
 - [2026] **Riemann Hypothesis Proved (Alpöge 2026): Independent Lean 4 Rebuild and ERH Proved for All Quadratic Fields** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24422615)]
@@ -6838,6 +6877,7 @@ pip install dgraph-io
 - [2026] **A Lean 4 Formalization of the 1+2 Problem under Dirichlet GRH for N ≥ 4 × 10¹⁸** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24667646)]
 - [2026] **Probabilistic-Combinatorial Logic of Counting & Observer Inversion Paradoxes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24217917)]
 - [2026] **Full-Archive AST Stratification, Pinned Mathlib Boundary Audit, and Deep Hub Decompilation of the 17.37M-Line Alpöge-Claude Riemann Hypothesis Formalization** *Hexagon* [[paper](https://hexagonmath.org/2611.00881)]
+- [2026] **s = Δ: The Riemann CFT** *PhilPapers (PhilPapers Foundation)* [[paper](https://philarchive.org/rec/TOUSDE)]
 - [2026] **The Seven Millennium Problems — Closed Cells and Empty Cells, Certified Computations around the Riemann Hypothesis and Formal Verification in the Lean Kernel** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23750189)]
 - [2026] **A kernel-checked bound Lambda <= 9/32 for the de Bruijn-Newman constant from OpenAI's quasi-Riemann hypothesis; v1.1: Lambda <= 0.2811857 from Liu's improved half-plane** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23269134)]
 - [2026] **Newman's conjecture, kernel-checked: Lambda >= 0 for the de Bruijn-Newman constant in Lean 4 along Dobner's proof** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23287832)]
@@ -6856,17 +6896,28 @@ pip install dgraph-io
 - [2026] **The Mathematical Visionary — What Should a Mathematician Do When AI Can Prove? (Nhà toán học có tầm nhìn — Nhà toán học nên làm gì khi AI có thể chứng minh?)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24762408)]
 - [2026] **AST.LEFM and the Riemann Hypothesis: A Lean-Verified Tail Reformulation with Certified Computation - v4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24881673)]
 - [2026] **AST.LEFM and the Riemann Hypothesis: A Lean-Verified Tail Reformulation with Certified Computation - V1 & v2** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24866542)]
+- [2026] **A Human-Readable Mathematical Reconstruction of the Formal Lean 4 Proof of the Generalized Riemann Hypothesis: Double-Sided Twisted Lattice Covolume Balance and Level-Prime Factorial Cancellation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25191139)]
 - [2026] **On the Exceptional Set in the Binary Goldbach Problem in Arithmetic Progressions of Arbitrary Modulus under GRH, and Its Formalization in Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24630114)]
 - [2026] **A Sharpened Conditional Lower Bound on the Proportion of Distinct Zeros of zeta(s) via Extended Cubic Schur-Horn Majorization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24657737)]
 - [2026] **Certified Fourier bounds for the least quadratic nonresidue** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24408856)]
 - [2026] **Mathematical Blueprint and 240-Declaration Kernel Index for the Alpöge–Claude Lean 4 Proof of the Riemann Hypothesis** *Hexagon* [[paper](https://hexagonmath.org/2611.01031)]
+- [2026] **Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates (v1.2.0)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24657362)]
 - [2026] **On the single-family pairing constant for L(s, χ₅): conditional bounds, numerical evidence, and a Lean 4 formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23793084)]
 - [2026] **RHFormalization: Reducing the Riemann Hypothesis to an Operator Boundedness Condition, Machine-Certified in Lean 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23264067)]
 - [2026] **Riemann Hypothesis via Self-Dual Trace Confinement: A Conditional Closure** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20713534)]
 - [2026] **Riemann Hypothesis Proof via Causal Scattering on the Modular Surface under Topological Vacuum Electrodynamics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23446312)]
 - [2026] **Project HiveMind: A System Design for Decentralized Sparse Mixture-of-Experts Training with DiLoCo-Style Outer Optimization on 8 GB Consumer GPUs** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23597697)]
 - [2026] **Decoding the Critical Threshold: From Geometric Closure to Pure Spectral Horizons A Unified Methodological Architecture for Riemann, Birch–Swinnerton-Dyer, Navier–Stokes, Yang–Mills, and Hodge** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23425499)]
+- [2026] **RENASCENT-Q Theory v.55 Extension: Escalado Exacto Multiespecie por Reducción de Laplace, Dinámica de Despolarización y Compuerta Metabólica Ponderada por D_KL, Triangularización de Walsh–Hadamard y Certificación Formal en Lean 4 (237 Teoremas)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22654083)]
 - [2026] **SIDE-kernel: Lean 4 formalization of the SIDE reduction of the Riemann Hypothesis by mechanism exclusion** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19674312)]
+
+[⬆ Back to top](#paper-list)
+
+#### GNNs on Cayley Graphs
+
+##### 2026
+
+- [2026] **A machine-verified positivity certificate: the primes 2 and 3 force spectral mass near the first Riemann zero (Lean 4 + Arb)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25214070)]
 
 [⬆ Back to top](#paper-list)
 
@@ -6886,6 +6937,8 @@ pip install dgraph-io
 ##### 2025
 
 - [2025] **Two-Regime Elimination of Zeros from the Critical Strip: An Unconditional Far-Field Certificate and Effective Near-Field Barrier for the Riemann Hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18112047)]
+- [2025] **pooriahassanpour0-bit/Reflective_Number_Theory: The Eternal Unified Circle (FULL LEAN 4 GREEN)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17822746)]
+- [2025] **pooriahassanpour0-bit/Reflective_Number_Theory:EternalUnifiedCircle.lean** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17829867)]
 
 ##### 2019
 

@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-17  
-**Corpus:** 5,605 papers across 6 categories
+**Generated:** 2026-12-18  
+**Corpus:** 5,650 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,15 +11,15 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Number Theory | 2247 |
-| 2 | Spectral Theory & Graphs | 1548 |
+| 1 | Number Theory | 2272 |
+| 2 | Spectral Theory & Graphs | 1549 |
 | 3 | RH Equivalences & Bridges | 739 |
 | 4 | Machine Learning | 735 |
 | 5 | Dynamical Systems | 260 |
-| 6 | Proof & Formalization | 76 |
+| 6 | Proof & Formalization | 95 |
 
 **Time span:** 1859–2026 (median year 2006)
-**Dominant aspects:** L-Functions & Zeta (1547), Cayley Graphs (1382), GNNs on Cayley Graphs (521)
+**Dominant aspects:** L-Functions & Zeta (1572), Cayley Graphs (1382), GNNs on Cayley Graphs (522)
 
 ---
 
@@ -27,12 +27,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
+| Formalization | 95 | 80 | 2 | +3900% | 84% | 6.7 |
 | Machine Learning | 735 | 357 | 36 | +892% | 49% | 29.8 |
-| Number Theory | 2247 | 1016 | 225 | +352% | 45% | 84.7 |
-| Spectral Theory | 1548 | 485 | 133 | +265% | 31% | 40.4 |
+| Number Theory | 2272 | 1035 | 231 | +348% | 46% | 86.2 |
+| Spectral Theory | 1549 | 486 | 133 | +265% | 31% | 40.5 |
 | Equivalences | 739 | 297 | 97 | +206% | 40% | 24.8 |
 | Dynam Systems | 260 | 77 | 26 | +196% | 30% | 6.4 |
-| Formalization | 76 | 63 | 0 | — | 83% | 5.2 |
 
 ---
 
@@ -42,12 +42,12 @@
 |------|--------:|
 | `formalization/spectral-gaps` | 1 |
 | `number-theory/spectral-gaps` | 1 |
-| `formalization/ramanujan` | 3 |
+| `formalization/gnn-cayley` | 1 |
 | `machine-learning/gnn-fullgraph` | 4 |
 | `formalization/lean-riemann` | 4 |
 | `spectral-theory/brandt-pizer` | 4 |
-| `formalization/lean-foundation` | 11 |
-| `formalization/l-functions` | 14 |
+| `formalization/ramanujan` | 4 |
+| `formalization/lean-foundation` | 13 |
 
 ---
 
@@ -56,7 +56,7 @@
 
 ### Number Theory (`number-theory`)
 
-**Corpus size:** 2247 papers
+**Corpus size:** 2272 papers
 
 **Recent papers:**
 
@@ -68,7 +68,7 @@
 
 ### Spectral Theory & Graphs (`spectral-theory`)
 
-**Corpus size:** 1548 papers
+**Corpus size:** 1549 papers
 
 **Recent papers:**
 
@@ -116,7 +116,7 @@
 
 ### Proof & Formalization (`formalization`)
 
-**Corpus size:** 76 papers
+**Corpus size:** 95 papers
 
 **Recent papers:**
 
