@@ -1,3 +1,6 @@
+permissions:
+  contents: write  # generated-outputs heal pushes artifacts
+
 name: Validate Papers
 
 on:
