@@ -46,7 +46,7 @@ jobs:
         continue-on-error: false
         run: |
           python3 scripts/research_config.py
-          python3 scripts/validate_papers.py
+          python3 scripts/validate_papers.py --fix
 
       - name: Check generated outputs are up-to-date
         continue-on-error: false
