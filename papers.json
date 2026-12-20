@@ -701,6 +701,30 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
+  "title": "Simple zeros of Dirichlet L-functions to a prime modulus: a Lean 4 formalization of the Conrey–Ghosh–Gonek bound",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25375795",
+  "category": "formalization",
+  "subcategory": "hecke",
+  "authors": [
+   "Fredrik Prüzelius"
+  ],
+  "abstract": "Lean 4 and Mathlib formalization of Theorem 1.1 of the paper \"Simple zeros of Dirichlet L-functions to a prime modulus: the Conrey–Ghosh–Gonek bound\" (doi:10.5281/zenodo.24958074). Let q be a prime and let χ run over the q − 2 non-principal Dirichlet characters modulo q. Fix A ≥ 1 and T₀ > 0. As q → ∞, at least 19/27 − o(1) of the zeros of the L(s, χ) with ordinate in [−T, T], counted with multiplicity and summed over χ, are simple, uniformly for T₀ ≤ T ≤ (log q)^A. Two formal statements. ZetaGap.Paper1.theorem11_M8 (lean/ZetaGap) proves the theorem from the generalised Riemann hypothesis for Dirichlet L-functions, in the wording of the Lean proof of that hypothesis. Unconditional.theorem11 (lean/Unconditional) composes it with that proof (github.com/lsernau/grh-lean, compact edition, commit 72fead10, a dependency fetched by the build tool, not included) and has no hypothesis. Both depend only on the axioms propext, Classical.choice and Quot.sound. Lean v4.35.0, Mathlib 56a00585. Size and checks. About 64,000 lines of Lean for paper 1 (200 files). The formal statements were reviewed against the paper by hostile reviews (lean/ZetaGap/*HOSTILE*.md), including tests that the hypothesis is not vacuous and that no junk value of a Mathlib definition makes the conclusion trivial, and the composition by a separate review (lean/Unconditional/COMPOSITION-HOSTILE-FABLE.md). The CGG mollifier method was formalized earlier for the Riemann zeta-function by Knausgård (Riemann.fail, 23 November 2026); this formalization is the first known to us in a family of Dirichlet L-functions. Files. A snapshot of the public project repository (github.com/pruzze/zeta-explorations-public, commit 4825e3c): the Lean developments under lean/, with build instructions in lean/ZetaGap/README.md and lean/Unconditional/README.md, and the rest of the project's working record (the main paper's notes, audits and scripts) as in the earlier snapshots of doi:10.5281/zenodo.21980224. Status. The proofs were written by AI agents (Anthropic's Claude, models Opus and Fable) under the author's direction; the statements were reviewed against the paper by further agents. No human specialist has read the proofs; the Lean kernel has checked them. The proof of the generalised Riemann hypothesis used by the unconditional statement is third-party work and is trusted here as a machine-checked dependency.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "A First-Quadrant L²-Energy Equivalence for the Mertens Function and an Orthogonal Obstruction for Odd Rademacher Waves",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25397371",
+  "category": "formalization",
+  "subcategory": "ramanujan",
+  "authors": [
+   "Eric Nahuel Coronel"
+  ],
+  "abstract": "We present a geometric-spectral reformulation of the critical Mertens bound |B(N)| = O_ε(N^(1/2+ε))—classically equivalent to the Riemann Hypothesis—restricted to the first quadrant [0, 1/4], together with a complete, sorry-free formal verification in Lean 4 / Mathlib (v4.38.0-rc1). Starting from the Ramanujan–Kluyver projection and an elementary reduction of B(N) to odd integers in (N/2, N], we represent B(N) as a first-quadrant integral against sin(2πξ) and decompose the resulting odd-octave parity flow Δ_Flow(N, ξ) into a Level Zero term (1/2)B(N), a fast zone Z_Fast, and odd Rademacher echoes Z_Echo whose L²([0, 1/4]) Gram matrix is governed by the Smith–Jordan GCD kernel gcd(c₁, c₂)² / (16 c₁ c₂). We establish a Franel–Landau-type equivalence between the critical Mertens hypothesis and the L²([0, 1/4]) quadratic energy bound ∫₀^(1/4) Δ_Flow(N, ξ)² dξ = O_ε(N^(1+2ε)). Furthermore, we prove an exact L²([0, 1/4]) orthogonal obstruction: every odd Rademacher wave s_Rad(2cξ) with c ≥ 3 is orthogonal to sin(2πξ) on [0, 1/4], yielding a uniform lower bound of √2 / (2π) for approximating the Level Zero wave by any finite linear combination of odd echoes. All 22 public theorems are mechanically verified in Lean 4 using only the standard axioms (propext, Classical.choice, Quot.sound). Companion formalization: https://doi.org/10.5281/zenodo.25397284",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
   "title": "A Fully Polynomial Approximation Algorithm for the Sherrington-Kirkpatrick Model",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.05446",

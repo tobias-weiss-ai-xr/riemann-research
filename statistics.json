@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5650,
+    "total_papers": 5652,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 6,
@@ -17,7 +17,7 @@
   "by_category": {
     "dynam-systems": 260,
     "equivalences": 739,
-    "formalization": 95,
+    "formalization": 97,
     "machine-learning": 735,
     "number-theory": 2272,
     "spectral-theory": 1549
@@ -28,7 +28,7 @@
     "gnn-cayley": 522,
     "gnn-fullgraph": 4,
     "granville": 129,
-    "hecke": 437,
+    "hecke": 438,
     "hilbert-polya": 197,
     "l-functions": 1572,
     "lean-foundation": 13,
@@ -37,7 +37,7 @@
     "ml-zeros": 47,
     "modular-forms": 316,
     "nyman-beurling": 213,
-    "ramanujan": 56,
+    "ramanujan": 57,
     "selberg-zeta": 17,
     "spectral-gaps": 113,
     "transfer-operator": 243,
@@ -86,7 +86,7 @@
     "2023": 329,
     "2024": 564,
     "2025": 526,
-    "2026": 2278
+    "2026": 2280
   },
   "by_cell": {
     "number-theory/l-functions": 1555,
@@ -103,15 +103,15 @@
     "spectral-theory/spectral-gaps": 111,
     "spectral-theory/ramanujan": 52,
     "machine-learning/ml-zeros": 47,
-    "formalization/hecke": 37,
+    "formalization/hecke": 38,
     "formalization/verification": 18,
     "dynam-systems/selberg-zeta": 17,
     "formalization/l-functions": 17,
     "formalization/lean-foundation": 13,
+    "formalization/ramanujan": 5,
     "machine-learning/gnn-fullgraph": 4,
     "formalization/lean-riemann": 4,
     "spectral-theory/brandt-pizer": 4,
-    "formalization/ramanujan": 4,
     "formalization/spectral-gaps": 1,
     "number-theory/spectral-gaps": 1,
     "formalization/gnn-cayley": 1
@@ -131,7 +131,7 @@
     },
     {
       "keyword": "human",
-      "papers": 52
+      "papers": 53
     },
     {
       "keyword": "evaluation",
@@ -143,11 +143,11 @@
     },
     {
       "keyword": "model",
-      "papers": 522
+      "papers": 523
     },
     {
       "keyword": "tool",
-      "papers": 112
+      "papers": 113
     },
     {
       "keyword": "system",
@@ -162,13 +162,13 @@
     {
       "id": "formalization",
       "name": "Formalization",
-      "total": 95,
-      "recent": 80,
+      "total": 97,
+      "recent": 82,
       "prior": 2,
-      "growth_pct": 3900.0,
-      "recent_share": 0.842,
-      "papers_per_month": 6.7,
-      "score": 3984.2
+      "growth_pct": 4000.0,
+      "recent_share": 0.845,
+      "papers_per_month": 6.8,
+      "score": 4084.5
     },
     {
       "id": "machine-learning",
@@ -305,7 +305,7 @@
       "2022": 1,
       "2023": 1,
       "2025": 3,
-      "2026": 79
+      "2026": 81
     },
     "machine-learning": {
       "2006": 1,
@@ -396,28 +396,28 @@
       "recent": 124,
       "total": 168,
       "burst_score": 1.79,
-      "recent_share": 0.0532
+      "recent_share": 0.0531
     },
     {
       "keyword": "framework",
       "recent": 399,
       "total": 581,
       "burst_score": 1.66,
-      "recent_share": 0.1711
+      "recent_share": 0.171
     },
     {
       "keyword": "autonomous",
       "recent": 12,
       "total": 18,
-      "burst_score": 1.62,
+      "burst_score": 1.61,
       "recent_share": 0.0051
     },
     {
       "keyword": "human",
-      "recent": 52,
-      "total": 80,
-      "burst_score": 1.57,
-      "recent_share": 0.0223
+      "recent": 53,
+      "total": 81,
+      "burst_score": 1.58,
+      "recent_share": 0.0227
     },
     {
       "keyword": "evaluation",
@@ -435,24 +435,24 @@
     },
     {
       "keyword": "model",
-      "recent": 522,
-      "total": 939,
+      "recent": 523,
+      "total": 940,
       "burst_score": 1.35,
-      "recent_share": 0.2238
+      "recent_share": 0.2241
     },
     {
       "keyword": "tool",
-      "recent": 112,
-      "total": 213,
-      "burst_score": 1.27,
-      "recent_share": 0.048
+      "recent": 113,
+      "total": 214,
+      "burst_score": 1.28,
+      "recent_share": 0.0484
     },
     {
       "keyword": "system",
       "recent": 351,
       "total": 687,
       "burst_score": 1.24,
-      "recent_share": 0.1505
+      "recent_share": 0.1504
     },
     {
       "keyword": "analysis",
@@ -473,7 +473,7 @@
       "recent": 193,
       "total": 406,
       "burst_score": 1.15,
-      "recent_share": 0.0828
+      "recent_share": 0.0827
     },
     {
       "keyword": "real-world",
@@ -484,28 +484,28 @@
     },
     {
       "keyword": "review",
-      "recent": 43,
-      "total": 95,
-      "burst_score": 1.1,
-      "recent_share": 0.0184
+      "recent": 44,
+      "total": 96,
+      "burst_score": 1.11,
+      "recent_share": 0.0189
     },
     {
       "keyword": "method",
-      "recent": 490,
-      "total": 1107,
+      "recent": 491,
+      "total": 1108,
       "burst_score": 1.07,
-      "recent_share": 0.2101
+      "recent_share": 0.2104
     }
   ],
   "source_breakdown": {
     "arxiv": 5437,
-    "doi": 195,
+    "doi": 197,
     "other": 18
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 143
+      "papers": 145
     },
     {
       "name": "MED",
@@ -592,7 +592,7 @@
       },
       {
         "cell": "formalization/ramanujan",
-        "papers": 4
+        "papers": 5
       },
       {
         "cell": "formalization/lean-foundation",
@@ -615,13 +615,13 @@
         "recent_share": 1.0
       },
       {
-        "cell": "spectral-theory/brandt-pizer",
-        "total": 4,
-        "recent": 4,
+        "cell": "formalization/ramanujan",
+        "total": 5,
+        "recent": 5,
         "recent_share": 1.0
       },
       {
-        "cell": "formalization/ramanujan",
+        "cell": "spectral-theory/brandt-pizer",
         "total": 4,
         "recent": 4,
         "recent_share": 1.0

@@ -6840,6 +6840,7 @@ pip install dgraph-io
 
 - [2026] **Hybrid Formal-Numerical Verification of Guy Robin's Inequality up to 10^(7.817 × 10^9) via Lean 4 Colossal Abundant Interpolation and Self-Certified OpenMP C99 Kernels** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24731507)]
 - [2026] **MATHPOLIS — VŨ TRỤ TOÁN HỌC: Tuyên ngôn về nhiệm vụ của toán học thời AI** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24982462)]
+- [2026] **A First-Quadrant L²-Energy Equivalence for the Mertens Function and an Orthogonal Obstruction for Odd Rademacher Waves** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25397371)]
 - [2026] **The Art of Mathematical Smuggling: Alpöge's Secret and the Virtues of a Stolen Proof : Bridging Automorphic Forms and Formal Verification** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24482551)]
 - [2026] **Lean4-Formalized Unconditional Proof of the Strong Goldbach Conjecture 1+1 — Based on the Circle Method, von Mangoldt Weight Substitution, Laplace–Mellin Duality, and Ramanujan–Mertens Cancellation and the Two-Dimensional Oscillatory Integral** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23086460)]
 
@@ -6866,6 +6867,7 @@ pip install dgraph-io
 - [2026] **OEIS A186705(25) = 72 (25-point unit distances, conditional), Erdős Problem #373 and other abc consequences in Lean, with OEIS conjecture proofs (snapshot of 17 December 2026)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24971376)]
 - [2026] **The Conditions of Meaningful Verification: Artificial Intelligence, Formal Reasoning and Epistemic Authority** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25310689)]
 - [2026] **Automorphic, Arithmetic, and Dynamical Corollaries of Alpöge's 41 Statements: Even Icosahedral Maass Automorphy, Sublogarithmic Selmer Bounds, and Explicit KAM Small Divisors** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24978035)]
+- [2026] **Simple zeros of Dirichlet L-functions to a prime modulus: a Lean 4 formalization of the Conrey–Ghosh–Gonek bound** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25375795)]
 - [2026] **The Riemann Hypothesis: A Mathematical Reconstruction of the 2026 Lean Formalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24445937)]
 - [2026] **Schoenfeld's bounds for psi and theta from the formalized Riemann hypothesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24606896)]
 - [2026] **Riemann Hypothesis Proved (Alpöge 2026): Independent Lean 4 Rebuild and ERH Proved for All Quadratic Fields** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24422615)]
