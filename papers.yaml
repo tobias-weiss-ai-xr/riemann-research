@@ -131997,3 +131997,3258 @@ papers:
     only the standard axioms (propext, Classical.choice, Quot.sound). Companion formalization:
     https://doi.org/10.5281/zenodo.25397284'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: An Arithmetic Criterion for the Riemann Hypothesis
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.19682v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jimmie Adriazola
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The Riemann hypothesis states that every nontrivial zero of the Riemann
+    zeta function has real part one half. Von Koch showed in 1901 that the hypothesis
+    holds exactly when the count of primes stays within about a square root of its
+    expected value, and in 1905 Landau showed that a one-sided bound on a smoothed
+    version of that count suffices. Levent Alpöge, along these lines, proved the hypothesis
+    for Dirichlet $L$-functions entirely in Lean, and Michael Rubinstein's account
+    of his argument for the zeta function derives the one-sided bound from a weighted
+    sum over prime powers, averaged over all cyclic shifts of its weights on whole
+    intervals. We show that a bound on the weighted sum at a single shift, at sample
+    points whose gaps grow more slowly than the points themselves, already proves
+    the Riemann hypothesis. We check every numbered result of the paper in Lean, leaving
+    a proof of the bound on the weighted sum at one shift as the next step toward
+    understanding Alpöge's proof of the Riemann hypothesis.
+- title: The source of the Riemann xi-function
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17242v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Masatoshi Suzuki
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Lagarias (2006) pointed out that, under the Riemann hypothesis and the
+    assumption that the nontrivial zeros are simple, there exists a system of linear
+    ordinary differential equations whose solution gives the Riemann xi-function and
+    its derivative. In this paper, we use Weil's explicit formula to construct this
+    system explicitly without assuming the Riemann hypothesis. We then study the evolution
+    in reverse, following this system from the Riemann xi-function back to its initial
+    state, and determine how the behavior at the endpoint depends on whether the Riemann
+    hypothesis holds. We also give several results on the motion and distribution
+    of the zeros of the entire functions that arise in this process.
+- title: Primes Between Consecutive Cubes in Lean
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13952v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Dian Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We formalize in Lean 4 the assertion that between the cubes of any two
+    consecutive positive integers there is a prime. For integers $n \geq 511$, an
+    explicit bound of Schoenfeld for Chebyshev''s function yields a prime in $(n^3,(n+1)^3)$;
+    below this threshold, the Lean kernel checks a finite family of Pratt certificates.
+    The final declarations do not assume the Riemann hypothesis: the imported Schoenfeld
+    bound is derived from a pinned Lean formalization of that hypothesis. A separate
+    check with con-leche compares the exported proof with an independently built specification.
+    The contribution is the formalization and its verification artifacts, rather than
+    a new prime-gap theorem.'
+- title: Small nonzero central values of Dirichlet L-functions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27895v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Zikang Dong
+  - Weijia Wang
+  - Hao Zhang
+  - Shengbo Zhao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Fix $0&lt;c&lt;1$ and put $Φ(x)=\sqrt{\log x\,\log_3 x/\log_2 x}$. Assuming
+    the generalized Riemann hypothesis, we give a lower bound for the number of primes
+    $p$ with $X&lt;8p\le2X$ and $0&lt;L(\frac{1}{2},χ_{8p})&lt;e^{-cΦ(X)}$. For almost
+    all primes $q$ we prove an unconditional analogue, counting primitive characters
+    of each parity with $0&lt;|L(\frac{1}{2},χ)|&lt;e^{-cΦ(q)}$. Both counts are at
+    least $x\exp(-C\log x/((\log_2 x)^θ\log_3 x))$ for suitable $θ&gt;0$, with $x=X$
+    or $q$, respectively. For every sufficiently large prime we obtain $q^{1-o(1)}$
+    such characters of each parity if we replace the upper bound by $\exp(-c\sqrt{\log
+    q/\log_2 q})$. In the two estimates involving $Φ$, omitting the initial blocks
+    of primes from the resonator reduces its fourth moment.
+- title: Bernhard Riemann, the Imprecise Probabilist
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15215v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Michele Caprio
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In the spirit of Broughan's work, we establish a new equivalent formulation
+    of the Riemann Hypothesis within the theory of imprecise probabilities. We construct
+    a statistical experiment in which the aim is to estimate the probability of success
+    under a different input distribution from the one used to collect the observations,
+    given a convex set of plausible population distributions, called a credal set.
+    We know neither which of these distributions describes the population, nor the
+    response function governing the probability of success; nevertheless, a single
+    procedure can estimate this probability with arbitrarily small expected absolute
+    error, for each distribution in the credal set. For any prescribed accuracy, a
+    common sample size suffices for all admissible response functions, although it
+    may vary across the credal set. This guarantee can be extended uniformly across
+    the entire credal set if and only if the Riemann Hypothesis holds. For more general
+    families of population distributions, we characterise when such uniform guarantees
+    are possible and determine exactly how much estimation error, if any, remains
+    unavoidable even with arbitrarily many observations. The equivalence and its principal
+    supporting results are formally verified in Lean, without additional mathematical
+    axioms.
+- title: Deterministic Primality Testing in Nearly Cubic Time under GRH
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17054v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Chaoyang Qin
+  - Xiaoming Sun
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Under the generalized Riemann hypothesis for Dirichlet $L$-functions (GRH),
+    Miller's primality test determines whether an $L$-bit integer is prime in $\tilde{O}(L^4)$
+    deterministic bit operations, a bound that has stood as the best known for decades.
+    In this note, we present a deterministic primality test assuming only GRH, running
+    in $O(L^3 e^{O(\sqrt{\ln L\,\ln\ln L})})$ bit operations, which is $o(L^{3+\varepsilon})$
+    for all fixed $\varepsilon &gt; 0$. Furthermore, when combined with the lattice-reduction
+    algorithm from the recent preprint of Zhou, Wang, and Wang, our framework improves
+    the bound further to $\tilde{O}(L^3)$. Both algorithms combine a short Miller
+    test with Frobenius tests in cyclic CM fields.
+- title: 'Computing Dirichlet''s primes: from Dirichlet''s GRH to $N^{o(1)}$'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17764v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Xuda Ye
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given an integer $N \geqslant 2$ of binary bit-length $M := \lfloor \log_2
+    N \rfloor + 1$ and an integer $1 \leqslant k &lt; N$ coprime to $N$, we study
+    deterministic multitape Turing machine (MTM) algorithms for computing Dirichlet's
+    least prime $p(N, k) \equiv k \pmod N$; as a classical baseline under the Generalized
+    Riemann Hypothesis for Dirichlet $L$-functions (Dirichlet GRH), we analyze a linear-space
+    sequential Miller--Bach scan taking at most $O(N M^6)$ bit operations (hence at
+    most $N^{1 + o(1)}$) in working space $O(M)$ bits. Invoking linear-edge Boolean
+    tensor contraction at linear bit-precision as a black-box oracle, we compute $p(N,
+    k)$ deterministically in \begin{equation*} \text{time } 2^{O(M / \sqrt{\log M})}
+    = N^{o(1)} \text{ bit operations}, \qquad \text{space } \text{poly}(M) \text{
+    bits,} \end{equation*} extending by the same linear-edge arithmetic and quadrature
+    framework to exact affine prime-pattern counting for any fixed number of affine
+    forms in subexponential bit time and polynomial working space. All main results
+    are formally verified in Lean 4 on Mathlib's multi-stack model under the stated
+    interfaces.
+- title: A primality test for numbers of the form $2^sp^nR-1$
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.29458v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shiyi Zhou
+  - Yingpu Deng
+  - Shi Ying
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a Lucas-type primality criterion for integers $N=FR-1$, where
+    $F=2^s p^n$, $p\ge 5$ is a prime, $s\ge 2$, $n\ge 1$, and $R&lt;6F-5$ is a positive
+    integer coprime to $6p$. We prove that $N$ is prime if and only if there exist
+    integers $x,y$ satisfying $x^2-3y^2\equiv4\pmod N$ for which the last term of
+    a Dickson polynomial recurrence vanishes modulo $N$ and the preceding term does
+    not. Our results settle an open question posed by Pedja. We also exhibit four
+    composite integers satisfying the terminal congruence in the question. Our criterion
+    is equivalent to the existence of an element $h$ of order $F$ in the norm-one
+    group of $(\mathbb Z/N\mathbb Z)[t]/(t^2-3)$ such that $h^{F/2}=-1$. On prime
+    inputs, a randomized trial produces a primality certificate with probability $\frac{p-1}{2p}$.
+    Its expected bit complexity is $O((\log N)^2\log\log N)$. Under the extended Riemann
+    hypothesis (ERH), a bound on generators of a ray class group yields a deterministic
+    test of bit complexity $O((\log N)^4\log\log N)$. Only the compositeness verdict
+    returned upon exhaustion of the search requires ERH. All other outputs are unconditionally
+    correct. In our experiments, the deterministic algorithm typically ran much faster
+    than its worst-case complexity bound would suggest.
+- title: The $Λ(4)$ constant of the squares
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.14190v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mark Lewko
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let $K_4(N)$ denote the $Λ(4)$ constant of the first $N$ squares, that
+    is, the best constant in the inequality $\left\lVert\sum_{n=1}^N a_n e(n^2t)\right\rVert_{L^4(\mathbb{T})}\leq
+    K_4(N)\left(\sum_{n=1}^N |a_n|^2\right)^{1/2}$, where $e(t)=\exp(2πi t)$. We prove
+    that $K_4(N)\lesssim(\log N)^{1/2}$. This confirms a conjecture of Bourgain, who
+    asked for a bound by a power of $\log N$. The proof uses only classical tools
+    from Fourier analysis and number theory. The key ingredient is a pointwise inequality
+    which bounds $|F(t)|$, for a trigonometric polynomial $F$ with frequencies in
+    the squares, by $2\sqrt{p}$ times the average of $|F(t+j/p)|$ over $j=0,\dots,p-1$,
+    for every odd prime $p$. Assuming the generalized Riemann Hypothesis, we obtain
+    the sharp estimate $K_4(N)\lesssim(\log N)^{1/4}$.
+- title: Goldbach-Linnik and binary Hua-Goldbach problems with almost equal primes
+    under GRH
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.07562v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Hao Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We study two sparse approximations to the binary Goldbach problem with
+    almost equal primes: $2N = p_1 + p_2 + 2^{ν_1} + \dots + 2^{ν_K}$ (Linnik''s problem)
+    and $2N = p_1 + p_2 + (2p_3)^k$ (a binary Hua-Goldbach problem), with $|p_i -
+    N| \le N^θ$ for $i = 1, 2$, where $1/2 &lt; θ\le 1$. We assume the Generalized
+    Riemann Hypothesis for Dirichlet $L$-functions, which is now a theorem by the
+    formal proof of Alpöge and Claude; all constants are effective. Using a short-interval
+    circle method, we prove the following. (1) For every $θ\in (1/2, 1]$ there is
+    an explicit $K(θ)$ such that every large even $2N$ has $\gg_θN^θ(\log N)^{K(θ)-2}$
+    representations in Linnik''s problem with almost equal primes and $2^{ν_j} \le
+    N^θ$. For example $K(1) \le 10$, $K(0.8) \le 17$ and $K(0.6) \le 62$; these values
+    come from a transfer-matrix estimate for large values of $\sum_νe(2^να)$ and are
+    not optimized further. (2) Variants with $p_1$ in a progression modulo an odd
+    prime power $q_0 \le N^δ$, or with both $p_1, p_2$ in prescribed progressions
+    modulo $q_0$ when $\mathrm{ord}_{q_0}(2)$ is small. Here the number of powers
+    of two grows with $q_0$. (3) An asymptotic formula for the number of representations
+    $2N = p_1 + p_2 + (2p_3)^k$, $k \ge 2$, with almost equal $p_1, p_2$, $p_3 \le
+    N^{θ/k}$, and all three primes in prescribed progressions modulo $q_0 \le N^{δ_k(θ)}$.
+    For the last problem we also give an unconditional asymptotic formula for $7/12
+    &lt; θ\le 1$ (without progressions, and with ineffective constants): the minor
+    arcs only require Hua''s logarithmic saving for the sum over the small prime $p_3$.'
+- title: Twisted Correlations of Zeta Zeros
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.29060v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Alessandro Fazzari
+  - Maxim Gerspach
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider the $n$-level correlations of the zeros of the Riemann zeta
+    function twisted by $q^{\frac{i}{n} (γ_1+\dots+γ_n)}$, for a real twist $q &gt;
+    0$. Given a test function with restricted Fourier support, we show that the asymptotic
+    behavior of these twisted correlations depends on the arithmetic of $q$. For $q=\frac
+    ab$ with $(a,b)=1$ and $ω(a)+ω(b)\le n$, we obtain an asymptotic formula whose
+    main term is expressed in terms of the correlation functions of the GUE. Specifically,
+    it is a sum of sine-kernel determinants of dimension at most $n-ω(a)-ω(b)$, integrated
+    against transforms of the test function that depend on the prime factorization
+    of $q$. If $ω(a)+ω(b)&gt;n$, or if $q$ is irrational and satisfies a Diophantine
+    condition, the twisted correlations satisfy a power-saving bound. Our results
+    are uniform in $q$ and do not rely on the Riemann hypothesis; in the special cases
+    $q=1$ and $n=1$, they recover the classical results of Rudnick--Sarnak and (in
+    a smoothed form) of Landau and Gonek, respectively.
+- title: Farey discrepancy, Gaussian smoothing, and sparse sampling of the zeta-zero
+    boundary
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.25953v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Josiah Park
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let $Θ$ denote the supremum of the real parts of the nontrivial zeros
+    of the Riemann zeta function. We construct a signed contour expression for a Gaussian-smoothed
+    Farey arithmetic sum and obtain an unconditional reconstruction error of order
+    $(\log X)^{-K-1/2}$ for any fixed $K\ge1$. A holomorphic quadrature theorem shows
+    that its negative part has exact growth exponent $Θ-1/2$ even when restricted
+    to the scales $X_n=\exp(an^{2/3})$, where $0&lt;a\le(9π^2)^{1/3}$. Thus a one-sided
+    bound at these scales is equivalent to the Riemann hypothesis. Invoking RH, now
+    available through formally verified proofs, we transfer refined Mertens estimates
+    to the Farey discrepancy and derive a sharper quantitative subpower estimate for
+    the Gaussian-smoothed expression. An additional application of Dirichlet GRH gives
+    a log-free square-root remainder for a weighted inert-prime sum, also valid after
+    removing higher prime powers or averaging over a fixed finite family. The weak
+    Mertens conjecture is equivalent to a logarithmic dyadic Farey bound. Under RH,
+    simple zeros and an additional negative-moment hypothesis on $ζ'$, we derive a
+    polylogarithmic pointwise bound and a logarithmic asymptotic in natural density
+    with an explicit spectral constant. The asymptotic also yields precise conditional
+    rates for optimal transport, equal-weight rational quadrature, rank error and
+    local counting; numerically, a constant secondary term dominates the logarithmic
+    main term at all computationally accessible orders. The reconstruction and sampling
+    results are unconditional; the arithmetic consequences use the external inputs
+    stated in the paper.
+- title: Surfaces associated to zeros of Dirichlet $L$-functions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.24799v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Debmalya Basak
+  - Vorrapan Chandee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Montgomery established results concerning pair correlation of zeros of
+    the Riemann zeta function. Subsequent works of Rudnick--Sarnak on higher level
+    correlations and Katz--Sarnak on symmetry types of families of $L$-functions revealed
+    striking connections between the spacing statistics of zeros of $L$-functions
+    and the distribution of eigenvalues from random matrix theory. Motivated by these
+    connections, we study the fine scale distribution of low-lying zeros in the form
+    of correlation surfaces associated with a large family of primitive Dirichlet
+    $L$-functions. Under the Generalized Riemann Hypothesis, we prove asymptotic formulas
+    that support the conjectured Gaussian law for the pair correlation surface. For
+    the triple correlation surface, the formulas reveal a Laplace law when the relative
+    scales are distinct and a chi-squared law when they coincide. Our results cover
+    twice the range obtained by Basak, Castillo, and Zaharescu (arXiv:2610.26575).
+    In the random matrix setting, we establish the corresponding results over the
+    entire range using the correlation formulas of Conrey and Snaith. Unlike previous
+    applications of these formulas, our analysis requires an explicit evaluation of
+    all possible swaps in order to identify how their combined contribution produces
+    all three predicted laws. Both the number-theoretic asymptotics and the random
+    matrix calculation provide theoretical support for the numerical observations
+    of Basak, Castillo, and Zaharescu.
+- title: Zeta annihilation operator on phase space and the Riemann zeros
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.31091v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Dorje C. Brody
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The spectral approach to the Riemann hypothesis, whereby one attempts
+    to establish its validity by proving the reality of the eigenvalues of an operator
+    on Hilbert space, is known as the Hilbert-Pólya programme. This programme typically
+    suffers from the problem that once the quantisation condition is imposed, eigenfunctions
+    associated with nontrivial zeros of the zeta function off the critical line, if
+    they existed, are taken outside of the Hilbert space. Hence even if the reality
+    of the eigenvalues in that Hilbert space is established, the result offers little
+    information on the validity of the Riemann hypothesis. Here, an alternative formulation
+    that does not suffer from this problem is developed, based on the Hilbert space
+    of entire functions over the classical phase space viewed as a complex plane.
+    A quantisation condition is found such that the Riemann hypothesis holds if and
+    only if a PT-symmetric Hamiltonian on a closed Hilbert subspace spanned by coherent
+    states centred at nontrivial zeros of the zeta function has real eigenvalues.
+- title: The Riemann Hypothesis (Theorem) Enforces a Sharp Bound on Wormhole Amplitudes
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.21475v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Xingyang Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We derive a sharp bound on arithmetic modes of the connected two-torus
+    amplitude in ensembles of two-dimensional conformal field theories. In a three-dimensional
+    bulk description where disconnected fillings factorize, the bound applies to a
+    projection of the wormhole amplitude. We study two compact bosons and tune a pair
+    of charged scalars toward the Virasoro threshold. As the gap scale $λ$ closes,
+    the leading coefficient of the connected double Mellin transform at $ρ/2$ and
+    $\barρ/2$ grows as $λ^{\Reρ-1}$ for each nontrivial Riemann zero $ρ$. The Riemann
+    hypothesis is equivalent to a common upper bound on these coefficients after a
+    fixed normalization in the small-gap limit. For any finite nonempty set of such
+    zeros, we choose positive probabilities so that the one-torus mean matches the
+    full principal part of a reference theory at each selected pole and its conjugate.
+    Precisely these modes saturate the bound. The limiting ratios of their unnormalized
+    coefficients are independent of the ensemble weights. We derive the thermal crossover
+    at two independent temperatures and illustrate the results with five theories.
+    The equivalence with the Riemann hypothesis, the sharp bound and its saturation
+    criterion have been formally verified in Lean 4.
+- title: On a conjecture of Vu concerning the singular value spectrum of symmetric
+    random matrices
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.20175v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Kyle Luh
+  - Sean O'Rourke
+  - Calum Shearer
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let $A_n$ be an $n \times n$ symmetric random matrix whose entries on
+    and above the diagonal are independent copies of a zero-mean, unit-variance, subgaussian
+    random variable. Answering a question of Vu, we prove that, with probability tending
+    to $1$ as the dimension $n$ tends to infinity, $A_n$ does not have repeated singular
+    values.
+- title: Density of zero-energy conical intersections in chiral random-matrix fields
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09462v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Or Swartzberg
+  - Mario Kieburg
+  - Michael Wilkinson
+  - Thomas Guhr
+  - Omri Gat
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Conical intersections are generic spectral singularities in parameter-dependent
+    quantum systems. In complex or chaotic systems their density may be estimated
+    by comparison with an appropriate random matrix model. Here we calculate the mean
+    density of zero-energy conical intersections in two-parameter Gaussian random-matrix
+    fields in symmetry class AIII. Chiral symmetry pins the relevant degeneracies
+    to zero energy, where they occur precisely when the determinant of the off-diagonal
+    block of the Hamiltonian vanishes. Using a version of the Kac-Rice method for
+    counting singular points, we derive the mean density of these zeros for a general
+    smooth Hermitian covariance kernel. The result is a product of three terms: there
+    is a factor characterising a model constructed from uncorrelated Ginibre matrices,
+    and two factors depending upon the correlation function of our specific model.
+    One of these factors is a geometrical scaling. The other, depending upon a parameter
+    $ε$, is required when the correlation is complex Hermitian, and controls the asymmetry
+    between positive and negative intersections. We also determine the fraction of
+    degeneracies with positive and negative indices.'
+- title: Bessel-Function Expansions and Terras decomposition of the Inhomogeneous
+    Epstein Zeta Function with Applications to Lattice Theory
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.10574v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Andres Robles-Navarro
+  - Peter Schwerdtfeger
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We generalize Terras' decomposition method to the inhomogeneous Epstein
+    zeta function associated with an arbitrary symmetric positive-definite quadratic
+    form. This yields a recursive representation in terms of lower-dimensional Epstein
+    zeta functions and rapidly convergent Bessel-function sums. We discuss the mathematical
+    properties of these functions in some detail, together with their numerical evaluation
+    and associated computational aspects. As applications to lattice theory, we develop
+    a general framework for evaluating lattice sums arising from inverse-power potentials
+    on arbitrary periodic lattices and calculate the Madelung constants of selected
+    ionic crystal structures. Finally, we demonstrate that the same formalism can
+    be extended to a large class of interaction potentials, including the Buckingham,
+    Yukawa and power-exponential potentials. Our work lays the mathematical and computational
+    foundations for future developments in the accurate and efficient treatment of
+    interatomic and intermolecular interactions in extended systems, including molecular
+    dynamics and Monte Carlo simulations without spatial truncation of the interaction
+    potentials.
+- title: Generalized Newman's Conjecture for Real-Dimensional Zeta Functions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.26298v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Xingpao Suo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study a de Bruijn--Newman problem for the zeta functions defined by
+    real powers of the Jacobi theta function. For every real dimension $D&gt;0$, we
+    prove that the associated Newman constant is finite and nonnegative, and that
+    it depends continuously on $D$. The proof uses a negative-time Gaussian approximation,
+    uniform estimates for high zeros at positive time, and the local splitting of
+    multiple real zeros.
+- title: Spectral Decomposition of the Clifford-Weingarten Calculus with Applications
+    to Quantum Information and Many-Body Physics
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.25366v2
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Beatrice Magni
+  - Xhek Turkeshi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Weingarten calculus computes averages of polynomial functions of random
+    unitaries by linearizing them in replica space and expressing them through their
+    symmetry algebra (the commutant). For the classical compact groups (unitary, orthogonal,
+    and symplectic), it underlies applications from random matrix theory and quantum
+    information to condensed matter and high-energy physics. In many-body systems,
+    explicit calculations expand averages in a natural spanning set of the commutant,
+    such as permutations for the unitary group. Because these operators are generally
+    non-orthogonal and possibly linearly dependent, practical evaluations rely on
+    the spectral decomposition of their overlap Gram matrix and its pseudoinverse,
+    the Weingarten matrix. For the Clifford group, recent advances give access to
+    these matrices, yet explicit computations have remained limited to polynomials
+    of small order. Here, we obtain their spectral decomposition for any number of
+    copies $k$ and qudits $n$ by connecting the Clifford commutant to dual polar graphs.
+    We find closed-form expressions for the eigenvalues, multiplicities, and projectors,
+    in direct analogy with the unitary group, where Young tableaux are replaced by
+    hook diagrams. For qubits, we also treat the real and quaternionic Clifford groups,
+    corresponding to the orthogonal and symplectic groups, respectively. From this
+    decomposition, we derive uniform convergence bounds and frame-potential thresholds
+    for approximate unitary $k$-designs in $t$-doped Clifford circuits down to the
+    linear regime $n\ge k$, and obtain exact analytical predictions for many-body
+    problems at arbitrary copy number: we compute the anticoncentration of random
+    matrix-product states with periodic boundary conditions and solve the purification
+    dynamics of a global model of monitored Clifford circuits for all three groups.'
+- title: 'Uniform random hypergraphs: Scaling properties'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.23353v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - J. A. Méndez-Bermúdez
+  - C. T. Martinez-Martinez
+  - Guilherme Ferraz de Arruda
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We perform a detailed numerical study of some structural and spectral
+    statistics of $d$--uniform (undirected) random hypergraphs $\cal H=(V,E)$. We
+    first demonstrate that the average degree $ξ= d\cal |E|/|V|$ serves as the scaling
+    parameter of the average number of nonisolated vertices of $\cal H$, $\langle
+    V_x (\cal H) \rangle$, in the regime of $d/{\cal |V|}\ll 1$. Specifically, we
+    found $\langle V_x ({\cal H}) \rangle/|{\cal V}| \approx 1-\exp(-ξ)$. Then, we
+    apply standard random-matrix-theory measures to characterize the eigenvalues and
+    eigenvectors of the Hermitian randomly-weighted adjacency matrices of $\cal H$.
+    Moreover, we report the asymptotic universal scaling of the average spectral properties
+    of $\cal H$ with $ξ$, as $d$ increases.
+- title: 'Infinite-mode lambda phi^4 as a continuous Henstock--Kurzweil integral in
+    real time: a machine-verified construction'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.24737v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Yu. N. Berdinsky
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We construct the real-time Feynman functional integral of quartic scalar
+    theory with infinitely many modes and no Wick rotation, as a Henstock--Kurzweil
+    (HK) gauge integral. In Minkowski signature the quartic term is exp(-i lambda
+    phi^4), a pure phase: it does not improve convergence. Using the real-time HK
+    machinery and finite-mode non-Gaussian results as ready proven inputs, at fixed
+    Fresnel regulator sigma in (0,1] on the free part only we prove: (A) at every
+    mode level M the truncated partition function is HK integrable over every box
+    for every calibration, calibration-independently; it factorises, has an explicit
+    modulus bound, and is C^infty in lambda and j with explicit insertion bounds;
+    at fixed level the Fresnel limit sigma -&gt; 0+ exists with explicit linear rate
+    (unconditional free, under a displayed one-mode hypothesis for lambda &gt; 0);
+    (B) |rho_n - 1| &lt;= 20 sigma^{-5/2}(|j_n| a_n^{-1/2} + lambda a_n^{-2}) uniformly
+    in M, and on Z^d, a_n = |n|^2 + m^2, tail epsilon_M &lt;= 52/M for d &lt;= 3,
+    plus an exponential tail for exponentially decaying effective coupling; (C) existence,
+    uniqueness and calibration independence of the limit M -&gt; infinity, reducing
+    to the free Fresnel value at lambda = 0; (D) exact finite-truncation zeta-determinant
+    identity, meromorphic continuation of the lattice spectral zeta function with
+    explicit poles and residues, and exp(-zeta_A''(0)) = 4 sinh^2(pi m) in d = 1;
+    (E) Kallen--Lehmann spectrality, real-time positivity and equal-time microcausality
+    on the d-dimensional mode lattice; (F) d = 4 is left open (F-open), with the proved
+    obstruction (the interaction mode sum converges for d &lt;= 3, diverges for d
+    = 4) and a conditional positive result with lambda_M &lt;= C_Lambda M^{-epsilon}.
+    All statements are formalised and machine-checked in Lean 4 with Mathlib: no sorry,
+    no admit, no new axioms.'
+- title: A Group Entropy for Factorially Growing Systems via the Inverse of the Gamma
+    Function
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15356v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Piergiulio Tempesta
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We introduce a two-parameter entropy, generalizing the Rényi and Shannon
+    entropies, which is defined in terms of the principal inverse of the Euler Gamma
+    function. It is designed for systems whose state space grows factorially with
+    the number $N$ of constituents, as in the analysis of ordinal patterns of noisy
+    time series. For such systems the Shannon and Rényi entropies do not satisfy the
+    extensivity requirement: on the uniform distribution they grow as $N\ln N$. The
+    new entropy, instead, is linear in $N$, up to an additive constant. It is derived
+    within the theory of group entropies and is composable: the composition rule for
+    two independent systems is governed by a formal group law, written explicitly
+    in terms of the Gamma function; interestingly, its coefficients involve the values
+    of the Riemann zeta function at the integers. A topological version of the entropy
+    is also introduced for ordinal patterns.'
+- title: Spectral chaos in discrete classical systems
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.31305v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Pavel Orlov
+  - David X. Horvath
+  - Katja Klobas
+  - Tomaz Prosen
+  - Bruno Bertini
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The agreement between the spectral correlations of a dynamical system
+    and those of an appropriate random-matrix ensemble is widely regarded as a hallmark
+    of quantum chaos. Here we formulate and study an analogous notion for reversible,
+    classical many-body dynamics with a finite discrete phase space. In this setting,
+    the dynamics are represented by a permutation and its spectral statistics are
+    equivalently encoded in the statistics of periodic orbits. We introduce random-permutation
+    ensembles with and without time-reversal symmetry and derive their orbit statistics
+    analytically using Weingarten calculus. We then consider spatially local permutation
+    circuits. For a special class of systems, which we dub dual-permutation circuits,
+    we establish an analytical connection with random permutations, with the temporal
+    symmetry of the dynamics playing a central organising role. For more general permutation
+    circuits, our numerical analysis shows that the orbit statistics approach the
+    random-permutation predictions beyond a many-body Thouless time. Our results demonstrate
+    that random-ensemble spectral universality can emerge entirely within local, reversible
+    classical many-body dynamics and establish spectral chaos as a universal chaos
+    quantifier in systems with discrete phase space.
+- title: Supersymmetric transfer operators, functional saddle points and sparse random
+    matrices
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.14776v2
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Oleg Evnin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Sparse matrices appear naturally in our description of the real world
+    as they encode interactions between multiple agents/degrees-of-freedom/subsystems/nodes
+    where the number of agents N becomes large while the average number of links per
+    agent c remains finite. This limitation may emerge from the inherent properties
+    of the nodes that enable them to interact with only a limited number of other
+    nodes, as in social networks, or the well-known propensity of large systems with
+    all-to-all interactions to form instabilities, originally outlined by May, which
+    forces such systems to settle on more sparse, or modular, interaction patterns.
+    Conventional random matrix methods going back to Wigner and Dyson cannot be applied
+    to such large, sparse random matrices, and nor are they accessible to the free
+    probability methods that have gained currency in recent years. A viable approach
+    is to rely instead on statistical field theory technology for the ensemble averaging
+    of matrix resolvents, as pioneered by Bray and Rodgers and recast in the attractive
+    format of supersymmetric integrals by Fyodorov and Mirlin. I will review the latter
+    formulation and its practical uses, as well as displaying connections with the
+    literature on disorder in tight-binding chains and random trees.
+- title: An $n^{3/5}$ localization-delocalization transition at the upper spectral
+    edge of band random graphs
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.22704v1
+  category: equivalences
+  subcategory: hilbert-polya
+  authors:
+  - Shantanav Chakraborty
+  - Kyle Luh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study the graph obtained by retaining each edge of the $m$th power
+    of the $n$-cycle independently with fixed probability $p\in(0,1)$. Its adjacency
+    matrix is a noncentered random band matrix with a circulant mean. We prove a localization--delocalization
+    transition at $m\asymp n^{3/5}$ for any fixed number of leading eigenvectors.
+    At this scale, gaps between distinct eigenvalues of the mean at fixed Fourier
+    frequencies are comparable to random matrix elements between these modes. For
+    $\log^5 n\ll m\ll n^{3/5}$, the centered and rescaled leading eigenvalues have
+    Poisson statistics, and the eigenvectors, including the Perron eigenvector, localize.
+    We determine the localization length to leading order, the limiting $1/\cosh$
+    shape of their moduli, and the profile of normalized sums of centered degrees.
+    For $n^{3/5}\ll m\ll n$, the leading eigenvectors delocalize, and the Perron eigenvector
+    converges to the unit constant vector. In this regime, for each fixed $k\ge1$,
+    the doubly degenerate eigenvalue of the mean adjacency matrix at Fourier frequencies
+    $\pm k$ splits into a pair of eigenvalues. The largest eigenvalue and the average
+    of each pair share the limiting Gaussian fluctuation of the average degree, while
+    the rescaled gaps within pairs converge jointly to independent Rayleigh variables.
+    When $m/n^{3/5}\toρ&gt;0$, the centered and rescaled leading eigenvalues and their
+    Fourier-interpolated eigenvectors, taken up to sign, converge jointly in distribution
+    to the leading eigenpairs of the periodic Schrödinger operator $\mathcal{H}_{γ_ρ}=γ_ρ\,
+    d^2/dt^2+\sqrt{2}ξ$ on the unit circle, where $ξ$ is standard real white noise.
+    This potential arises from edge randomness alone through degree fluctuations.
+    The normalized leading eigenvalues of this family recover the Poisson limit as
+    $γ_ρ\to 0$ and the Gaussian and Rayleigh limits as $γ_ρ\to\infty$.
+- title: The Regular Algorithmic Capacity of the Binary Perceptron
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.20896v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Dong Zhang
+  - Hao Sun
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We determine the exact regular algorithmic capacity $α_{\mathrm{reg}}$
+    of the zero-margin Gaussian binary perceptron and prove $0.7624006147 \leq α_{\mathrm{reg}}
+    &lt; 0.7624262932$. The proposed deterministic polynomial-time algorithm works
+    at every fixed load below $α_{\mathrm{reg}}$ for independent standardized entries
+    with uniformly bounded subgaussian norms. At the lower endpoint, it achieves a
+    minimum normalized margin of at least $5\times10^{-7}$ with high probability.
+    This raises the lower bound on the unrestricted polynomial-time capacity $α_{\mathrm{poly}}$
+    to $0.7624006147$. Both results follow from a variational formula that identifies
+    $α_{\mathrm{reg}}$ as the largest load satisfying a family of remaining-variance
+    inequalities. Below this threshold, a separate construction gives a regular algorithm
+    that achieves a fixed positive margin with high probability. Above it, the output
+    of any given Lipschitz map with a dimension-independent constant is exponentially
+    unlikely to lie near a feasible signing. The deterministic algorithm exploits
+    an optimizer that switches just once from initialization to spectral rounding.
+    A finite convex approximation of the same problem yields an interval of width
+    at most $\varepsilon$ containing $α_{\mathrm{reg}}$ in deterministic time polynomial
+    in $1/\varepsilon$. Restricting the variational formula to concave tests recovers
+    the strictly larger Krauth-Mezard value. Motivated by these results, we conjecture
+    that $α_{\mathrm{poly}}=α_{\mathrm{reg}}$.
+- title: Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies
+    on Elliptic Curves
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.29654v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - T. J. Barton
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Using invariant-gated multi-model discovery paired with bare-kernel Lean
+    4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked
+    theorems), we establish six results across symbolic computation, subset-sum algorithms,
+    elliptic-curve summation ideals, integer straight-line programs, and combinatorics
+    on words: (1) Division-free resultant circuits over arbitrary commutative rings
+    computing the monic cubic resultant $\mathrm{Res}_{3,3}$ in 12 generic multiplications
+    (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with
+    an $\mathbb{F}_2$-optimal 5-product bilinear stage), $\mathrm{Res}_{3,2}$ in 6,
+    $\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \times 4$ determinant in 22, and
+    non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\times$
+    down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular
+    subset-sum in certified time $&lt; 2^{0.339998 n} &lt; 2^{0.3400 n}$ and space
+    $&lt; 2^{0.2500 n}$ across all densities $ρ= n / \log_2 p \in (0, \infty)$. (3)
+    Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including
+    Kronecker rank $5 \cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3
+    \mid 3)$ to rank $68 &lt; 70$, right-way 3-SAT and modular subset-sum reductions
+    into arbitrary-point zero-sum ideals, and $84.26\text{ KiB}$ evaluation of degree-$2^{35}$
+    doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth
+    5 ($1024 d - 10260$ at $d_5^\star = 23$), central trinomial $\mathrm{SL}_3$ pullback
+    spectra, and Cauchy separation rank $2 \cdot 4^m + 4k - 3$. (5) Hasse-binomial
+    stencils proving minimum integer moment-annihilating norms $2 \gcd(M, H^k(2k)!/k!)$
+    on $H\mathbb{Z} \cup (H\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$
+    and step bound $c \ge 2^k - 1$ ($k \ge 4$) for monochromatic dyadic Thue-Morse
+    progressions.'
+- title: A General Approach to Polynomial-Time Truncated Learning via Low-Degree Moments
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08812v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Andor Vári-Kakas
+  - Manuel Wiedmer
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study parameter estimation of a high-dimensional Gaussian given samples
+    from the Gaussian truncated to some unknown set. Beyond very simple truncation
+    sets (halfspaces and axis-aligned rectangles), the best known general algorithm
+    to solve this problem due to Lee, Mehrotra and Zampetakis (FOCS'24) runs in time
+    $d^{\mathrm{poly}(1/\varepsilon)}$ for sets with constant Gaussian surface area,
+    where $d$ is the dimension and $\varepsilon$ is the accuracy. A lower bound due
+    to Diakonikolas, Kane, Pittas and Zarifis (COLT'24) shows that this exponential
+    dependence on the error parameter is inherent to the choice of Gaussian surface
+    area as a complexity measure of the set. We introduce a new complexity measure
+    that allows us to give polynomial-time algorithms for a much broader class of
+    truncation sets than what was previously known. In particular, we show that if
+    the truncation set is any arbitrary function of constantly many halfspaces, or
+    any constant-degree polynomial threshold function (PTF), then we can learn the
+    parameters in time $\mathrm{poly}(d/\varepsilon)$. More precisely, if the boundary
+    of the truncation set is contained in the zero set of a degree-$k$ polynomial,
+    then we can learn in time $d^{O(k)}/\varepsilon^2$. The $1/\varepsilon^2$ dependence
+    is already necessary without truncation, and we show that under truncation by
+    degree-$k$ PTFs, $d^{Ω(k)}$ samples are necessary, even information-theoretically.
+    At a high level we show that the moments up to degree $O(k)$ of the truncated
+    distribution suffice to recover the (untruncated) parameters. These low-degree
+    moments determine a linear system whose solution identifies the parameters. This
+    allows us to directly recover the parameters without first learning the truncation
+    set, which was the bottleneck in previous algorithms. Our approach is inspired
+    by Stein's method of moments from the statistics literature.
+- title: A Parallel Graph Coloring Algorithm with Applications in Machine Learning
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27763v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Maedeh Yahaghi
+  - Saeed Bakhshan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In this paper, we present a parallel algorithm for coloring 3-colorable
+    graphs, based on Wigderson's classical algorithm which guarantees a coloring using
+    at most $O(\sqrt{n})$ colors. To parallelize the approach, we integrate Luby and
+    Gebremedhin-Manne (GM) algorithm for parallel coloring. Experimental evaluations
+    demonstrate that our parallel algorithm achieves speedup to 16 threads.
+- title: 'It is sufficient to beat the tortoise: one rotation per access is as hard
+    as dynamic optimality'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.26453v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - John Iacono
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: For an integer $t\ge1$, call a binary search tree (BST) algorithm a $t$-tortoise
+    if it performs at most one rotation in any $t$ consecutive accesses, and only
+    within distance three of its root. We show that if there is an online BST algorithm
+    that is $O(1)$-competitive with the best offline $1$-tortoise, then there is an
+    online BST algorithm that is dynamically optimal. As a special case, if splay
+    trees are $O(1)$-competitive with the best offline $1$-tortoise, then splay trees
+    themselves are dynamically optimal. More generally, a $c$-competitive algorithm
+    against the $t$-tortoise can be transformed, at constant-factor cost, into an
+    $O(ct)$-competitive algorithm against the optimal offline BST.
+- title: 'After ETH: Subexponential Parameterized Algorithms for Undirected Paths
+    and Cycles'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13406v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Ajaykrishnan E S
+  - Daniel Lokshtanov
+  - Saket Saurabh
+  - Jie Xue
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Finding a simple path on $k$ vertices in an $n$-vertex graph is a classical
+    problem in parameterized algorithms. For undirected graphs, Björklund, Husfeldt,
+    Kaski, and Koivisto gave a randomized algorithm running in $1.66^k n^{O(1)}$ time.
+    For directed graphs, Williams gave a randomized algorithm running in $2^k n^{O(1)}$
+    time, and Nederlof gave a deterministic algorithm running in $2^{k+o(k)}n^{O(1)}$
+    time. When $k=n$, the problem is Hamiltonian Path. Recent algorithms for counting
+    satisfying assignments of fixed-width CNF formulas yield a $2^{o(n)}$-time algorithm
+    for Hamiltonian Path, even on directed graphs. Does $k$-Path admit a $2^{o(k)}n^{O(1)}$-time
+    algorithm when $k$ can be much smaller than $n$? We give a randomized algorithm
+    that finds a simple path on $k$ vertices in an undirected graph in $2^{O(k\log\log
+    k/(\log k)^{1/4})}n^{O(1)}$ time. Furthermore, we show that a deterministic algorithm
+    for Directed $k$-Path running in $2^{k/s(k)}n^{O(1)}$ time for some computable,
+    nondecreasing, unbounded function $s\colon\mathbb N\to\mathbb N_{\ge1}$ would
+    imply $\mathsf{FPT}=\mathsf{W}[1]$.
+- title: Dynamic Graph Orientation in $O(\log \log n)$ Amortized Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09982v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Laxman Dhulipala
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In 1999, Brodal and Fagerberg introduced an online algorithm that maintains
+    an orientation of a fully dynamic graph of arboricity at most $α$ in which every
+    vertex has $O(α)$ outgoing edges. Whenever an edge insertion pushes a vertex above
+    the outdegree threshold, the algorithm flips all of its outgoing edges, repeating
+    until every vertex is within the threshold. They showed that this online algorithm
+    is $O(1)$-competitive with any offline algorithm maintaining $O(α)$ outdegree,
+    and gave an offline strategy performing $O(\log n)$ amortized flips per update.
+    In this paper, we show that Brodal and Fagerberg's algorithm maintains an $O(α)$
+    orientation while performing $O(\log\log n)$ amortized flips and taking $O(\log\log
+    n)$ amortized time per update.
+- title: 'Saving Comparisons with Extra Keys: Refuting Frances Yao''s Selection Conjecture'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27009v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jialiang Tang
+  - Xiaoming Sun
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Frances Yao conjectured in 1974 that adding extra input keys cannot reduce
+    the optimal worst-case comparison complexity of selecting an element with specified
+    numbers of larger and smaller keys. We disprove this conjecture in the deterministic
+    comparison model. For infinitely many integers $N$, finding a key with at least
+    two larger and $N-3$ smaller keys among $N+2$ keys requires fewer comparisons
+    than selecting the third largest of $N$ keys. Thus two additional keys suffice.
+    We also obtain counterexamples for every sufficiently large rank parameter, including
+    families in which the fraction of additional keys tends to zero. Our proofs combine
+    a pairing reduction with adversary lower-bound arguments for exact selection.
+    For rank three, the adversary relies on projections to second-largest selection
+    and capacity bounds on partially ordered states. For general ranks, it protects
+    tournament branches to force the algorithm to resolve the relative order of tournament
+    champions. These arguments also yield infinitely many counterexamples to the Kirkpatrick-Aigner
+    formula for third-largest selection, with the number of exceptional input sizes
+    up to $X$ by $O(X^{2/3}(\log X)^{4/3})$. Finally, for every $k\ge2$ and all sufficiently
+    large $n$ depending on $k$, we prove $V_{k+1}(n)\ge n+k\log n-k\log\log k-O(k)$,
+    with an absolute implied constant.
+- title: 'Pruned Report-and-Run: An Optimal APSP Algorithm under the Path-Comparison
+    Model'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.10885v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Ken-ichi Kawarabayashi
+  - Yu Kohara
+  - Takuma Masuda
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present the Pruned Report-and-Run algorithm (PR&amp;R algorithm), a
+    deterministic algorithm in the path-comparison model that, given an $n$-vertex,
+    $m$-edge directed graph with arbitrary real edge weights, solves the All-Pairs
+    Shortest Paths (APSP) problem in $O(n(n + m))$ time, or detects a negative-weight
+    cycle if one exists. This algorithm matches the theoretical lower bounds for APSP
+    in the path-comparison model across all graph densities, closing a gap between
+    upper and lower bounds that has remained open for over three decades since Karger,
+    Koller, and Phillips (1993). We first introduce the Report-and-Run algorithm (R&amp;R
+    algorithm), which alternates between sharing shortest-path information across
+    adjacent vertices (Report) and settling at most one vertex from each source and
+    relaxing its outgoing edges (Run). As our key improvement over R&amp;R, we prune
+    the Report phase using the first and last edges of selected shortest paths, bounding
+    the number of path-length comparisons by $O(nm)$ and the total running time by
+    $O(n(n + m))$. We also discuss variants including finding the $k$ nearest vertices
+    and practical heuristics.
+- title: Optimal Non-Adaptive Prophet Inequalities for Laminar Matroids
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.10729v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Tianle Jiang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We determine the exact competitive ratio of non-adaptive algorithms for
+    laminar matroid prophet inequalities. The optimal ratio is $\approx 2.179$ for
+    truncated partition matroids and approaches a limiting ratio of $\approx 2.317$
+    as the maximum number of nested constraints increases, closing the previous gap
+    of $[2.217,6.311]$. The tight bounds are obtained by a refined analysis of the
+    same algorithm used in prior work, which is essentially a non-adaptive online
+    contention resolution scheme that sets thresholds in advance, and ensures that
+    every item is accepted with probability exactly equal to the optimal ex-ante solution
+    divided by the competitive ratio. Moreover, while the original algorithm needs
+    to know the arrival order when computing the thresholds, we prove that an order-oblivious
+    non-adaptive algorithm can achieve the same competitive ratio, by simply running
+    the known-order algorithm on a certain worst-case arrival order. Finally, we show
+    that the same algorithm fails to be competitive when applied to graphic matroids
+    or knapsack constraints.
+- title: Faster Pseudopolynomial Time Algorithm for Knapsack
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12790v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Masoud Seddighin
+  - Saeed Seddighin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given a knapsack instance with $n$ items and capacity $t$, the classic
+    dynamic programming algorithm of Bellman solves the problem in time $O(nt)$. In
+    this work, we improve this runtime to \[ O\Big(n+\frac{nt\,\log\log\log n}{\log\log
+    n}\Big). \] This is the first algorithm that improves upon Bellman's algorithm
+    in general, that is, on every instance and for every relation between $n$ and
+    $t$. All previous improvements are faster only on restricted classes of instances.
+- title: Near-Linear Almost Exact Diameter in Weighted Planar Digraphs
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39585v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shinwoo An
+  - Avi Kadria
+  - Wolfgang Mulzer
+  - Liam Roditty
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Computing the diameter of a graph is a fundamental problem in algorithmic
+    graph theory. For weighted planar graphs, both directed and undirected, the fastest
+    known exact algorithm, by Zheng and Prigan~[arXiv'26], runs in $\Ot(n^{3/2})$
+    time. While near-linear-time $(1+\eps)$-approximations have been known for undirected
+    planar graphs for over a decade, starting with Weimann and Yuster~[ICALP'13, TALG'15],
+    no such algorithm was known for directed planar graphs. We present the first near-linear-time
+    algorithm that approximates the diameter, all two-sided eccentricities, and the
+    radius of directed planar graphs with nonnegative edge weights within a factor
+    of $1+\eps$. The algorithm is deterministic and runs in $O(n\log^{O(1/\eps)}n)$
+    time.
+- title: A Randomized Subexponential Algorithm for TSP with Arbitrary Real Weights
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.29550v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Tony Y. Wu
+  - Daniel Reichman
+  - Nathaniel Itty
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Assuming the counting algorithm behind the recent refutation of the Exponential
+    Time Hypothesis (ETH), we give a randomized $2^{o(n)}$-time algorithm for the
+    asymmetric traveling salesman problem with arbitrary real edge costs. The algorithm
+    reads one bit of every edge cost at a time and stores sums of tours, called pools.
+    A single pool can cover exponentially many tours, and a short list of pools covers
+    every tour that may still become optimal. After each bit, short random walks rebuild
+    the pools. The algorithm decides feasibility exactly and finds an optimal tour
+    with probability at least 2/3. Its running time is $2^{O(n\log\log n/(\log n)^{1/8})}$.
+    Concurrently and independently, Jabal Ameli, Mohrin, Nederlof and Wang obtained
+    a subexponential algorithm for TSP with a similar core idea, in time $2^{O(n\log\log
+    n/(\log n)^{1/36})}$; our list is rebuilt differently, by random walks.
+- title: 'Online $k$-TRP and $k$-DARP on a Line: Simplified and Improved'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08247v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Bibek Maharjan
+  - Gokarna Sharma
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Under a practically-motivated, scale-separation assumption on the input
+    sequence, we present a simple scalable algorithm for the fundamental online traveling
+    repairperson problem on a line with $k\geq 2s,s\geq 1,$ servers initially starting
+    from a common depot. This algorithm achieves the same competitive ratio as in
+    the state-of-the-art which uses a rather intricate approach. Restricting the release
+    times to integers, we give an intuitive algorithm that obtains a better competitive
+    ratio than the one achieved from the above approach when $k=4$. Finally, we present
+    a scalable algorithm for the uncapacitated so-called online dial-a-ride problem
+    on a line with $k\geq 2s,s\geq 1,$ servers, which is the first such result for
+    the dial-a-ride problem.
+- title: A Faster Deterministic Weak Regularity Lemma
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09343v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Tudor Ivan
+  - Adrian Vladu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic nearly-linear time algorithm for computing Frieze--Kannan
+    weak regularity decompositions. For every matrix $A\in[-1,1]^{n\times n}$ and
+    scalar $0&lt;\varepsilon&lt;1$, the algorithm runs in time $\widetilde{O}\left(n^2\varepsilon^{-6}+\varepsilon^{-O(1)}\right)$
+    and outputs a sum of $O(\varepsilon^{-2}\log^2(1/\varepsilon))$ cut matrices that
+    approximates $A$ within $\varepsilon n^2$ in cut norm. This improves on the algorithm
+    of Fox, Lovász, and Zhao, which produces $O(\varepsilon^{-16})$ cut matrices.
+    Our analysis explicitly casts the proof of the lemma as an instance of $\ell_2$
+    subgradient descent. The algorithm combines this viewpoint with an efficient procedure
+    that certifies lower bounds on the cut norm of a bounded matrix using $O(\log^2(1/\varepsilon))$
+    cut matrices, along with a deterministic power method based on universal matrix
+    sparsifiers.
+- title: A Deterministic $2$-Approximation for Feedback Vertex Set in Tournaments
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13172v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sounak Modak
+  - Saket Saurabh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic polynomial-time $2$-approximation algorithm for
+    Feedback Vertex Set in tournaments with nonnegative rational vertex weights. Lokshtanov
+    et al. [ACM Trans. Algorithms, 2021] obtained this factor with a randomized polynomial-time
+    algorithm and with a deterministic quasipolynomial-time algorithm, and asked whether
+    it can be achieved deterministically in polynomial time. By the recent Vertex
+    Cover hardness result of OpenAI, no polynomial-time $(2-ε)$-approximation exists
+    for any fixed $ε&gt;0$ unless $\mathrm{P}=\mathrm{NP}$. Our result also extends
+    to locally semicomplete digraphs and quasi-transitive digraphs.
+- title: Efficient Algorithms for Minrank and Index Coding for Low-Treewidth Graphs
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09939v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shlomo A. Perles
+  - Omri Weinstein
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present a deterministic algorithm that computes the minrank of a graph
+    $G$ over a fixed finite field $\mathbb{F}_q$ in $q^{(w+1)^2}\operatorname{poly}(n)$
+    time, where $w$ is the treewidth of $G$. For tree-like graphs ($w=\operatorname{poly}\log
+    n$), this yields the first quasipolynomial-time algorithm for computing the minrank
+    and hence minimum-length scalar linear index code for the underlying broadcast
+    network. The same running time holds for a width-$w$ tree decomposition of the
+    complement $\overline{G}$. Our algorithm recursively stitches together partial
+    matrix assignments across graph separators. To combine these assignments efficiently,
+    the algorithm uses an algebraic analogue of the Möbius transform, developed by
+    the authors in concurrent work (arXiv:2611.13134) for accelerating the subspace
+    summation problem and its inverse. For the complement, a separate compression
+    of vector assignments improves standard treewidth dynamic programming.
+- title: A Polynomial Randomized-Deterministic Space Separation for Streaming Graph
+    Isomorphism
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18900v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Yi-An Chen
+  - Tsun-Ming Cheung
+  - Yu Hsiang
+  - Meng-Tsung Tsai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We prove a polynomial separation between randomized and deterministic
+    streaming algorithms for graph isomorphism. Given the edge streams of two $n$-vertex
+    graphs, a randomized single-pass algorithm uses $O(n^{3/2}\log n)$ bits of space
+    and, with probability at least $2/3$, outputs a bijection witnessing an isomorphism
+    if one exists and reports No otherwise. In contrast, every deterministic $p$-pass
+    algorithm requires $Ω(n^2/p)$ bits of space. Thus, even with a constant number
+    of passes, deterministic algorithms require at least a factor of $Ω(\sqrt{n}/\log
+    n)$ more space than our randomized single-pass algorithm.
+- title: Beyond Maximum Entropy in Stationary Online Matching
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.28287v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Hao Ru
+  - Haofan Cao
+  - Dikai Zhang
+  - Qiancheng Zhao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A stationary online matching algorithm produces the same distribution
+    over matchings in every arrival order. Edges are active independently, with activation
+    probabilities summing to at most one at each vertex. We give the first known stationary
+    algorithm for general graphs that accepts each edge with probability at least
+    0.3718 given that it is active. On bipartite graphs, maximizing entropy with edge
+    marginals proportional to activation probabilities is optimal. We prove the conjecture
+    of Aminian, Niazadeh, and Nuti that this method guarantees $(\sqrt{3}-1)/2\approx0.3660$
+    on general graphs. The key is a sharp lower bound on the probability that two
+    vertices are both free. Each matching has probability proportional to the product
+    of its edge weights. A four-cycle with rarely active diagonals shows that no reweighting
+    can do better. Our algorithm randomly chooses between two such distributions before
+    the first arrival. On the four-cycle, one favors the sides and the other the diagonals.
+    In general, the first targets a higher acceptance rate on every edge. We show
+    that competition for common neighbors limits the shortfalls, so the second can
+    cover them all. The algorithm runs in expected polynomial time for rational inputs.
+    Even on simple graphs, no stationary algorithm can guarantee 0.3742.
+- title: Randomized Online MAX-SAT Cannot Beat 3/4 Even with Full Clause Information
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.03234v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Ali Karim Lalani
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study online MAX-SAT with full clause information, where the algorithm
+    receives all clauses containing each incoming variable. We prove that no randomized
+    algorithm in this model can beat $3/4$ against an oblivious adversary. Algorithms
+    given less information already achieve this ratio, so our upper bound settles
+    the optimal competitive ratio. The upper bound holds even if the algorithm knows
+    in advance the total clause weight, the order in which the variables will arrive,
+    and that the formula is satisfiable. Our proof introduces an online version of
+    Soto's Maximum Colored Cut problem and reduces it to online EXACT MAX-2-SAT.
+- title: A deterministic $O(n\log n)$ algorithm for fixed-link shortest paths in concave
+    Monge graphs
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37194v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shucheng Chi
+  - Jiayi Lian
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic $O(n\log n)$-time algorithm for finding a minimum-weight
+    source-to-sink path with exactly $k$ edges in a concave Monge graph on $n+1$ vertices.
+    More precisely, the algorithm takes $O(n\log(h+2))$ time and $O(n)$ space, where
+    $h=\min\{k-1,n-k\}$. This resolves the 32-year-old open problem of finding an
+    $n(\log n)^{O(1)}$-time algorithm for every prescribed $k$ [Aggarwal et al., 1994].
+    The best previous worst-case bound was due to Schieber, whose algorithm takes
+    $n 2^{O(\sqrt{\log k \log\log n})}$ time for $k=Ω(\log n)$ [Schieber, 1998]. We
+    give three applications. We give an $O(n\log(h+2))$-time algorithm for exact one-dimensional
+    $k$-means, which asks how to partition $n$ sorted, positively weighted points
+    into $k$ clusters to minimize the weighted sum of squared distances to the cluster
+    means. This answers the question of whether $n (\log k)^{O(1)}$ time suffices
+    [Grønlund et al., 2017]. The classical dynamic program computes the optima for
+    all cluster counts through $k$ in $O(nk)$ time [Wu, 1991]. We give an $O(n\log
+    n)$-time algorithm for the inscribed $k$-gon problem, which asks us to choose
+    $k$ of the cyclically ordered vertices of a convex $n$-gon to maximize the perimeter
+    of the polygon they form. The earlier matrix-search algorithm takes $O(nk+n\log
+    n)$ time [Aggarwal et al., 1987]. An $O(n\log n)$ bound was known for polynomially
+    bounded integer coordinates with no three vertices collinear [Bein et al., 1992].
+    For $n$ sorted positive symbol weights and any feasible $D$, we construct an optimal
+    tree in $O(n\log(D+1))$ time for length-limited binary prefix coding, which asks
+    for a code that minimizes the weighted sum of codeword lengths subject to a limit
+    of $D$ bits per codeword. The package-merge algorithm takes $O(nD)$ time [Larmore
+    and Hirschberg, 1990].
+- title: Towards a faster parameterized algorithm for Chordal Vertex Deletion
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.28948v3
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sylvain Guillemot
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The \textsc{Chordal Vertex Deletion} (\chvd{}) problem asks whether an
+    input graph $G$ can be made chordal by removing at most $k$ vertices. The problem
+    is fixed-parameter tractable when parameterized by $k$, through several FPT algorithms
+    \cite{M10,CM16}. Yet, it remains an open question whether \chvd{} admits a single-exponential
+    FPT algorithm, i.e. an algorithm with running time $O(α^k |V(G)|^c)$ for some
+    constant $α$ independent of $k$. Towards this goal, we describe an FPT algorithm
+    for the compression version of \chvd{} with the following specification. Given
+    an instance $I = (G,k,X)$ of the disjoint \chvd{} compression problem such that
+    $|X| = k+1$, $G - X$ is chordal and its longest chordless path has length $L$,
+    we solve $I$ in time $O((L+1)^{3k} k^2 |V(G)|^4)$. The algorithm uses branching
+    on carefully chosen chordless paths, together with a combinatorial property that
+    bounds the recursion depth by $3k$.
+- title: Exact Local Sampling from Coupling Independence
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.31093v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Hongyang Liu
+  - Chunyang Wang
+  - Yitong Yin
+  - Can Zhou
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give an exact local sampler for general spin systems satisfying coupling
+    independence. With a fixed number of spin states, a bounded coupling-independence
+    constant, and a uniform positive lower bound on conditional marginals, the sampler
+    generates a specified spin under any pinning in expected work polynomial in the
+    maximum degree $Δ$ and the local encoding length, independently of the number
+    of vertices. The algorithm combines local predictions with recursive corrections,
+    using coupling independence to control the expected number of corrections without
+    requiring access to a coupling. Specialized implementations of the same framework
+    yield degree-independent expected work per queried spin for the hard-core and
+    Ising models. For the hard-core model at uniform activity, the expected cost is
+    $O_δ(1)$ throughout the tree-uniqueness regime with slack $δ$. For the Ising model
+    with uniform interaction strength, the same bound holds throughout the zero-field
+    tree-uniqueness regime with slack $δ$, uniformly over external fields, assuming
+    unit-cost uniform access to indexed neighbors. Both bounds hold uniformly for
+    arbitrarily large maximum degree and require no uniform marginal lower bound;
+    costs are measured in graph and basic scalar operations. For matchings at any
+    fixed positive rational activity $λ$, we answer $k$ edge queries online with the
+    exact joint conditional distribution, without preprocessing, in expected work
+    $$k\exp((\logΔ)^2/(8\log 2)+O_λ(\logΔ\log\logΔ))$$ as $Δ\to\infty$. The leading
+    constant in the exponent is optimal, even for constant-accuracy sampling of a
+    single edge on a tree.
+- title: Tight Comparison Bounds for Stable Sorting with Predicted Repetitions and
+    Bounded Lookahead
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.00043v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shunqi Lu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'With a strict comparator, verifying $x=y$ takes two comparisons. We study
+    stable sorting under prefix deadlines: the order of the first $i$ records must
+    be determined before any record beyond position $i+L$ is compared. An untrusted
+    schedule predicts, for each later record, which of the first $q$ records shares
+    its key. Even with correct predictions, schedules with equal label frequencies
+    can require $n+o(n)$ or $2n-o(n)$ comparisons. A packing quantity explains this
+    gap: for each label $c$, let $P_c$ be the largest number of its predicted positions
+    pairwise more than $L$ apart. With at most $e$ wrong predictions and $Q=q+e$,
+    the optimal worst-case comparison count is $n-1+\log_2(Q!)+\sum_c P_c-\mathbf{1}_{e=0}\min_c
+    P_c+O(Q)$ for every schedule and lookahead $L$. The lower bound counts deadline-forced
+    cycles in the comparison graph. The algorithm verifies all predicted equalities
+    except for the largest key, whose records it only checks to be nondecreasing;
+    one early new maximum cancels this saving. Without a schedule, a sorter can learn
+    a repeated permutation from the keys; at zero lookahead, one new maximum raises
+    its leading coefficient from $2-1/q$ to $2$. If each key''s successor is predicted
+    from its previous occurrence with $E$ mistakes, lookahead $\lceil\sqrt n\,\rceil$
+    suffices for $n+o(n)$ comparisons when $q(E+1)=o(n)$, while $o(\sqrt n)$ forces
+    $2n-o(n)$. On two 32,768-record inputs, our implementation is within 3 and 7 comparisons
+    of the optimum.'
+- title: An Improved Rescaled Perceptron Algorithm for Differentially Private Linear
+    Programming
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27201v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Alina Ene
+  - Huy L. Nguyen
+  - Ta Duy Nguyen
+  - Adrian Vladu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider the problem of finding a solution to a general linear program
+    in the setting where the main constraints are the private data of individuals,
+    and the goal is to design an $(ε,δ)$-differentially private algorithm that satisfies
+    as many of the constraints as possible. We give a polynomial-time private rescaled
+    Perceptron algorithm for general linear programs in $d$ dimensions that constructs
+    a solution violating at most $\widetilde{O}\left(d^{2}/ε\right)$ constraints,
+    which improves upon the previous algorithm of Ene-Nguyen-Nguyen-Vladu (RANDOM
+    2025) that violates $\widetilde{O}(d^{4}/ε)$ constraints.
+- title: An Improved Algorithm for the Submodular Welfare Problem with Demand Queries
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.30915v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Fenghua Wu
+  - Zhengyang Liu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a randomized polynomial-time algorithm for submodular welfare
+    maximization with demand queries. For arbitrary normalized monotone submodular
+    valuations, the algorithm guarantees expected welfare of at least $0.64443$ times
+    the optimum of the configuration linear program, improving on the general guarantee
+    of approximately $0.63219$ due to Feige and Vondr{á}k. The algorithm combines
+    itemwise winner selection with two procedures that use a second independent draw
+    to augment bids or exchange complementary parts of the sampled bundles. We weight
+    their welfare bounds so that the gain from augmentation offsets a potential loss
+    from double counting in the exchange.
+- title: Two-Sparse Finite-Sum Optimization
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06765v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shunhua Jiang
+  - Lawrence Li
+  - Aaron Sidford
+  - Chenyi Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider $2$-sparse, convex finite sum optimization problems, $\min_{y
+    \in \mathbb{R}^d} \sum_{i \in [n]} f_i(y)$, where $f_i$ is convex and depends
+    only on at most $2$ coordinates of $y$. Our main result is a randomized $\widetilde{O}((d
+    \sqrt{n} + n) \log(\frac{1}δ))$ time algorithm that solves this problem to $δ$-accuracy
+    given suitable access to the $f_i$. As an application, we obtain a randomized
+    $\widetilde{O}((|V| \sqrt{|E|} + |E|) \log(\frac{W}δ))$ time algorithm for $δ$-approximate
+    convex generalized flow, where $W$ is a problem complexity parameter. This improves
+    upon the previous fastest $\widetilde{O}(|E|^2 \log(\frac{W}δ))$ time algorithm.
+    More broadly, our algorithm implies nearly linear time algorithms for a range
+    of problems with dense graphical structure. To obtain these results we provide
+    a robust interior point method which we implement using dynamic data structures
+    leveraging the graphical structure of Schur complements of Hessians as well as
+    a sparsification procedure for two-sparse matrices that we develop.
+- title: A Simple Black-Box Framework for Differentially Private Continual Release
+    on Data Streams
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39229v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Neeraj Gogate
+  - Katherine Tomashevsky
+  - Samson Zhou
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a simple black-box transformation for differentially private continual
+    release of streaming statistics. Our framework applies to any nonnegative, monotone
+    statistic on insertion-only streams with bounded sensitivity and polynomially
+    bounded range, provided there is a tunable streaming algorithm that approximates
+    the statistic at every time. The transformation runs a single instance of the
+    underlying streaming algorithm and privately detects crossings of geometrically
+    spaced thresholds using sparse vector. A scale-dependent clipping argument controls
+    the sensitivity of the approximate estimates without requiring access to the internal
+    structure of the streaming algorithm. For a stream of length $m$ and target multiplicative
+    error $γ$, the resulting mechanism is $(\varepsilon,δ)$-differentially private
+    and uses only $O(\log m/γ)$ additional space beyond the base algorithm. For polynomially
+    bounded statistics, it achieves additive error $\widetilde{O}((Δ_F+κ)\log m/(\varepsilonγ)+κ)$
+    while requiring the base algorithm to run at a multiplicative accuracy smaller
+    than $γ$ by only polylogarithmic factors. Thus, for many standard streaming algorithms,
+    the transformation preserves sublinear space while providing privacy for the entire
+    sequence of outputs. We instantiate the framework for distinct elements, frequency
+    norms, longest increasing subsequence, regression and low-rank approximation loss,
+    clustering cost, and union volume estimation.
+- title: 3SUM in $O(n^{1.921})$ Time via Selected-Entries Subset Convolution
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.10907v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Amir Carmel
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Alman and Vassilevska Williams (arXiv, 2026) recently presented the first
+    truly subquadratic algorithm for (integer) 3SUM. Their key technique is a fast
+    algorithm for selected entries of rectangular matrix products. Chan, Itakura,
+    Ma and Yu (arXiv, 2026) gave another algorithm, which replaces this subroutine
+    by selected entries of a subset convolution and runs in randomized $O(n^{1.965})$
+    time. We first give a simplified presentation and analysis of the algorithm of
+    Chan et al. We then build on it to obtain a randomized algorithm that runs in
+    $O(n^{1.921})$ time. Both algorithms consist of independent trials. In each trial,
+    the numbers are hashed to residues modulo a prime, the residues are represented
+    by sets, and selected entries of a subset convolution are computed. Chan et al.\
+    represent each residue by a single set, given by its binary representation. Then
+    the ground set has one element per bit of the hashed numbers, and a trial detects
+    a fixed solution only with polynomially small probability. We instead assign random
+    weights to the elements of the ground set, and represent each residue by all sets
+    of a fixed size whose total weight equals it. Then the ground set can be larger
+    than the number of bits, and a trial detects a fixed solution with constant probability.
+- title: Computing Fixed Points of $\ell_1$-Contractions in Polynomial Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.23939v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Fan Chen
+  - Constantinos Daskalakis
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic polynomial-time algorithm for computing approximate
+    fixed points of $\ell_1$-non-expansive maps on $[0,1]^d$. In a companion draft,
+    we also give a deterministic polynomial-time algorithm for computing approximate
+    fixed points of $\ell_p$-non-expansive maps on $[0,1]^d$, for any fixed $1&lt;p&lt;\infty$.
+- title: Parameterized Algorithms for Minimum Sum Vertex Cover on Dense Graphs
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34312v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shubhada Aute
+  - Noleen Köhler
+  - Fahad Panolan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The \textsc{Minimum Sum Vertex Cover} (MSVC) problem asks for a linear
+    ordering of the vertices of a graph that minimizes the sum, over all edges, of
+    the position of the earlier endpoint. We study its parameterized complexity on
+    graphs that become a clique, cluster graph, or a split graph after deleting a
+    small set of vertices, called the Modulator. We prove that MSVC is fixed-parameter
+    tractable when parameterized jointly by the cluster modulator size and the maximum
+    clique size in the remaining cluster graph, while allowing arbitrarily many cliques.
+    For the clique modulator parameterization, we present a combinatorial algorithm
+    that avoids the integer quadratic programming used in prior work [Aute, Panolan,
+    Theoretical Computer Science, 2025]. We also introduce a vertex-weighted formulation
+    of MSVC and obtain an XP algorithm parameterized by the clique modulator size.
+    Using this algorithm as a subroutine, we develop an XP algorithm parameterized
+    by the split modulator size. These results extend the known structural parameterizations
+    of MSVC and highlight weighted MSVC as a promising direction for further research.
+- title: Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight
+    Analysis of $k$-Opt
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.22863v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Xianghui Zhong
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The (1,2)-TSP is a special case of the TSP in which each edge has cost
+    either 1 or 2. The best previously known approximation ratio for this problem
+    is $\frac{8}{7}$. In this paper, we show that the approximation ratio of the $k$-Opt
+    algorithm for the (1,2)-TSP is at most $\frac{11}{10}+O\left(\frac{1}{\log(k)}\right)$.
+    This asymptotic bound matches the lower bound of $\frac{11}{10}$ for every fixed
+    $k$. In particular, for every fixed $ε&gt;0$, the $k$-Opt algorithm with sufficiently
+    large constant $k$ yields a polynomial-time $\left(\frac{11}{10}+ε\right)$-approximation
+    algorithm.
+- title: Polynomial-Time Fixed-Point Computation in Every Fixed $\ell_p$ Norm
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.20066v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jeonseong Kim
+  - Chenglin Fan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic polynomial-time algorithm for computing approximate
+    fixed points of nonexpansive maps of the unit cube in every fixed $\ell_p$ norm
+    with $1\le p&lt;\infty$. Given oracle access to $F:[0,1]^n\to[0,1]^n$, the algorithm
+    finds a point $x$ satisfying $\|F(x)-x\|_1\le\varepsilon$ in time polynomial in
+    $n$ and $\log(1/\varepsilon)$. This extends the result of Daskalakis, Farina and
+    Zhang for even integers $p$ to all fixed finite exponents on the cube. For any
+    fixed integer $B\ge 2$, one algorithm works for every $p\in\{1\}\cup[1+1/B,B]$
+    without being given $p$.
+- title: $O(1)$-Competitive Stochastic Online Metric Matching in General Metrics
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39159v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jittat Fakcharoenphol
+  - Pasin Manurangsi
+  - Phanu Vajanopath
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study stochastic online metric matching, in which $n$ requests drawn
+    independently from a common distribution must be matched immediately and irrevocably
+    to $n$ servers in a metric space. Gupta, Guruganesh, Peng, and Wajc [ICALP'19]
+    introduced the Fair-Bias algorithm and proved an $O((\log\log\log n)^2)$ competitive
+    ratio on general metrics. We prove that Fair-Bias is $O(1)$-competitive on every
+    finite metric space when the arrival distribution is known, resolving their open
+    question. Their analysis combines a "balls-and-bins" argument when many free servers
+    remain with a tree-embedding argument when few remain. We replace this division
+    into two regimes with a unified clustered transport analysis. We partition the
+    servers into clusters along a minimum spanning tree tour (as in the twice-around-the-tree
+    algorithm for metric TSP) and extend the balls-and-bins argument from individual
+    servers to clusters to bound the intercluster cost. To bound the intracluster
+    cost, we prove a sharp inequality showing that the minimum spanning tree weight
+    is at most $e$ times the expected offline optimum under arrivals uniform over
+    the $n$ servers. For unknown arrival distributions, we introduce Empirical-Fair-Bias,
+    a $(4ρ+1)$-competitive algorithm, where $ρ$ is the competitive ratio of Fair-Bias
+    under uniform arrivals on the same metric space. Consequently, our algorithm is
+    $O(1)$-competitive on general metrics. Concurrently and independently, Harada
+    [arXiv'26] gives a different algorithm that also yields $O(ρ)$ competitiveness.
+- title: 'Cut-Matching with Attenuation: Faster Expander Decompositions and Approximate
+    Max Flow'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.36753v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Trevor Vaughn
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a randomized algorithm for expander decomposition of weighted
+    graphs with $n$ vertices and $m$ positive-capacity edges or arcs. For $0&lt;φ\le1/\log
+    n$, it partitions the graph into induced subgraphs of conductance $Ω(φ)$ in $O(n+m\log^4
+    n+m\log n/φ)$ time. In undirected graphs an $O(φ\log^2 n)$ fraction of total capacity
+    lies between parts. In directed graphs we order the parts so that the same bound
+    holds for arcs from later to earlier parts. Our cut--matching game stops a small
+    fraction of unmatched walks each round, and in $O(\log n)$ rounds we either find
+    a sparse cut or can trim to a large induced expander. Another undirected variant
+    gives the same guarantees in $O(n+m\log^6 n\log\log n)$ time independent of $φ$.
+    For undirected graphs of polynomial capacity spread and any contraction factor
+    $χ\ge2$, we use the cut player to build a tree congestion approximator of quality
+    $Q=O(χ\log^2 n\log\log n)$ in $O(n+(m\log^2 n+\min\{n,m/χ\}\log^6 n)\log\log n)$
+    time. The tree estimates the congestion needed to route a partial flow's residual
+    demand. Choosing $χ$ to balance construction and routing, we route any demand
+    summing to zero on each component at congestion at most $(1+\varepsilon)$ times
+    optimal in $O(n+m\log^{9/2}n\log\log n/\sqrt\varepsilon+m\log^3 n\log\log n/\varepsilon)$
+    total time. Scaling a unit $s$--$t$ routing to capacity gives an approximate maximum
+    flow. Given the tree, we find a $(1+ρ)$-fair cut in $O(n+mQ\log^2 n/ρ)$ time with
+    a feasible $s$--$t$ flow sending at least $c_e/(1+ρ)$ out of the source side on
+    each cut edge of capacity $c_e$. Here $0&lt;\varepsilon,ρ\le1/2$ and the algorithms
+    succeed with high probability.
+- title: 'Fully Dynamic Weighted Set Cover: Worst-Case Recourse and Update Time'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12993v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sayan Bhattacharya
+  - Ruoxu Cen
+  - Ermiya Farokhnejad
+  - Debmalya Panigrahi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present the first dynamic algorithm for weighted set cover with non-trivial
+    worst-case recourse. Our algorithm maintains an $O(\log n)$-approximate solution
+    while incurring $O(\log^2 n)$ worst-case recourse and $O(f\mathrm{polylog}(fn))$
+    worst-case update time, where $f$ denotes the maximum frequency of any element.
+    Recently, Bhattacharya, Cen, and Panigrahi (STOC 2026) and independently, Solomon
+    and Uzrad (ICALP 2026) gave the first (polynomial-time) algorithms to obtain non-trivial
+    worst-case recourse for unweighted set cover. However, their algorithms incur
+    polynomial recourse when applied to the weighted setting. In contrast, our algorithm
+    is based on a new framework for coordinating multiple hierarchical background
+    computations, overcoming the main obstacle that prevents previous approaches from
+    handling arbitrary set weights.
+- title: Quasipolynomial Set Reconstruction from Nearest-Neighbor Queries
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13902v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Hadley Black
+  - Sneha Roy
+  - Daniel Soriano
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We study reconstruction of point-sets in the Boolean hypercube with nearest-neighbor
+    queries: given an unknown $H \subseteq \{0,1\}^d$ of size $n$, an algorithm may
+    query a point $q \in \{0,1\}^d$ and the oracle responds with $x \in H$ at minimum
+    Hamming distance from $q$, breaking ties adversarially. How many such queries
+    suffice to reconstruct $H$? This question was posed by Prabhu and Woodruff (ICML
+    2024), who obtained an $\exp(O(\sqrt{d\log d\log n}))$ query algorithm using two
+    rounds of adaptivity. In this work, we obtain an algorithm with only quasipolynomial
+    query complexity $(nd)^{O(\log d)}$ in $O(\log d)$ rounds. Our key technical ingredient
+    is a zooming lemma that allows us to iteratively refine a net for the hidden set.
+    As complementary results, we show that uniform sampling alone gives a non-adaptive,
+    dimension-independent algorithm with query complexity $\exp(O(n))$. Finally, we
+    give an $Ω(n \log n)$ lower bound against adaptive, randomized algorithms via
+    a simple construction using perfect Hamming codes. This is the first superlinear
+    lower bound for this problem against fully adaptive algorithms.'
+- title: Markov Metrical Task Systems
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37867v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Christian Coester
+  - Alexa Tudose
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study Metrical Task Systems, a broad class of problems in online algorithms,
+    under a model where input requests are generated by a stochastic process. We first
+    consider the case of requests drawn IID from an unknown distribution, and then
+    extend the model to requests generated by a finite-state Markov chain, where the
+    algorithm observes both the current request and the current state of the chain
+    before making its next move. This formulation captures practical settings in which
+    requests are generated by an evolving environment. In both settings, we show how
+    to find in polynomial time an algorithm whose expected cost per step is arbitrarily
+    close to the cost of the best possible online algorithm. Our theoretical results
+    are complemented by a brief empirical evaluation of our algorithms.
+- title: Enumerating the First $k$ Primes in Deterministic $O(k)$ Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.05929v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Xiangle Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic word-RAM algorithm that lists the primes up to
+    $n$ in increasing order in $O(n/\log n)$ worst-case time. Consequently, the first
+    $k$ primes can be generated in $O(k)$ total time, with worst-case $O(1)$ delay
+    between outputs for a requested $k$ using algorithm-owned buffers. The algorithm
+    starts from Harvey's parity formula for prime enumeration and computes a packed
+    linear syndrome for each small block rather than the full output of the convolutions.
+    Exact prime counts at large-block boundaries certify the sparse decodings and
+    detect the few large blocks in which sparse recovery fails, allowing those blocks
+    to be recomputed directly without locating individual errors.
+- title: 'When Recursion is Better than Permutation: Breaking the Factorial Barrier
+    for Directed Feedback Vertex Set'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.23251v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Daniel Lokshtanov
+  - M. S. Ramanujan
+  - Saket Saurabh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We break the factorial barrier for DFVS, resolving the $o(k\log k)$-exponent
+    question that has stood since the problem was proved fixed-parameter tractable
+    in 2008. On an $n$-vertex, $m$-arc digraph and an integer $k\ge 1$, our algorithm
+    finds a minimum feedback vertex set of size at most $k$, or reports that none
+    exists, in $2^{O(k(1+\log^{*} k))}(n+m)$ time and polynomial space, where $\log^{*}$
+    is the iterated logarithm. In 2008, Chen, Liu, Lu, O'Sullivan, and Razgon settled
+    the fixed-parameter tractability of DFVS with a $4^k k!\,n^{O(1)}$-time algorithm,
+    where the factorial arises from guessing how at most $k+1$ distinguished vertices,
+    called terminals, appear in a topological order after the deletions. For nearly
+    two decades, this $k!$ factor survived every improvement on general digraphs,
+    from the first linear-time algorithm of Lokshtanov, Ramanujan, and Saurabh to
+    the $k!\,2^{o(k)}(n+m)$ bound of Xiong and Xiao. Our algorithm achieves nearly
+    single-exponential running time on arbitrary digraphs using only elementary separator
+    techniques, leaving only the iterated-logarithm factor $\log^{*}$ in the exponent.
+- title: Giving Sublinear Matching Algorithms a Reality Check
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06127v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Dominick Banasik
+  - Alexander Bhalla
+  - Varsha Dani
+  - Thomas P. Hayes
+  - Yixiao Huang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Motivated by recent progress in algorithms for finding large cardinality
+    matchings, particularly the sublinear-time randomized matching algorithm of Goel,
+    Kapralov, and Khanna (arXiv:0909.3346) for bipartite regular graphs and its extension
+    by Dani and Hayes (SODA 2025) to general regular graphs, we implemented several
+    well-known matching algorithms on a single hardware platform and measured their
+    performance on several different classes of graphs. Our goals were to help understand
+    the practical differences between the algorithms in question and to explore the
+    possibility that some of the algorithms outperform their theoretical guarantees
+    on particular classes of graphs. We also explore the degree to which randomized
+    algorithms for maximum cardinality matching outperform deterministic ones and
+    try to identify their current limitations.
+- title: No polynomial-time $\frac78$-approximation algorithm for MAX SAT, assuming
+    UGC and $\mathsf{P} \neq \mathsf{NP}$
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38240v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Joshua Brakensiek
+  - Neng Huang
+  - Aaron Potechin
+  - Uri Zwick
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We show that the integrality ratio of the standard SDP relaxation of the
+    MAX $k$-SAT problem, where clauses can have up to $k$ variables, is strictly below
+    $\frac78$ for every $k\ge 5$. Using a result of Raghavendra, and assuming the
+    Unique Games Conjecture (UGC) and that $\mathsf{P} \neq \mathsf{NP}$, this implies
+    that there is no polynomial-time $\frac78$-approximation algorithm for MAX $k$-SAT,
+    for every $k\ge 5$, and hence for the MAX SAT problem in which clauses of all
+    lengths are allowed. We show, in fact, that there is no polynomial-time $0.8742$-approximation
+    algorithm for MAX 5-SAT, and that there is no polynomial-time $0.8734$-approximation
+    algorithm for MAX 9-SAT, again assuming UGC and $\mathsf{P} \neq \mathsf{NP}$.
+- title: On the output-sensitive complexity of Bron--Kerbosch algorithms
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18083v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Yasuaki Kobayashi
+  - Kazuhiro Kurita
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The Bron--Kerbosch algorithm with pivoting (Bron and Kerbosch, Commun.
+    ACM 1973) is one of the most widely used algorithms for enumerating maximal cliques.
+    Although its worst-case running time is known to be optimal (with respect to the
+    number of vertices) and its practical performance is remarkably good, its output-sensitive
+    complexity has remained open. In this paper, we show that the Bron--Kerbosch algorithm
+    with the standard pivoting rule does not run in output-polynomial time. More precisely,
+    we construct an infinite family of $n$-vertex graphs with $O(n^{3/2})$ maximal
+    cliques on which the algorithm makes $2^{Ω(\sqrt{n})}$ recursive calls. We also
+    extend our construction to the degeneracy-based variant of Eppstein, Löffler,
+    and Strash (Eppstein, Löffler, and Strash, ACM J. Exp. Algorithmics 2013).
+- title: Weighted Steiner Tree in Subexponential Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02338v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - MohammadTaghi Hajiaghayi
+  - Danny Mittal
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We give the first algorithm for Steiner Tree with edge costs whose running
+    time is subexponential in the number $n$ of vertices on graphs of any density.
+    For integer costs of up to $n^{1/4}/2$ bits, a deterministic algorithm finds an
+    optimal Steiner tree in time $2^{O(n\log\log n/\sqrt{\log n})}$. For costs of
+    up to $n^{9/10}$ bits, a deterministic algorithm runs in polynomial space and
+    time $2^{O(n(\log\log n)^{3/2}/(\log n)^{1/8})}$. Previously, no subexponential
+    algorithm was known for Steiner Tree with unbounded edge costs, even on sparse
+    graphs. For other problems with edge costs, such as Hamiltonian cycle, the known
+    subexponential algorithms apply only to sparse graphs. The polynomial-space algorithm
+    also gives the first subexponential algorithm for Group Steiner Tree with edge
+    costs: with $\ell=O(n)$ groups it runs in the same time, and it remains subexponential
+    for every $\ell=o(n\sqrt{\log n}/(\log\log n)^3)$. Our main tool is a theorem
+    stating that every graph has $2^{O(n\log\log n/\sqrt{\log n})}$ subgraphs with
+    $O(n(\log n)^{3/2})$ edges each, such that the minimum spanning forest of every
+    induced subgraph lies in one of them. The proof combines a vertex-sampling analogue
+    of the sampling lemma of Karger, Klein and Tarjan with an enumeration of sparse
+    induced subgraphs. On these sparse graphs, we encode a tree by parent pointers,
+    paying for the edges only through the logarithm of the average degree. The same
+    reduction gives the first subexponential algorithms for edge-weighted $k$-MST,
+    Prize-Collecting Steiner Tree, Generalized Minimum Spanning Tree, Steiner Forest
+    with a bounded number of nets, and Min-Sum Vertex-Disjoint Paths with a fixed
+    number of pairs. We also obtain deterministic polynomial-space subexponential
+    algorithms for Connected Dominating Set, Connected Vertex Cover, and Feedback
+    Vertex Set with large weights.'
+- title: Graph Minor Decomposition in Almost-Linear Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02453v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - MohammadTaghi Hajiaghayi
+  - Mahdi JafariRaviz
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The Robertson--Seymour structure theorem describes every graph excluding
+    a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give
+    a deterministic almost-linear-time algorithm for constructing the full decomposition,
+    including the surface embeddings, apex sets, and path decompositions of the vortices.
+    For a fixed graph $H$ and an input graph of size $N$, the algorithm either finds
+    an $H$-minor model or returns the decomposition in time $O_H(N^{1+o(1)})$, with
+    linear output size. Each surface excludes $H$, and all structural bounds are computable.
+    This improves the published quadratic-time construction and, on $H$-minor-free
+    inputs, brings the running time within a subpolynomial factor of the size of the
+    explicit decomposition. The construction combines a balanced recursion with a
+    local algorithm around a wall. A grid rooted in a bag that balances the vertex
+    weights makes the local decomposition compatible with balance, while completing
+    the attachment sets before recursion produces the exact torsos of the final tree.
+    The local algorithm constructs the surface by finding handles and crosscaps and
+    then decomposes the remaining disk. As a second result, we give a deterministic
+    almost-linear-time algorithm that, in an arbitrary society, finds a prescribed-size
+    crooked transaction or a cylindrical rendition whose depth is linear in that size.
+    Its main step constructs a vortex boundary after replacing subgraphs with bounded
+    attachment sets, and then lifts the rendition to the original graph.
+- title: Exact Tverberg Partitions and Colorful Caratheodory in Polynomial Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17339v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mohammad T. Hajiaghayi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: For dimension d and a number r of at least two parts, Tverberg's theorem
+    states that any (r-1)(d+1)+1 points admit a partition into those parts whose convex
+    hulls intersect. We give a polynomial-time algorithm for finding such a partition
+    for rational input, with both the dimension and the number of parts variable.
+    The algorithm returns an exact rational point in the common intersection and exact
+    convex coefficients certifying its membership in every part. Every returned answer
+    is correct. A version with a fixed polynomial running-time bound succeeds with
+    probability at least three quarters; independent repetition gives logarithmic
+    dependence on the inverse failure probability, and repetition until success gives
+    a Las Vegas algorithm with polynomial expected running time.
+- title: Tight Approximation Bounds for Group Steiner Tree and Directed Steiner Tree
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.22610v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - MohammadTaghi Hajiaghayi
+  - Changki Yun
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We tighten the approximation bounds for undirected Group Steiner Tree
+    and Directed Steiner Tree. For Group Steiner Tree on $n$ vertices and $k$ groups,
+    we give a deterministic polynomial-time $O(\log n\log k)$-approximation algorithm,
+    improving the classical $O(\log^2 n\log k)$ bound (Garg, Konjevod, and Ravi, 2000;
+    Fakcharoenphol, Rao, and Talwar, 2004) by a logarithmic factor and matching the
+    $Ω(\log^{2-δ} k)$ hardness (Halperin and Krauthgamer, 2003) in the exponent when
+    $n = k^{Θ(1)}$. For Directed Steiner Tree (DST) on $n$ vertices and $k$ terminals,
+    we show that any deterministic polynomial-time $n^{o(1)}$-approximation implies
+    $\mathsf{FPT}=\mathsf{W[1]}$, even on unit-cost instances. This shows that the
+    polynomial-time $O_\varepsilon(k^\varepsilon)$-approximation for fixed $\varepsilon
+    &gt; 0$ (Charikar et al., 1999) cannot be improved to $n^{o(1)}$ by a single polynomial-time
+    algorithm. Assuming the Satisfiability Hypothesis, we further show that the time--approximation
+    tradeoff of Charikar et al.\ is optimal in the exponent across the entire superpolynomial
+    regime: for every fixed $0 &lt; γ&lt; 1$ and $δ&gt; 0$, no deterministic $\exp(O((\log
+    n)^{2-γ-δ}))$-time algorithm achieves ratio $\exp(O((\log n)^γ))$, whereas we
+    give a deterministic algorithm matching these exponents.'
+- title: A Deterministic Linear Time Algorithm for Minimum Spanning Tree
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.31187v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sanjeev Khanna
+  - Aaron Putterman
+  - Junkai Song
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We show that there is a deterministic linear time algorithm for the minimum
+    spanning tree problem, thereby settling this problem, and providing the first
+    improvement since the work of Chazelle (JACM 2000). Our work proceeds by showing
+    that the deterministic comparison complexity of the minimum spanning tree problem
+    is linear, whereby a known reduction of Pettie and Ramachandran (JACM 2002) immediately
+    implies a linear time algorithm.
+- title: An Efficient 1/4-Competitive Prophet Inequality for Subadditive Combinatorial
+    Allocations
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.11643v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Twan Kroll
+  - Calum MacRury
+  - Rebecca Reiffenhäuser
+  - Siddharth M. Sundaram
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In recent years, advancements have been made on the topic of online combinatorial
+    allocation with subadditive buyers in the prophet inequality model. A breakthrough
+    result of Correa and Cristi (STOC 2023) first established the existence of a constant
+    (i.e., $1/6$-) competitive algorithm. This was then lifted by MacRury, Neogi,
+    Pashkovich, Singla, Sundaram and Swamy (SODA 2027) from a purely existential result
+    to an efficient algorithm, leaving the exact, optimal competitive ratio as the
+    main open question. We make progress in this regard by showing the existence of
+    a $1/4$-competitive prophet inequality, which we accompany by an efficient $(1/4-ε)$-competitive
+    algorithm for arbitrarily small $ε&gt; 0$. We also show that no online algorithm
+    can attain a better than $\approx 0.46$-competitive guarantee against the natural
+    configuration linear program (LP) ex-ante benchmark. This negative result provides
+    a separation from the class of fractionally subadditive (i.e., XOS) valuations,
+    where a $1/2$ ex-ante guarantee is attainable via a reduction to online contention
+    resolution schemes. Moreover, motivated by the $\approx0.49998$ negative result
+    against the prophet due to Cristi and Zhang (2026), we combine our techniques
+    with the XOS construction of Esfandiari and Hajiaghayi (2026) to extend our $0.46$
+    upper bound to hold against the prophet benchmark. Finally, when buyers' valuations
+    are independent and identically distributed (i.i.d.), we show no online algorithm
+    can attain a better than $1/2$-competitive guarantee against the prophet. This
+    provides a separation from the case of XOS i.i.d. valuations, where Ehsani, Hajiaghayi,
+    Kesselheim, and Singla (SODA 2018) showed that $1-1/e$ is attainable, and Esfandiari
+    and Hajiaghayi (2026) gave the matching upper bound.
+- title: Better-than-3 Approximation for 2ECSS Using the Primal-Dual Method
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.32924v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Ana Cezara Danciu
+  - Sharat Ibrahimpur
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In the $2$-edge-connected spanning subgraph problem (2ECSS), we are given
+    an undirected multigraph whose edges have nonnegative costs, and the goal is to
+    find a $2$-edge-connected spanning subgraph with minimum total cost. Two distinct
+    approaches yield $2$-approximation algorithms: a reduction to the minimum-cost
+    rooted $2$-arborescence problem and iterative rounding. Despite significant efforts,
+    the best known approximation ratio using the primal-dual method has remained at
+    $3$. Our main result in this work is a primal-dual algorithm for 2ECSS that achieves
+    an approximation ratio of $\sqrt{3}+1 (\leq 2.74)$. The algorithm runs in a single
+    phase and the approximation guarantee is relative to the natural linear relaxation,
+    which requires the sum of the edge variables across every cut to be at least $2$.
+    The algorithm follows the standard template of growing dual variables corresponding
+    to minimal violated sets, albeit at non-uniform rates, until the dual constraint
+    for an edge becomes tight, at which point the edge is temporarily purchased. Once
+    feasibility is attained, redundant edges are dropped in the reverse order in which
+    they were purchased. Our choice of dual growth rates is inspired by the single-phase
+    $3$-approximation algorithm of Beyer, Chimani, and Spoerhase (COCOON 2020). As
+    in their work, our algorithm maintains a forest of purchased edges by repeatedly
+    contracting $2$-edge-connected subgraphs, and dual variables corresponding to
+    leaves and isolated vertices of this forest are grown at a rate of $1$. Our main
+    modification is to additionally grow dual variables corresponding to nontrivial
+    connected components at rate $(\sqrt{3}-1)/2 \approx 0.37$, when the forest is
+    disconnected.'
+- title: 'Maximum $d$-Clique in Unit Disk Graphs: A Constant-Factor Approximation
+    Algorithm for Arbitrary $d$'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.23285v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Gautam K. Das
+  - Kaustav Paul
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given a graph $G=(V,E)$, a $d$-clique is a set $T\subseteq V$ such that
+    every pair of vertices in $T$ is at distance at most $d$ in $G$. The problem of
+    finding a maximum $d$-clique in a given graph is known as \textsc{Max-$d$-Clique}
+    problem. The \textsc{Max-$d$-Clique} admits an $O(\sqrt{n})$-approximation on
+    general $n$-vertex graphs for every $d\ge 2$. For each fixed $d\ge 2$, approximating
+    the problem within a factor of $n^{1/2-\varepsilon}$ is NP-hard for every $\varepsilon&gt;0$
+    (Asahiro et al. \emph{Algorithmica} 2018). Abu-Affash et al.\ (SoCG'18, \emph{Discrete
+    $\&amp;$ Computational Geometry} 2021) left open the question of whether the \textsc{Max-$d$-Clique}
+    problem on unit disk graphs admits a polynomial-time approximation algorithm with
+    a constant approximation factor independent of $d$. Very recently, Abu-Affash
+    et al. (CCCG'25) gave a $3/2$-approximation algorithm for $d=2$ on unit disk graphs
+    and again asked the question for $d\ge 3$. Hence, the existence of an approximation
+    algorithm with a constant factor independent of $d$ remained open for quite a
+    few years. In this work, we first show that a simple algorithm that returns a
+    largest ball of radius $\lfloor d/2\rfloor$ achieves an approximation factor of
+    $13.2$ for even $d$ and $250.8$ for odd $d\ge 3$, for \dc. We then design a polynomial-time
+    $13.2$-approximation algorithm for odd $d\ge 3$, thereby establishing a uniform
+    $13.2$-approximation ratio for every $d\ge 2$. Both algorithms only use the adjacency-list
+    representation of the input graph.
+- title: Computing Vanishing Polynomials with Fast Walsh-Hadamard Transforms
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39008v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Nianqi Tang
+  - Yunghsiang S. Han
+  - Chao Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper proposes an algorithm for computing vanishing polynomials with
+    fast Walsh-Hadamard transforms over the field $GF(2^m)$, whose computational complexity
+    is $O(2^m\log(2^τ))$, where $τ$ is smallest non-negative integer such that $2^τ$
+    is larger than or equal to the degree of desired vanishing polynomial. The new
+    algorithm outperforms the Didier's method whose computational complexity is $O(2^m\log(2^{m}))$.
+- title: Stochastic Matchings and Maximality
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09257v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Amir Azarmehr
+  - Avrim Blum
+  - Ali Vakilian
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study $\textit{maximal}$ matchings in the well-established $\textit{stochastic
+    setting}$ of Blum et al. [EC 2015]. Given a graph $G$, each edge is independently
+    realized with probability $p$ to form the realized subgraph $G_p \subseteq G$,
+    which is unknown to the algorithm. The algorithm must query a subset of edges
+    $Q$ to find out which ones are realized, $Q_p = Q \cap G_p$, and then produce
+    a matching $M \subseteq Q_p$ that is maximal with respect to the entire realized
+    subgraph $G_p$. In the non-adaptive case, where the queries are fixed up front,
+    this problem is harder than approximating the maximum matching in the realized
+    subgraph. Computing a maximal matching with high probability requires $Ω(\frac{n
+    \log n}{p})$ queries, while the $(1 - ε)$-approximation of the maximum matching
+    can be achieved using $O(n \cdot \text{poly}(\frac{1}{p}) )$ queries. Our main
+    contributions concern the non-adaptive setting. We first present a polynomial-time
+    algorithm that, given a bipartite graph, computes a maximal matching with high
+    probability using $\widetilde{O}(n^{1.5}/\sqrt{p})$ queries. This is the first
+    nontrivial algorithm for stochastic maximal matching with subquadratic query complexity,
+    partially resolving an open problem posed by Behnezhad, Blum, and Derakhshan [SODA
+    2022]. Additionally we show that, if computational efficiency is not required,
+    a maximal matching can be computed using $O(n\log^2(n)/p)$ queries, matching the
+    existing lower bound up to a logarithmic factor. Finally, for regular bipartite
+    graphs, we give a polynomial-time algorithm with query complexity $O(n\log(n)/p)$.
+- title: On Euclidean Diameter in Dynamic Streams
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33139v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jeff Giliberti
+  - MohammadTaghi Hajiaghayi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present improved bounds for maintaining the diameter of a high-dimensional
+    Euclidean point set under arbitrary insertions and deletions. For any constant
+    $c&gt;\sqrt3$, we give a one-pass algorithm that achieves worst-case \emph{polylogarithmic}
+    update time and sublinear space in the number of points, while maintaining a factor-$c$
+    witness pair. On the hardness side, we prove that every constant-factor approximation
+    requires polynomial memory even on dynamic streams with a linear number of updates.
+    Our algorithm improves the polynomial update time of the dynamic-streaming form
+    of Indyk's algorithm [SODA '03], while retaining sublinear space. Our lower bound
+    extends the results of Khanna, Padaki, Singal, and Waingarten [FOCS '25] and Padaki,
+    Singal, and Waingarten [arXiv '26] by removing the assumptions of unrestricted
+    length and frequency. Together, these results separate the polynomial memory regime
+    from the time needed to process an update.
+- title: A Subexponential-Time Algorithm for the Traveling Salesperson Problem
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27184v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Afrouz Jabal Ameli
+  - Niklas Mohrin
+  - Jesper Nederlof
+  - Shengzhe Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a randomized algorithm that takes as input a directed graph $G$
+    on $n$ vertices with integer edge weights given in binary, and finds with constant
+    probability a minimum weight Hamiltonian cycle of $G$ in $O^*(2^{o(n)})$ time.
+    The main new ingredient is a reduction from a weighted version of a sparse Boolean
+    Constraint Satisfaction Problem to its corresponding unweighted version, for which
+    the refutation of the Exponential Time Hypothesis by Anthropic and OpenAI implies
+    a subexponential-time algorithm.
+- title: Sampling independent sets on random regular graphs throughout non-reconstruction
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.25081v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Andreas Galanis
+  - Xusheng Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We develop a sampling algorithm for independent sets on random regular
+    graphs that reaches the density attained by the best known search algorithms.
+    Our starting point is our recent sampling algorithm for colourings, which builds
+    the graph one edge at a time and updates the configuration locally. While the
+    approach extends naturally to other CSPs with uniform marginals, for general models
+    such as independent sets the marginals can change substantially as edges are added,
+    making the local updates much harder to control. Here we generalise the approach
+    to sampling on random regular graphs for models with non-uniform marginals. The
+    key idea is to homogenise the edge insertions via a completion measure that averages
+    the hard-core weights over the possible regular completions of the current partial
+    graph. This keeps local marginals approximately stable throughout the insertion
+    process, allowing us to adapt the local resampling used for colourings. The main
+    new difficulty is that the completion measure introduces dependencies between
+    the resampling neighbourhoods, requiring significantly more delicate estimates
+    in the underlying planted arguments. We hence obtain a sampling algorithm for
+    the hard-core model on the random $d$-regular graph with TV error $n^{-ω(1)}$
+    in expected time $n^{3/2+o_d(1)}$. The algorithm applies at every $λ$ for which
+    the hard-core model on the $d$-regular tree is non-reconstructible; this covers
+    in particular all $λ&lt;\frac{(\log d)^2}{2\log_2\log d}$ (modulo lower order
+    terms), extending the previous sampling range $λ=O(\frac{1}{\sqrt{d}})$ and reaching
+    average independent-set density $\frac{\log d}{d}$. As a further application of
+    our general theorem, we also obtain a sampling algorithm for $q$-colourings on
+    random $d$-regular graphs for sufficiently large $d$ when $q\geq d/\log d$.
+- title: 'Inverse-Linear and Inverse-Square Gains over Threshold Rounding at Bounded
+    Degree: Reasonable Boolean 2-CSPs and Beyond'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.32030v3
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mrinalkanti Ghosh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: How much can we improve Gaussian threshold rounding with at most $d$ occurrences
+    per variable? For weighted Max-Cut and Max-2-Lin(2), the known gain over the unrestricted
+    ratio is $Ω(1/(d\log d))$ (Buhai, Ghoshal, Huang, Kothari, Lee, Makarychev, and
+    Makarychev, 2027). Previous gains were $Ω(1/(d^2\log d))$ for weighted Max 2-SAT
+    and $Ω(1/(d^4(\log d)^{7/2}))$ over rounding a reasonable binary SDP solution
+    with a fixed bounded threshold function of the bias (Ghoshal, Huang, Lee, Makarychev,
+    and Makarychev, 2026). For weighted Max 2-SAT, we achieve an expected ratio of
+    $α_{\rm LLZ}+Ω(1/d)$ in randomized polynomial time, where $α_{\rm LLZ}\simeq0.94016567$
+    is the unrestricted ratio for the rounding of Lewin, Livnat, and Zwick (2002)
+    analyzed by Austrin (2007). The same algorithm gains $Ω(1/d)$ over the sharp ratios
+    for Max $\{1,2\}$-Horn-SAT and Positive-2-SAT (Brakensiek, Huang, and Zwick, 2024).
+    The latter allows positive binary clauses and units of either sign. For some absolute
+    $C&gt;0$ and all sufficiently large fixed $d$, gaining $C(\log d)/d$ for any of
+    the three is Unique Games-hard under randomized polynomial-time reductions. For
+    a Boolean 2-CSP whose binary constraints have regular boundary geometry and total
+    weight $w_{\rm bin}$, the expected gain is $Ω(w_{\rm bin}/d^2)$. For a reasonable
+    binary SDP solution with bounded thresholds, this raises the expected satisfied
+    fraction from $a$ to $a+Ω(1/d^2)$. For a ratio, only near-tight binary constraints
+    need it jointly. The sweep updates variables near threshold using current neighbor
+    labels. A wider window gives the $1/d$ gain when near-tight constraints have bounded
+    rounding thresholds, score correlations separated from $\pm1$, and oriented vote
+    thresholds of one sign per variable, separated from zero.
+- title: 'After ETH: Canonical Sparsification for Set Packing and Covering'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.10660v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Madhumita Kundu
+  - Fahad Panolan
+  - Saket Saurabh
+  - Meirav Zehavi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: $d$-Hitting Set asks for at most $k$ elements meeting every input set,
+    while $d$-Set Packing asks for $k$ pairwise disjoint input sets. In both problems,
+    each set has size at most $d$. Kundu et al. used sparsification to obtain a subexponential
+    algorithm for $d$-Hitting Set under a quantitative SAT assumption. We prove a
+    sparsification theorem for $d$-Set Packing and show that, for every fixed $d$,
+    a subexponential algorithm for 3-SAT in the number of variables implies a subexponential
+    algorithm for $d$-Set Packing in $k$. For every fixed $d$ and $ρ&gt;0$, our deterministic
+    algorithm enumerates, in time $2^{ρk}|I|^{O_d(1)}$, subfamilies of at most $C_{d,ρ}k$
+    sets each. The input contains $k$ pairwise disjoint sets if and only if some enumerated
+    subfamily does. Each subfamily admits a 3-CNF encoding with $O_{d,ρ}(k)$ variables.
+    Under the Quantitative $d$-SAT Assumption, we give deterministic algorithms for
+    $d$-Set Packing, $d$-Set Cover, and Max $k$-Coverage on sets of size at most $d$,
+    each running in time $2^{O_d(k(\log\log k)^4/\sqrt{\log k})}|I|^{O_d(1)}$. For
+    every fixed $0&lt;\varepsilon&lt;1$, we obtain a $(1-\varepsilon)$-approximation
+    for packing with nonnegative set weights and for coverage with nonnegative element
+    weights. Both algorithms are exact for integer weights in a fixed range. The same
+    bounds hold with the universe size in place of $k$. Under the same assumption,
+    packing sparsification and a replacement argument preserving prescribed matching
+    endpoints yield a deterministic algorithm for Edge Dominating Set (equivalently,
+    Minimum Maximal Matching) on general graphs. For edge budget $k$, it runs in time
+    $2^{O(k(\log\log k)^4/\sqrt{\log k})}|G|^{O(1)}$.
+- title: Metric Facility Location at the Approximation Threshold
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35229v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mohammad Hajiaghayi
+  - Mohammad Mahdian
+  - Vahab Mirrokni
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The uncapacitated facility location problem (UFL) is a classical problem
+    in optimization and has been studied extensively in the approximation-algorithms
+    literature. A recent result of OpenAI on the $k$-median problem implies an $(α_*+\varepsilon)$-approximation
+    algorithm for metric UFL for every $\varepsilon&gt;0$, where $α_*\approx1.463$
+    is the inapproximability threshold of Guha and Khuller. We improve this algorithm
+    in two ways. First, we remove $\varepsilon$ from the approximation factor. We
+    give polynomial-time algorithms whose factor, measured against the standard linear
+    programming relaxation, is $α_*-Ω(1/\sqrt m)$, where $m$ is the number of facilities,
+    and we show that this is best possible for the relaxation: its integrality gap
+    on instances with $m$ facilities is $α_*-Θ(1/\sqrt m)$. Second, we improve the
+    running time. A randomized combinatorial algorithm attains factor $α_*-Ω(1/\sqrt
+    m)$ in $O(m^2n)$ expected time, where $n$ is the number of clients, and factor
+    $α_*+\varepsilon$ in $O(m^2+mn/\varepsilon^2)$ expected time. For fixed $\varepsilon$
+    the latter is quadratic in $m+n$, which is optimal for algorithms that access
+    the metric through distance queries and return explicit client assignments. A
+    deterministic combinatorial algorithm attains factor $α_*-Ω(1/\sqrt m)$ in $O((m+n)^4)$
+    time.'
+- title: Approximation algorithms for balanced spanning forest problem
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39296v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Zixin Qiao
+  - Yong Chen
+  - Guohui Lin
+  - Xing Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given an edge nonnegatively weighted connected graph $G = (V, E)$ and
+    an integer $k \ge 2$, the Balanced Spanning $k$-Forest problem (BS$k$F) asks for
+    a spanning forest consisting of at most $k$ trees that minimizes the weight of
+    its heaviest tree. For general graphs, a minimum spanning tree is a tight $k$-approximation
+    for this min-max problem. In this paper, we improve this guarantee in several
+    regimes. First and foremost, for every fixed $0 &lt; ε&lt; 0.25$ and $k \ge 6/ε$,
+    we give an $(|V|^{O(k /ε)} \cdot \textrm{poly}(|V|, |E|))$-time $(0.75 + ε) k$-approximation
+    algorithm. Secondly when $k = 2$, we design a polynomial-time $1.75$-approximation
+    algorithm. When the input graph is complete and the edge weights satisfy triangle
+    inequality, we design a polynomial-time $3$-approximation algorithm for any $k
+    \ge 2$. Our algorithm design and analyses exploit the interaction between a minimum
+    spanning tree and an optimal spanning $k$-forest, together with spanning-tree
+    packing, degree-sensitive tree splitting, and a matching-based decomposition for
+    metric complete graphs. On the negative side, we show that BS$k$F on metric complete
+    graphs cannot be approximated within $1688/1687 \approx 1.00059$ unless P $=$
+    NP, and this inapproximability carries over to a sparse graph class.
+- title: 'Majorization Minimax Optimality: A New Analysis Paradigm for Online Resource
+    Allocation'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04735v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Siddhartha Banerjee
+  - Ramiro N. Deo-Campo Vuong
+  - Robert Kleinberg
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Online equitable allocation of divisible resources to agents is a fundamental
+    problem. We consider when feasible allocations are bases of a polymatroid, which
+    models operational constraints found in allocation with restricted assignments,
+    humanitarian aid distribution, and more. Historically, online algorithms in these
+    settings have been evaluated via their competitive ratio. Objective-specific primal-dual
+    analysis is often used to prove competitive ratio guarantees, and these guarantees
+    are asymptotically optimal as the number of agents grows infinitely large. We
+    take a different approach by modeling equitable online allocation as a preordered
+    game in which allocation outcomes are compared directly using tools from majorization
+    theory. Further, we define a worst-case optimality condition called majorization
+    minimax optimality (MMO), which requires an algorithm to always produce an allocation
+    outcome at least as equitable as an allocation outcome that could be forced on
+    a deterministic alternative algorithm. As a corollary, MMO algorithms enjoy minimax
+    optimal guarantees for natural benchmarks in online settings such as competitive
+    ratios and $α$-regret for a wide range of equity-promoting objectives. Further,
+    these minimax optimality guarantees extend to randomized alternative algorithms
+    under a mild concavity condition. Finally, we show that a natural generalization
+    of the well-known Water-Filling algorithm is universally minimax optimal. This
+    algorithm greedily equalizes agent loads.
+- title: Algorithms and Lower Bounds for Online Demand Strip Packing
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06240v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Paul Hesse
+  - Klaus Jansen
+  - Rob van Stee
+  - Corinna Wambsganz
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In online demand strip packing, each arriving job has a duration and a
+    positive demand and must immediately receive an irrevocable interval within a
+    common time horizon. The objective is to minimize peak demand. We analyze alternating
+    First Fit with geometric demand classes and obtain an absolute competitive ratio
+    of \(11/3\), which is tight for this algorithm. A random shift and reflection,
+    with wider demand classes, give expected ratio below \(3.182275\) against an oblivious
+    adversary. Writing \(h_{\max}\) for the largest individual demand, we give a single
+    deterministic online algorithm for arbitrary positive demands with peak at most
+    \(\frac32\OPT+O(\sqrt{h_{\max}\OPT})\). It requires neither an accuracy parameter
+    nor advance bounds on the optimum or the demands. Thus one algorithm attains asymptotic
+    ratio \(3/2\), strengthening the earlier parameterized \(3/2+\varepsilon\) guarantee.
+    For demands at most one, the bounded-demand version achieves \(\frac32\OPT+\frac{16}{5}\sqrt{1+\OPT}+24\),
+    and a randomized profile algorithm attains asymptotic ratio \(1.469308\). On the
+    lower-bound side, an adaptive marker construction gives a deterministic asymptotic
+    lower bound of \(4/3\) with a proof that can be checked by hand. This bound already
+    holds for unit demands. A fixed input family gives a randomized asymptotic lower
+    bound above \(1.315072\), also for unit demands. The randomized bounds use exact
+    finite certificates documented in a separate computational supplement.
+- title: Sublinear Maximal Matching under Node-Congestion
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.29706v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Rustam Latypov
+  - Christoph Lenzen
+  - Jara Uitto
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study maximal matching in the Node-Capacitated Clique (NCC) model.
+    In this setting, every node can exchange messages of $O(\log n)$ bits with at
+    most $O(\log n)$ other nodes in every round, where $n$ is the number of nodes
+    in the graph. The natural approach for maximal matching is to iteratively propose
+    to an unmatched neighbor, and if successful, update the graph accordingly. Indeed,
+    most previous approaches have more or less followed this scheme, and it feels
+    unavoidable to use at least one bit per edge, especially to update the graph.
+    However, this approach has the fundamental barrier of $Ω(Δ/\log n)$, where $Δ$
+    is the maximum degree of the graph. To go below this threshold, a more sophisticated
+    algorithm is required, one where nodes are oblivious to the matched status of
+    their neighbors. We give an algorithm that avoids maintaining the matching status
+    of a node's neighbors altogether, for nearly regular graphs. For graphs with degrees
+    in the range $[Δ-\sqrtΔ,Δ]$ our algorithm computes a maximal matching w.h.p. using
+    private randomness in $O(\sqrtΔ \cdot \log^{5/2} n)$ rounds. More importantly,
+    we show that maximal matching can be computed using less than one bit of communication
+    per edge on average. Our algorithm works even in the restricted variant of NCC,
+    where each node is allowed to send and receive only one empty message per round,
+    and in the case of collision all messages are dropped. Our algorithm can be efficiently
+    implemented in the $k$-machine model in $\widetilde O(n/k^2+1)$ rounds for near-regular
+    graphs.
+- title: Composable Content-Oblivious Leader Election on Eulerian Graphs
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04090v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Fabian Frei
+  - Ran Gelles
+  - Ahmed Ghazy
+  - Alexandre Nolin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In content-oblivious computation, nodes communicate over an asynchronous
+    network by sending pulses, i.e., messages without content. Despite this extremely
+    restrictive communication model, Censor-Hillel, Cohen, Gelles, and Sela (Dist.
+    Comp., 2023) showed that any computation can be simulated on 2-edge-connected
+    graphs, assuming a designated leader. Subsequent work challenged the necessity
+    of the assumption of a designated leader by designing content-oblivious algorithms
+    for leader election. Despite substantial progress on trees, rings, and under the
+    non-uniformity assumption, the question of content-oblivious leader election in
+    general 2-edge-connected networks without further assumptions remains open. In
+    this paper, we make a substantial step toward solving this general question by
+    designing a uniform deterministic content-oblivious leader-election algorithm
+    for Eulerian graphs. Our algorithm communicates $4|E|(\mathrm{ID}_{\max}+1)$ pulses
+    on any Eulerian graph with $|E|$ edges, where $\mathrm{ID}_{\max}$ is the largest
+    identifier in the network. We also show that any leader-election algorithm must
+    communicate $Ω(|E| \log M)$ pulses in the worst case for identifiers drawn from
+    $[M]=\{1,\ldots,M\}$. A key technique we develop is a simple sufficient condition
+    for verifying the composability of content-oblivious algorithms. Unlike the case
+    of standard algorithms, composition in content-oblivious settings is challenging
+    because pulses from one algorithm may be confused with those of another. We give
+    a local criterion, based on a node's per-port pulse counts, that guarantees composability
+    for any terminating algorithm. This allows us to break complex algorithms into
+    simpler building blocks and analyze each independently, greatly simplifying the
+    analysis and facilitating the design of new algorithms by composing these blocks.
+- title: 'Minimum-Energy Scheduling with Wake-Up Costs: Online Equivalence and Offline
+    Complexity'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08972v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Gunther A. Bidlingmaier
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider deadline scheduling on identical fixed-speed processors that
+    can be powered down while idle. Jobs may be preempted and migrated. Offline, deciding
+    whether a given energy budget suffices is NP-complete for binary-encoded times,
+    resolving the longstanding complexity question for parallel processors. Hardness
+    holds with two processors, unit wake-up cost, and only two jobs whose execution
+    slots can be chosen. With at most one such job and unit wake-up cost, we give
+    a polynomial-time exact algorithm. Online, with an unlimited supply of processors,
+    a $ρ(m)$-competitive algorithm for machine minimization gives a $(9ρ(m)+4)$-competitive
+    energy algorithm, where $m$ is the offline minimum processor count. A converse
+    reduction holds even for an unknown horizon. Thus a deterministic constant competitive
+    ratio exists for one problem exactly when it exists for the other. The forward
+    reduction gives an $O(1+\log\log(2+m))$ energy ratio for arbitrary job sizes and
+    releases, uniformly over wake-up costs and job counts.
+- title: A Simple Optimal Algorithm for Directed Multi-Failure Replacement Paths
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.29061v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Kaito Harada
+  - Tatsuya Terao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given a graph $G = (V, E)$ and two vertices $s, t \in V$, the $f$-fault
+    replacement paths ($f$-FRP) problem asks to compute, for every set $F$ of at most
+    $f$ edges, the distance from $s$ to $t$ in $G \setminus F$. In this paper, we
+    present a $3$-FRP algorithm in deterministic $O(n^3 \log n)$ time for directed
+    weighted graphs. We also present a deterministic $O(n^4)$ time algorithm for $4$-FRP
+    in directed weighted graphs, which implies a deterministic $O(n^f)$ time algorithm
+    for $f$-FRP for every $f \ge 4$. Since the output size of $f$-FRP can be $Θ(n^f)$,
+    our algorithms are optimal for every $f \ge 4$ and nearly optimal for $f = 3$.
+    Our algorithms also extend to the single-source and all-pairs settings with $f-1$
+    and $f-2$ failures, respectively, with the same time complexity as $f$-FRP. Moreover,
+    our algorithms are remarkably simple.
+- title: Constant-competitive online graph exploration
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.00170v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Julia Baligacs
+  - Christian Coester
+  - Marek Zbysiński
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In the online graph exploration problem, an agent must visit every vertex
+    of an initially unknown undirected graph with nonnegative edge weights while minimizing
+    the total distance traveled. Upon first visiting a vertex, the agent learns its
+    neighbors and the weights of the corresponding edges. Kalyanasundaram and Pruhs
+    introduced this model in 1994 and asked whether it admits a constant-competitive
+    algorithm on general graphs. Despite extensive research, constant competitive
+    ratios were known only under additional assumptions, such as excluding a fixed
+    minor or bounding the number of distinct edge weights. On general graphs with
+    $n$ vertices, the $\mathcal{O}(\log n)$ guarantee achieved by the greedy nearest-neighbor
+    algorithm stood for decades before it was recently improved to $\mathcal{O}(\log
+    n/\log\log n)$. We finally resolve the question of Kalyanasundaram and Pruhs by
+    giving a deterministic constant-competitive algorithm for general graphs.
+- title: Quantum Speedups for Integer Linear Programming
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.41559v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Brandon Augustino
+  - Shouvanik Chakrabarti
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We give a quantum algorithm for integer linear programming (ILP), which,
+    given a rational matrix $A$ with $n$ columns and a rational vector $b$, asks to
+    find $x\in\mathbb{Z}^n$ with $Ax\leq b$, or show that none exists. For input length
+    $L$ and any fixed failure probability, it uses at most $2^{O(n)}(\log(2n))^{n}\operatorname{poly}(L)$
+    gates. To our knowledge, it is the first quantum algorithm in the literature to
+    beat the best previously published classical worst-case bound for general ILP,
+    $2^{O(n)}(\log(2n))^{4n}\operatorname{poly}(L)$, due to Reis and Rothvoss (FOCS
+    2023). Our algorithm searches the tree of their subspace-flatness recursion, using
+    lattice sparsification to give each branch a short address, reversibly decodable
+    without listing the others. We also improve the classical bound to $2^{O(n)}(\log(2n))^{2n}\operatorname{poly}(L)$:
+    a rank-weighted variant of Dadush''s Gaussian hyperplane descent, which needs
+    no stable filtration, constructs subspaces along which the recursion branches
+    only $O(\log^2(2n))$ ways per dimension it removes, compared with $O(\log^4(2n))$
+    for Reis and Rothvoss. The quantum speedup is thus quadratic up to $2^{O(n)}$
+    factors, and holds instance by instance. With high probability, the quantum gate
+    count is at most $2^{O(n)}\operatorname{poly}(L)$ times the square root of the
+    time of the address-ordered depth-first classical reference run of the recursion,
+    with our improved flatness routine and the same random setup. For bounded equation
+    form $Ax=b$, $0\leq x\leq u$, with positive integer bounds $u_i$, a quantum algorithm
+    uses at most $2^{O(n)}(\prod_i\log_2(u_i+1))^{1/2}\operatorname{poly}(L)$ gates
+    for feasibility and optimization, accelerating the algorithm of Dadush, Eisenbrand,
+    and Rothvoss (Mathematical Programming, 2025).'
+- title: Semi-Bandit Learning for $k$-of-$n$ Sequential Testing
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.22510v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Anupam Gupta
+  - Viswanath Nagarajan
+  - Rayen Tan
+  - Zhengjia Zhuo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The $k$-of-$n$ testing problem is a fundamental stochastic optimization
+    problem, where one performs costly tests sequentially in order to determine whether
+    at least $k$ out of $n$ tests pass. The outcome (pass/fail) of each test is initially
+    unknown, but the pass probabilities $\{p_i\}_{i=1}^n$ are known. There is an elegant
+    exact algorithm for this problem that minimizes expected testing cost. However,
+    an important drawback of this model (and stochastic optimization more generally)
+    is that it requires precise knowledge of the probabilities. We address this issue
+    through the lens of online learning, where an algorithm interacts repeatedly with
+    a $k$-of-$n$ instance with unknown probabilities. The goal is to simultaneously
+    learn the probabilities and converge to an optimal $k$-of-$n$ policy. In each
+    round, the online algorithm implements a $k$-of-$n$ policy and only observes the
+    outcomes of the tests which were performed (i.e., semi-bandit feedback). While
+    a recent line of work addresses semi-bandit learning in stochastic optimization,
+    they are restricted to problems satisfying a "monotonicity" property, which does
+    not hold for $k$-of-$n$. Our main result is a polynomial-time learning algorithm
+    for $k$-of-$n$ testing that achieves $\widetildeΘ(C\sqrt{nT})$ regret, where $T$
+    is the number of rounds and $C$ is the total cost of all tests.
+- title: Continuous Map Matching to Graphs under Travel Time Constraints
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38812v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Yannick Bosch
+  - Sabine Storandt
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Map matching is a fundamental task in trajectory analysis. The input is
+    an embedded graph with travel time costs, and a trajectory in the form of a spatio-temporal
+    measurement sequence recorded by an entity moving in this graph. The goal is to
+    associate each measurement with a location in the graph as well as providing a
+    path connecting these locations in order, such that the travel time between consecutive
+    locations obeys the timestamp difference of the respective measurements. This
+    is challenging because measurements are subject to spatial uncertainty and thus
+    it is only known that the entity traversed a disk-shaped area rather than a particular
+    point. Existing methods rely on sampling a finite set of candidate locations within
+    each disk. However, they might fail to identify a feasible map matching path if
+    the true locations are not among the selected candidates. We present the first
+    algorithm for general graphs that considers the entire continuum of possible locations
+    in each disk and hence decides feasibility exactly. Under realistic assumptions
+    about the graph and the measurement sequence, we prove that our algorithm runs
+    in $\mathcal{O}(k n \log n)$, where $k$ is the number of measurements and $n$
+    the number of nodes in the graph. We also provide a careful implementation of
+    the algorithm and propose several engineering techniques to improve its practical
+    performance. Experiments on a wide range of trajectories demonstrate the effectiveness
+    of our algorithm.
+- title: Quantum simulation of low-temperature impurity models
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.30187v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jiaqing Jiang
+  - Nathan Ju
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Quantum impurity models, which describe a small but strongly-interacting
+    subsystem coupled to a large noninteracting bath, are the computational core of
+    dynamical mean field theory and play an important role in simulating strongly
+    correlated materials. We develop quantum algorithms for efficiently simulating
+    these models at low temperatures and with high precision. For any impurity model
+    on $n$ fermionic modes with fixed impurity size: (1) We give a quantum algorithm
+    that prepares the thermal state at inverse temperature $β$ to precision $δ$ in
+    time $\mathrm{poly}(n,β,\log(1/δ))$. This algorithm is the first to achieve both
+    polynomial scaling in the inverse temperature and polylogarithmic scaling in the
+    precision. When the Hamiltonian has an inverse-polynomial spectral gap, our quantum
+    algorithm prepares its ground state to precision $δ$ in time $\mathrm{poly}(n,\log(1/δ))$.
+    (2) We further give a quantum algorithm that prepares a purification of the thermal
+    state in time $\mathrm{poly}(n,β,\log(1/δ))$. Using this purification, we estimate
+    static and dynamical properties with error $δ$ in time polynomial in $n$ and $β$
+    and linear in $1/δ$ up to polylogarithmic factors, achieving the Heisenberg scaling.
+    Our algorithms build on quantum Gibbs samplers, which are quantum analogues of
+    Markov chain Monte Carlo methods. By using global jump operators instead of local
+    ones, we avoid the $\exp(β)$ overhead commonly associated with quantum Gibbs samplers,
+    making them efficient for impurity models even at low temperatures.'
+- title: Non-Clairvoyant Scheduling with Lossy Preemption
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06462v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sven Jäger
+  - Max Klimm
+  - Maximilian Schicker
+  - Philipp Warode
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider minimizing the weighted $k$-norm of completion times on a
+    single machine in a non-clairvoyant setting, where job processing times are unknown
+    in advance. Since no non-preemptive algorithm is competitive in this setting,
+    jobs are typically allowed to be preempted and resumed. However, such switches
+    may incur overhead. We study a model of lossy preemption in which resuming a job
+    requires $1-γ$ times the progress previously made on that job, for a recall factor
+    $γ\in[0,1]$. This model interpolates between lossless preemption ($γ=1$) and kill-and-restart
+    scheduling ($γ=0$). For every combination of $k$ and $γ$, we establish upper and
+    lower bounds on the competitive ratio of deterministic non-clairvoyant algorithms.
+    For $γ&lt;1$, our upper bounds are achieved by a natural scaling algorithm. For
+    $γ=1$, our lower bound matches the known upper bound for the round-robin algorithm
+    of Moseley and Vardi (2022). We further show that randomization improves the upper
+    bound when $γ&lt;1$. For total weighted completion time, we refine the analyses
+    of both the deterministic and randomized algorithms and determine their exact
+    competitive ratios for every $γ\in[0,1)$, generalizing the kill-and-restart analysis
+    of Jäger et al. (2025). Finally, we develop a randomized non-migratory algorithm
+    for total weighted completion times on identical parallel machines and analyze
+    its competitive ratio. For $γ=0$ it achieves ratio $4.547$, improving the previously
+    known ratio $9.899$, which applied to unweighted jobs with migration.
+- title: Optimal Bounds for Differentially Private All-Pairs Shortest Paths
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.16669v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Anders Aamand
+  - Rasmus Pagh
+  - Lukas Retschmeier
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: For an $n$-vertex graph $G=(V,E,w)$, we consider the problem of privately
+    releasing a synthetic graph $\tilde G=(V,E,\tilde w)$ under the $\ell_1$ neighboring
+    relationship on the vector $w$ of non-negative weights, such that the shortest
+    paths in $\tilde G$ are approximate shortest paths in $G$ within some additive
+    error. This problem was introduced by Sealfon [PODS 2016] who showed that there
+    exists an $\varepsilon$-differentially private algorithm for the problem with
+    error $O(n\log(n)/\varepsilon)$ and provided a worst-case lower bound which, after
+    a simple rescaling, implies $Ω(n/\varepsilon)$ expected maximum error for any
+    $\varepsilon$-differentially private algorithm. We show that the private algorithm
+    which draws independent $Z_e\sim \operatorname{Lap}(1/\varepsilon)$ for each $e\in
+    E$ and defines \[\tilde w(e)=\max(1/\varepsilon,w(e)+Z_e),\] yields a synthetic
+    graph that, with probability $1-\exp(-Ω(n))$, has maximum error $O(n/\varepsilon)$,
+    thus matching Sealfon's lower bound within constant factors.
+- title: 'Replaying an online algorithm: a 0.5255-approximate bipartite matching under
+    vertex updates in linear total time'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.19472v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Joon Kim
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We give a deterministic algorithm that maintains a matching of size at
+    least $0.5255\,μ(G)$ in a bipartite graph $G$ under vertex insertions and deletions,
+    where $μ(G)$ is the maximum matching size; more generally, the ratio can be any
+    constant below $0.5261\ldots$, the competitive ratio of Wang and Wong''s online
+    algorithm. The amortised time is $O(1)$ per inserted edge and per update, after
+    $O(\log n)$ preprocessing, and the guarantee holds against an adaptive adversary.
+    For bipartite graphs this answers a question of Le, Milenković, Solomon and Vassilevska
+    Williams. The idea is to replay a discrete-step variant of Wang and Wong''s \emph{online}
+    matching algorithm on the vertices in order of decreasing degree: an update at
+    a vertex of degree $d$ then disturbs only a suffix of the run that the update
+    can pay for. Apart from Hopcroft--Karp and Kőnig''s theorem, the paper is self-contained.'
+- title: 'Online Demand Strip Packing: Absolute and Asymptotic Guarantees'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02216v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Sebastian Bruchhold
+  - Franziska Eberle
+  - Georgios Moneftsis
+  - Malin Rau
+  - Albert Vesterlund
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In the Demand Strip Packing problem (DSP), we are given a finite set
+    of tasks, each characterized by a specific duration and energy demand. These tasks
+    need to be scheduled non-preemptively within a given time frame while minimizing
+    the peak demand: the maximum amount of energy consumed by the tasks being executed
+    at any point in time. We are the first to consider the online variant of the problem,
+    where tasks are revealed to an algorithm one by one in a list. Upon arrival, each
+    task must be assigned an irrevocable start time before the next task in the list
+    is revealed. As usual in online optimization, we evaluate the performance of online
+    algorithms using competitive analysis. We give a strictly $3.667$-competitive
+    algorithm for Online DSP, which is stronger than the respective bound of $6.479$
+    for the related problem Online Strip Packing. Additionally, we give the first
+    deterministic algorithm with an asymptotic competitive ratio of $1.5 + \varepsilon$
+    for Online Minimum Peak Appointment Scheduling and generalize it to Online DSP
+    with the same guarantee.'
+- title: Cumulative Incremental Maximization of Decreasing Sequences
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.24552v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Julian Born
+  - Yann Disser
+  - Maximilian J. Stahlberg
+  - Linda Thelen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We study an incremental maximization problem in which, in each time step,
+    a new item is selected from a given collection and added to a solution set. Each
+    selected item contributes a time-varying reward both at the time of its inclusion
+    and at every subsequent time step. We seek a single selection sequence that is
+    incrementally competitive: for every time prefix, the total reward accumulated
+    by the sequence should be close to that of an optimal sequence tailored to that
+    prefix. This setting may also be viewed as an online problem in which the only
+    uncertainty is the time horizon. We show that if item values can evolve arbitrarily,
+    then, in general, no sequence can extract a constant fraction of the best reward
+    for every prefix. In contrast, we provide a scaling algorithm with a competitive
+    ratio of 7 for the case that item values are decreasing. We further prove that
+    this algorithm has a competitive ratio of at least 4.954, and that no algorithm
+    can achieve a ratio of 1.6 on all decreasing instances.'
+- title: 'To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for
+    Online Scheduling with Rejections'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18804v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Kaito Baba
+  - Evripidis Bampis
+  - Giorgos Mitropoulos
+  - Aris Pagourtzis
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We consider the classical online scheduling problem with rejections on
+    identical parallel machines to minimize the sum of makespan and total rejection
+    penalty. Adopting a learning-augmented framework, we investigate how predictions
+    of unknown quality can improve performance. We introduce a novel prediction model
+    where each job arrives with an unreliable binary suggestion to either accept or
+    reject it. Based on this model, we propose an algorithm that uses a continuous
+    trust parameter to adjust the rejection threshold according to the provided prediction.
+    We show that these predictions admit natural error measures that yield strong
+    performance guarantees. Specifically, our analysis proves that when predictions
+    are perfectly accurate and fully trusted, the competitive ratio of the algorithm
+    approaches $2 - 1/m$, which is optimal among algorithms that list-schedule the
+    accepted jobs, improving upon the classical $1+φ$ barrier that is the best possible
+    asymptotic ratio without predictions. Furthermore, the performance degrades smoothly
+    as the prediction error increases. Finally, the algorithm provides a robustness
+    guarantee that asymptotically matches the best-known classical bounds when predictions
+    are completely distrusted. Numerical experiments confirm our theoretical findings.
+- title: Hamiltonian Property Testing via Block Encoding
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.41431v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Aprup Kale
+  - John Kallaugher
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a method for constructing a block-encoding of an unknown Hamiltonian
+    $H$ with $\varepsilon$ error from its time evolution operator $e^{-iHt}$ in polylogarithmic
+    total evolution time. This immediately allows sampling from the Pauli spectrum
+    of $H$ with almost-optimal overhead $\widetilde{\mathrm{O}}(\|H\|_2^{-2})$. As
+    a consequence we develop new tolerant Hamiltonian property testing algorithms,
+    which determine whether an unknown Hamiltonian is within $\varepsilon_1$ of having
+    a given property, or $\varepsilon_2$-far. We give algorithms for testing locality,
+    sparsity, degree-boundedness, being a junta, and Pauli dimensionality, all with
+    total evolution time scaling with $1/(\varepsilon_2 - \varepsilon_1)^2$. We also
+    apply our block-encoding technique directly to obtain an $\widetilde{\mathrm{O}}(1/(\varepsilon_2
+    - \varepsilon_1)^2)$-time tolerant algorithm for Hamiltonian certification. Our
+    algorithms require neither inverse nor controlled application of the time evolution
+    unitary, and in each case, our algorithm matches or improves on the best non-tolerant
+    testing algorithm. By a reduction to (Gutiérrez,~Lee,~and Zur~`26), we show that
+    all of these problems require at least $Ω(1/(\varepsilon_2(\varepsilon_2 - \varepsilon_1)))$
+    evolution time.
+- title: Classical algorithms for sparse random Hamiltonians via free probability
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33128v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Matthew Ding
+  - Robbie King
+  - Thomas Schuster
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The search for quantum advantage in average-case problems is a pressing
+    open question in physics and computer science. The widest conjectured example
+    of such an advantage is in simulation of quantum many-body systems, where sign
+    problems and entanglement growth cause the breakdown of many classical methods.
+    Nonetheless, theoretical evidence for or against such an advantage remains scarce.
+    Here, we investigate this in sparse random non-local Hamiltonians. We design a
+    classical algorithm for such Hamiltonians that enables accurate computation of
+    spectral fluctuations, thermal values, and time-ordered and out-of-time-order
+    correlation functions. For any subexponential precision $\varepsilon$, our algorithm
+    runs in time $(1/\varepsilon)^{2+o(1)}$, nearly identical to a quantum simulation.
+    Crucially, this applies even at late evolution times, low temperatures, and near
+    critical points, where existing classical methods require exponential time. Rather
+    than directly simulating a quantum state or operator, our algorithm first computes
+    the model's mean behavior and then a short hierarchy of instance-dependent corrections.
+    These corrections predict long-time behavior based on short-time data using free
+    probability theory.
+- title: Induced and Isometric Path Cover and Partition on Distance-Hereditary and
+    Chain Graphs
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04442v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Gautam K. Das
+  - Kamal Santra
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: How many induced paths are needed to cover the vertices of a graph, and
+    how many are needed if the paths must be disjoint? We give a dynamic program that
+    constructs a minimum cover or partition of an $n$-vertex distance-hereditary graph
+    in $O(n^9)$ time. Every induced path in such a graph is a shortest path, so the
+    algorithms also solve the isometric variants. At a cut of a binary decomposition,
+    the algorithm counts the unfinished path fragments of each of three types. These
+    counts suffice even when different paths of a cover share vertices. On cographs
+    the state reduces to two counters, and both problems can be solved in $O(n^5)$
+    time. For chain graphs, we use the canonical partitions of Chakraborty et al.
+    Once four path counts are fixed, the remaining feasible choices for a partition
+    form an interval. This gives an $O(n^4)$ algorithm for partition and, by also
+    optimizing the number of copies of an extremal vertex, an $O(n^5)$ algorithm for
+    cover.
+- title: A Nearly Linear-Time FPRAS for Counting Knapsack
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.19605v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Ce Jin
+  - Jaewoo Park
+  - Barna Saha
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Given nonnegative integers $w_1, w_2, \ldots, w_n$ and $T$, the Counting
+    Knapsack problem asks for the number of subsets $X \subseteq \{1, 2, \dots, n\}$
+    such that $\sum_{i \in X} w_i \le T$. We give a fully polynomial-time randomized
+    approximation scheme (FPRAS) for this problem that runs in $\widetilde{O}(n/\varepsilon^2)$
+    time, improving the previous $\widetilde{O}(n^{3/2}/\varepsilon^2)$ bound of Feng
+    and Jin (SODA 2025). Our algorithm refines Feng and Jin's algorithm by using exponential
+    tilting, a common technique in numerical analysis, to reduce the precision required
+    for the FFT computations.
+- title: Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts
+    in Undirected Networks
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15325v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Majid Forghani-elahabad
+  - Mohammad K. Fallah
+  - Min Xie
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: When several links in a network fail, a minimum cut gives the smallest
+    number of failures that can disconnect two terminals. It does not tell us which
+    other combinations also cause disconnection or whether two protection options
+    with the same minimum cut size leave different numbers of outage scenarios. The
+    family of minimal cuts answers these questions, but it can be exponentially large.
+    We propose two algorithms to enumerate all minimal cuts between a source and a
+    sink in an undirected network. The articulation-based algorithm (ABA) classifies
+    the candidate vertices of the current sink shore in one depth-first search. The
+    Hybrid algorithm instead tests the candidates individually when the candidate
+    set is small. Both algorithms use the same branching rule to enumerate each cut
+    once. We establish their correctness and time complexity and calibrate the Hybrid
+    threshold separately from the final comparison. On 192 random instances, ABA and
+    Hybrid-2 achieved geometric-mean speedups of 1.128 and 1.145 over the 2020 algorithm.
+    The corresponding speedups on the 30 SNDlib instances completed by all three methods
+    were 1.897 and 1.911. Both proposed methods also completed the six remaining SNDlib
+    instances, for which the 2020 algorithm reached the two-hour limit. In a case
+    study on the SNDlib GEANT topology, three single-link protection options increased
+    the minimum cut size from five to six, but left between eight and sixteen distinct
+    six-link outages that disconnect the selected terminal pair.
+- title: Almost Tight Bound for Weighted $k$-Set Packing
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06893v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mengyuan Hu
+  - Jiaxuan Ma
+  - Jiajing Wu
+  - An Zhang
+  - Yong Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic approximation algorithm for weighted $k$-set packing
+    with arbitrary positive real weights, where $k$ is part of the input. For every
+    fixed $\varepsilon&gt;0$, the approximation factor is $(1/4+\varepsilon)k+L$,
+    where $L$ depends only on $\varepsilon$. Given the conflict graph of the $n$ sets,
+    the algorithm rounds a local configuration linear program using $n^{O_\varepsilon(1)}$
+    exact real arithmetic operations and comparisons. The exponent is independent
+    of $k$. The same guarantee holds for maximum-weight independent set in graphs
+    with positive real vertex weights and no induced $K_{1,k+1}$. In the standard
+    Turing model, we prove three hardness results for every fixed $0&lt;\varepsilon_{\rm
+    h}&lt;1$ and every sufficiently large fixed integer $k$. For deterministic polynomial-time
+    algorithms, a randomized reduction rules out a $(1-\varepsilon_{\rm h})k/4$-approximation
+    under ${\rm NP}\ne{\rm ZPP}$, and a deterministic reduction rules out a $(1-\varepsilon_{\rm
+    h})k/8$-approximation under ${\rm P}\ne{\rm NP}$. The same randomized reduction
+    shows that, under ${\rm NP}\ne{\rm RP}$, no randomized polynomial-time algorithm
+    achieves a $(1-\varepsilon_{\rm h})k/4$-approximation with probability at least
+    $2/3$ on every input. All three lower bounds hold for unit-weight $k$-dimensional
+    matching and hence for unweighted $k$-set packing. For binary-encoded rational
+    weights, the algorithm and the hardness result for unit-weight instances together
+    show that, under ${\rm NP}\ne{\rm ZPP}$, the leading coefficient $1/4$ is asymptotically
+    optimal for deterministic polynomial-time approximation.
+- title: Optimal Generalized Sorting in Polynomial Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27929v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Soheil Behnezhad
+  - Shane Ferrante
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In generalized sorting, only certain pairs of elements may be compared.
+    Equivalently, we are given an $n$-vertex graph $G=(V,E)$; the vertices are the
+    elements to be sorted, and an edge permits a comparison of its endpoints. Every
+    consecutive pair in the hidden order is joined by an edge. The goal is to sort
+    $V$ using as few adaptive edge queries as possible. For the complete graph this
+    is ordinary sorting, whose query complexity is $Θ(n\log n)$. In general graphs,
+    Huang, Kannan, and Khanna (FOCS 2011) gave a polynomial time algorithm using $\tilde{O}(n^{3/2})$
+    queries improved later by Kuszmaul and Narayanan (FOCS 2021) to $\tilde{O}(\sqrt{mn})$.
+    The authors improved this to $\tilde{O}(n^{4/3})$ recently. Independently, Khanna,
+    Putterman, and Song obtained a query bound of $O(n\log^4 n)$ via an exponential-time
+    algorithm. In this paper, we give a polynomial-time algorithm that recovers the
+    hidden order using $O(n\log n)$ expected queries. The bound is optimal even for
+    complete graphs.
+- title: Integer Programming in Deterministic Singly Exponential Time
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.22721v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jason Luo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic algorithm that solves mixed-integer linear programs
+    in $2^{O(n)}\operatorname{poly}(L)$ bit operations, where $n$ is the number of
+    integer variables and $L$ is the input length in bits. The dependence on $n$ is
+    optimal up to a constant factor in the exponent unless $\mathrm{FPT}=\mathrm{W[P]}$.
+    Our algorithm searches for an integer point by branching on the values of linear
+    combinations of the integer variables. The key idea is to use polynomial interpolation
+    both to choose these linear combinations and to bound the total size of the search
+    tree by $2^{O(n)}$.
+- title: Price of Ignorance in Pairwise-Independent Prophet Inequalities
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.01408v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shaza Abdallah
+  - David Wajc
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Recent work has initiated the study of prophet inequalities under pairwise
+    independence [CGLW WINE''21, GHKL IPCO''24/Math. Prog.''25, DKP STOC''24]. The
+    best known algorithms for the basic single-item pairwise-independent prophet inequality
+    problem are correlation blind: they know the marginal distributions, but are ignorant
+    of the joint distribution. This leads to simple, correlation-robust algorithms,
+    but at what cost? Addressing this question, we prove two seemingly contradictory
+    meta-theorems, showing that: (1) Correlation robustness is "free" when comparing
+    with the prophet: correlation-blind algorithms achieve the optimal competitive
+    ratio (of correlation-aware algorithms), but that also (2) Correlation robustness
+    is "as costly as lack of foresight" when comparing with the optimal online algorithm:
+    The price of ignorance (worst-case blind-to-aware ratio) equals the competitive
+    ratio (worst-case online-to-prophet ratio). Quantifying the above, we prove that
+    the price of ignorance (equivalently, the optimal competitive ratio) lies in the
+    range [0.439, 0.473], improving both upper and lower bounds for this problem from
+    [sqrt(2)-1, 1/2], approximately [0.414, 0.5]. Our upper bound (impossibility result)
+    separates the problem from the fully-independent setting, for which a ratio of
+    1/2 is optimal. It also separates adversarial arrivals from random-order arrivals
+    (the prophet secretary), for which we give a 0.529-competitive algorithm. Our
+    lower bounds use (blind) single-threshold algorithms, implying robust truthful
+    mechanisms that are 0.439-approximate for online settings with worst-case order
+    and 0.529-approximate for random-order (and hence also offline and free-order)
+    settings.'
+- title: Scalable Algorithms for Sum-of-Radii Clustering with Bounded Radii
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.23288v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mehrshad Taziki
+  - Ali Vakilian
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The sum-of-radii (SoR) clustering is a well-studied clustering method
+    with applications in resource allocation and data summarization, where the goal
+    is to minimize the total radii of clusters. However, this objective often leads
+    to excessively large clusters, which is undesirable in many practical settings.
+    We formalize this limitation by proving tight bicriteria lower bounds on the simultaneous
+    approximability of the SoR and $k$-center objectives. This motivates the bounded-radius
+    sum-of-radii clustering problem (BRSoR), which is to minimize the total cluster
+    radii while ensuring no cluster exceeds a specified maximum radius. We present
+    a scalable greedy algorithm that achieves an $O(\log n)$-approximation. By initializing
+    the algorithm with a carefully constructed clustering, we improve the approximation
+    ratio to $O(\log k)$. Empirical evaluations demonstrate that the greedy algorithm
+    is both scalable and effective on large datasets, outperforming the LP-based method
+    in runtime while achieving comparable solution quality. Furthermore, we extend
+    our results to generalizations such as the bounded-radius sum-of-$\mathrm{radii}^p$
+    ($\text{BRSoR}^p$) objective, for which we provide efficient algorithms with strong
+    theoretical guarantees.
+- title: Exact Capacitated Vehicle Routing in Base-Two Exponential Time
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40742v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Tien Mai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a deterministic exact algorithm for single-depot capacitated vehicle
+    routing with $n$ customers, interchangeable vehicles, and one capacity constraint.
+    It returns optimal routes or reports infeasibility in $2^n\operatorname{poly}(L_{\mathrm{in}})$
+    time and space, where $L_{\mathrm{in}}$ is the binary input length. Demands, vehicle
+    capacity $Q$, and directed arc costs may be arbitrary nonnegative integers, and
+    the fleet size may be limited or unlimited. The capacity-indexed dynamic program
+    has a factor linear in $Q$, and bounded-weight subset convolution has a factor
+    linear in the largest arc cost. Our algorithm exploits the fact that covers of
+    a fixed customer set by exactly $b$ routes have the same total unused capacity.
+    Removing a route with at least the average unused capacity allows many customer
+    sets to share one path computation. If $Q&gt;0$ and every demand fits in one vehicle,
+    the bound improves to $O^*(2^{n-(1-\log_3 2)W})$, where $W$ is total demand divided
+    by $Q$. We also give an $O^*(2.70172^n)$ algorithm for adding a feasible route
+    to an arbitrary table of source costs, with extensions to explicitly listed heterogeneous
+    fleets and any fixed number of capacity constraints.
+- title: 'Certifying Interval Graph Recognition: Three LBFS Sweeps Suffice'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09676v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Yixin Cao
+  - Peng Li
+  - Yaokun Wu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We give a linear-time certifying recognition algorithm for interval graphs
+    that uses three sweeps of lexicographic breadth-first search (\textsc{lbfs}).
+    For an interval graph, the final sweep gives an ordering from which we construct
+    an interval representation. On other inputs, the algorithm uses the search orderings
+    to return a minimal non-interval induced subgraph. We provide a Java implementation
+    that uses only the standard library. We complement the algorithm with conditional
+    lower bounds for two-sweep recognition when one sweep knows all vertex degrees
+    and learns each vertex's labeled neighborhood only upon visiting it. We characterize
+    when an \textsc{lbfs}$^+$ sweep produces an interval ordering. On an $n$-vertex
+    interval graph, an arbitrary initial \textsc{lbfs} followed by $\lceil n/2\rceil
+    - 1$ sweeps of \textsc{lbfs}$^+$ reaches an interval ordering. This improves the
+    previous bound of $n$ sweeps. The new bound is tight except at $n=3$ and $n=5$.
+    We also present a self-contained two-sweep recognition test for unit interval
+    graphs. We describe a degree-sequence encoding of interval graphs with one entry
+    per vertex and implement its encoder and decoder in Java.
+- title: The Second Moment of Quadratic Dirichlet $L$-Functions of Prime Conductor
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.25932v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Jiacheng Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We prove an unconditional asymptotic formula for the second moment of
+    quadratic Dirichlet $L$-functions of prime conductor, with a relative error of
+    order $1/\log_4 X$. The proof combines a Selberg sieve estimate for the mean square
+    of the truncation error in an approximate functional equation with a uniform estimate
+    for character sums over primes. The latter uses Heath-Brown's quadratic large
+    sieve in the explicit form obtained by Z. Liu. We also evaluate a mixed moment
+    to obtain the stated error term.
+- title: Distribution of large zeta sums
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18715v2
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Zikang Dong
+  - Shengbo Zhao
+  - Guang-Liang Zhou
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let \(t\) be uniform on \((T,2T)\), and let \(M_T(t)\) be the maximum
+    of \(\lvert\sum_{n\le x} n^{it}\rvert\) over \(1&lt;x&lt;T\). Put \(a=\sqrtπe^{-γ}\),
+    where \(γ\) is Euler's constant. For some absolute constants \(u_0,b_0&gt;0\),
+    uniformly for \(u\ge u_0\) with \(au\le\tfrac12\log\log T-b_0\), we prove that
+    \[ \log\log\frac{1}{\Prob(M_T(t)&gt;u\sqrt T)} =au-\log u+O(1). \] The approximate
+    functional equation reduces the upper bound to estimates for harmonic sums with
+    dyadic cutoffs. Heights within \(T/u\) of \(2T\) supply a matching lower bound
+    on this scale. At a fixed threshold, we identify the limiting law through a random
+    multiplicative series and the incomplete Fresnel integral.
+- title: Large Values of the Derivatives of Dirichlet $L$-Functions at Their Zeros
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.27845v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Justine Dell
+  - Amita Malik
+  - Akshaa Vatwani
+  - Nawapan Wattanawanichkul
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let $χ$ be a primitive Dirichlet character of conductor $q\ge 1$. We study
+    the maximum of $|L'(ρ,χ)|$ over nontrivial zeros $ρ$ of $L(s,χ)$ with $T\le \mathfrak{I}(ρ)\le
+    2T$. Assuming the Riemann hypothesis for $L(s,χ)$, we use a character-twisted
+    resonator to bound the logarithm of this maximum from below. The classical zero-free
+    region and Siegel's theorem give a lower bound of order $(\log T)^{1/4}/\sqrt{\log\log
+    T}$, uniformly for $q\le(\log T)^A$ with $A&gt;0$ fixed. If, for a fixed $0&lt;δ\le
+    1/2$, every primitive Dirichlet $L$-function is zero-free in $\mathfrak{R}(s)&gt;1-δ$,
+    we obtain a lower bound of order $\sqrt{\log T/\log\log T}$, uniformly for $q\le
+    T^{δ/2}$.
+- title: Shintani functions on $(SL_2(\mathbb{C}),SL_2(\mathbb{R}))$ and their application
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09683v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Kohta Gejima
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In this paper, we study Shintani functions for the symmetric pair $(SL_2(\mathbb{C}),SL_2(\mathbb{R}))$
+    associated with principal series representations of $SL_2(\mathbb{C})$ and (limits
+    of) discrete series representations of $SL_2(\mathbb{R})$. By solving a coupled
+    system of difference-differential equations arising from the Casimir operators,
+    we obtain explicit formulas for the radial parts of Shintani functions on the
+    minimal $SU(2)$-type in terms of Jacobi polynomials. We also construct holomorphic
+    families of Shintani functionals and establish their nonvanishing for every value
+    of the complex principal series parameter under a weight compatibility condition.
+    As an application of our explicit formulas, we formulate and evaluate an archimedean
+    local zeta integral of Murase--Sugano type in the case of matching weights, outside
+    a discrete set of exceptional parameters. By choosing suitable sections of a generalized
+    Siegel principal series representation of $GSp_4(\mathbb{R})$ and applying a differential
+    operator when necessary, we show that the normalized local zeta integral represents
+    the archimedean $\mathrm{Asai}^+$ $L$-factor.
+- title: Enumeration of Equivalence Classes of Cyclic Groups of Automorphisms of Riemann
+    Surfaces
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.30450v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Raju Kumar Gupta
+  - Ján Karabáš
+  - Roman Nedela
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We investigate the enumeration of topological equivalence classes of cyclic
+    groups of automorphisms of compact Riemann surfaces. For a given genus and order
+    of the group, we derive a formula for the number of these classes expressed in
+    terms of classical number-theoretic functions. We investigate its arithmetic properties
+    and establish a multiplicative decomposition of its inner sum. For cyclic groups
+    of prime order, we obtain an explicit formula involving circular binomial coefficients,
+    which we extend to uniform signatures with periods a prime power.
+- title: Components of complex unitary Shimura varieties associated with CM fields
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18098v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Yasuhiro Terakado
+  - Chia-Fu Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In this paper we investigate the set of connected components of complex
+    unitary Shimura varieties associated with CM fields. The key input is an explicit
+    determination of local similitude factors in terms of the classifying invariants
+    for Hermitian lattices due to Jacobowitz, including in the ramified dyadic case.
+    Combining this with a result of Kirschmer on the determinant of level groups,
+    we obtain an explicit description of the image of the level group under the natural
+    projection onto the CM torus in question, yielding an explicit formula for the
+    number of connected components.
+- title: Congruences Modulo Powers of $2$ and $3$ for Certain Restricted Overpartitions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.30124v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Saikat Maity
+  - Manjil P. Saikia
+  - Prabal Talukdar
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Let $\overline{t}(n)$ denote the number of overpartitions of $n$ in which
+    two successive parts may differ by an odd integer only if the larger part is overlined
+    and the smallest part is overlined whenever it is odd. Using elementary generating
+    function dissection techniques, we establish several infinite families of congruences
+    for $\overline{t}(n)$ modulo $16$, $27$ and $128$, which extend known results
+    in the literature. We also obtain explicit formulas for the residues of $\overline{t}(n)$
+    modulo $8$ and $24$ on certain arithmetic progressions.
+- title: Functional equations for local density polynomials, intertwining operators
+    and local gamma factors
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15718v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Qiao He
+  - Chao Li
+  - Yousheng Shi
+  - Tonghai Yang
+  - Baiqing Zhu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We extend the classical functional equation for local density polynomialsfrom
+    self-dual lattices to vertex lattices in both the orthogonal and unitary cases.
+    Along the way, we establish explicit formulas for the intertwining operator acting
+    on the corresponding Siegel--Weil sections (including the non-spherical ones),
+    the local $γ$-factors in the functional equations of Whittaker functions and obtain
+    an explicit functional equation for the associated Eisenstein series. In contrast
+    with the previous methods, all the computation uses only the theory of local quadratic/Hermitian
+    forms, hence answering a question of Kitaoka. In particular, we totally avoid
+    the Gindikin--Karpelevich method and the functional equation of zeta integrals
+    attached to prehomogeneous spaces.
+- title: On periodic sequences arising from multiplying by powers of 3
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.20192v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Mario DeFranco
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We define an operator $\mathcal{T}$ on $2$-adic numbers that corresponds
+    to multiplying by 3. We show how this operator gives rise to another operator
+    $\mathcal{E}$ which depends on an initial sequence $a$ and an ``offset" sequence
+    $c$, and we prove that if $c$ is periodic, then so is $\mathcal{E}(a,c)$. Our
+    proof constructs a certain deterministic finite automaton and then reduces to
+    relations in the symmetric group on three objects. We also show how this operator
+    $\mathcal{T}$ applies to the Boolean polynomial operator for the Collatz $3n+1$
+    problem defined in \cite{DeFranco CO}. Our proof also makes use of explicit formulas
+    for $2$-adic addition, which also appear in Dai, Dai and Xu \cite{Dai}.
+- title: An inversion formula for the Lambert series of $\log^k(n)$, a mean-value
+    theorem, and the Mittag-Leffler function $E_{2,b}(z)$
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.05967v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Shashank Chorge
+  - Atul Dixit
+  - Gaurav Kumar
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A non-modular inversion formula for the Lambert series $\sum\limits_{n=1}^{\infty}\displaystyle\frac{\log^k(n)}{e^{ny}-1}$
+    is derived for any $k\in\mathbb{N}\cup\{0\}$. It transforms the sum into an infinite
+    series involving generalized digamma functions $ψ_j(w)$. An asymptotic expansion
+    of the Lambert series as $y\to0$ is obtained as an application of this result,
+    which, in turn, is used to derive the asymptotic estimate of the integral $ \int_{0}^{\infty}ζ^{(m)}\left(\frac{1}{2}-it\right)ζ^{(k)}\left(\frac{1}{2}+it\right)e^{-δt}\,
+    dt$ as $δ\to0$. An explicit formula for the Taylor coefficients of the Mittag-Leffler
+    function $E_{2,b}(z)$, expanded in power series around $b=1$, is found for the
+    first time. A unifying thread in all of these endeavors is the integral $\displaystyle\int_{0}^{\infty}\frac{t\cos(xt)\log^{k}(t)}{t^2+w^2}\,
+    dt$, which is the continuous analogue of the series considered by Landau and Deninger
+    in their studies on the evaluation of $L'(1, χ)$, where $L(s, χ)$ is the rational
+    $L$-function associated to an even Dirichlet character $χ$. Several supplementary
+    results, which are interesting in their own right, are established along the way.
+- title: 'Gilbreath''s conjecture for a sieved random set: Granville''s model'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17568v1
+  category: number-theory
+  subcategory: l-functions
+  authors:
+  - Miguel Esteban Perez Ibarra
+  - Jaziel Flores Rodriguez
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Chase, Hunter and Tao proved that the analogue of Gilbreath''s conjecture
+    holds almost surely when the normalized prime gaps are replaced by independent
+    geometric random variables (Cramér''s model), and left aside Granville''s refinement
+    of that model, in which integers with a small prime factor are discarded before
+    the random selection. In Granville''s model the gaps are neither independent nor
+    free of local obstructions. We prove that the analogue of Gilbreath''s conjecture
+    holds almost surely for the gap sequence of a single random set of Granville type,
+    in the dyadic specification of Banks, started at the first block on which the
+    model sieves by 2. The proof uses the tower machinery of Chase-Hunter-Tao with
+    three new ingredients: a weighted form of their tower lemma that needs conditional
+    escape from 2-separated sets only on a positive proportion of indices; an explicit
+    formula for the law of a gap given all later elements of the set; and an elementary
+    second-moment count showing that a positive proportion of sieve survivors have
+    a pair of survivors at distance 2 nearby on both sides. No lower-bound sieve is
+    used. We also describe the argument geometrically: adjoining an element at either
+    end of a sequence folds a half-line along a diagonal of the array, as in Muney''s
+    work on extensions of Gilbreath sequences, and the proof shows that for a positive
+    proportion of the gaps the folded point has two adjacent positions, each with
+    conditional probability at least a constant multiple of the selection probability.
+    In these terms we prove a stronger statement: almost surely, from some point on,
+    the values of the next gap that keep the new diagonal entry in {0,1} form a full
+    interval [0, sigma_n + 1], where sigma_n, the sum of the last antidiagonal of
+    the array, is at least cn/log n after n gaps.'
