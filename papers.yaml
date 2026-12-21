@@ -130296,7 +130296,7 @@ papers:
   abstract: 'Full summary of "AST.LEFM and the Riemann Hypothesis: A Lean-Verified
     Tail Reformulation with Certified Computation" (December 5, 2026). Core Premise
     & Motivation The paper uses AST.LEFM, a finite Euler operator over the six-prime
-    kernel R = \{2, 3, 5, 7, 11, 13\}: $E(s) = \prod_{p \in R} (1 - p^{-s})^{-1} to
+    kernel R = \{2, 3, 5, 7, 11, 13\}: E(s) = \prod_{p \in R} (1 - p^{-s})^{-1} to
     reformulate and stress-test the Riemann Hypothesis (RH). Rather than claiming
     a proof of RH—which remains open—the work separates what is formally provable
     and bounded by the six-prime kernel from what lies in the tail \mathcal{T}(s)
@@ -130363,7 +130363,7 @@ papers:
     are conservative relative to existing records (such as 3 \times 10^{12} for \zeta
     zeros). Planned next steps include formalizing \sigma > 1 - c/\log t and explicit
     N(T) bounds in Lean, expanding zero and Dirichlet character checks, and reproducing
-    published upper bounds on \Lambda via certified H_t$ computation.'
+    published upper bounds on \Lambda via certified H_t computation.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'AST.LEFM and the Riemann Hypothesis: A Lean-Verified Tail Reformulation
     with Certified Computation - v4'
@@ -130376,10 +130376,10 @@ papers:
   abstract: 'Full summary of AST.LEFM and the Riemann Hypothesis: A Lean-Verified
     Tail Reformulation with Certified Computation (version 4, December 6, 2026). Overview
     & Core Idea The paper uses the AST.LEFM finite Euler operator on the six-prime
-    kernel R = \{2, 3, 5, 7, 11, 13\}, $E(s) = \prod_{p \in R} (1 - p^{-s})^{-1},
-    to stress-test and reformulate the Riemann Hypothesis (RH) without claiming a
-    proof of RH itself. Because E(s) never vanishes for \operatorname{Re} s > 0, the
-    Riemann zeta function splits into the kernel and a tail \mathcal{T}(s) = \zeta(s)/E(s).
+    kernel R = \{2, 3, 5, 7, 11, 13\}, E(s) = \prod_{p \in R} (1 - p^{-s})^{-1}, to
+    stress-test and reformulate the Riemann Hypothesis (RH) without claiming a proof
+    of RH itself. Because E(s) never vanishes for \operatorname{Re} s > 0, the Riemann
+    zeta function splits into the kernel and a tail \mathcal{T}(s) = \zeta(s)/E(s).
     On the critical line (\operatorname{Re} s = 1/2), \vert{}E(1/2 + it)\vert{} is
     bounded between 0.1120 and 46.54, meaning the kernel neither creates nor hides
     zeros—RH is isolated entirely in the tail beyond the first six primes. 1. Lean
@@ -130455,7 +130455,7 @@ papers:
     next steps include pushing certified Weil positivity past c = 9 to c = 13, formalizing
     classical zero-free regions and explicit N(T) bounds in Lean, scaling numerical
     checks to higher heights/conductors, and reproducing a published upper bound on
-    the de Bruijn–Newman constant \Lambda$.'
+    the de Bruijn–Newman constant \Lambda.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Full-Archive AST Stratification, Pinned Mathlib Boundary Audit, and Deep
     Hub Decompilation of the 17.37M-Line Alpöge-Claude Riemann Hypothesis Formalization
@@ -130533,8 +130533,8 @@ papers:
     RHSqrtSum, RHChebyshev, and RHContinuation) on top of the 95 core theorems in
     AST/LEFM.lean (193 total), all sorry-free and audited to use only propext, Classical.choice,
     and Quot.sound. Narrow RH Reduction (riemannHypothesis_of_blockBound / blockBoundImpliesRH):
-    Proves in Lean that if some constant C satisfies $\left\vert{}\sum_{a < n \le
-    b} \frac{\Lambda(n)}{\sqrt{n}} - 2(\sqrt{b} - \sqrt{a})\right\vert{} \le C \log^2
+    Proves in Lean that if some constant C satisfies \left\vert{}\sum_{a < n \le b}
+    \frac{\Lambda(n)}{\sqrt{n}} - 2(\sqrt{b} - \sqrt{a})\right\vert{} \le C \log^2
     b for all integers 2 \le a < b \le 2a, then Mathlib''s RiemannHypothesis holds—via
     dyadic telescoping, partial-sum O(t^\delta) bounds, Mellin analytic continuation
     of -\zeta''/\zeta to \operatorname{Re} s > 1/2 (s \neq 1), identity/order-of-vanishing
@@ -130583,7 +130583,7 @@ papers:
     predictions favour the RH-shape law. Exact Block-Bound Scan to 10^{10}: Scanning
     all 455,062,595 prime powers up to X = 10^{10} finds a maximum block ratio of
     0.0546 on (128, 256]—0.58 of Schoenfeld''s RH constant C_{RH} = \frac{1}{4\pi}
-    + \frac{\log 2}{16\pi} \approx 0.0934$—with Schoenfeld''s bound holding throughout
+    + \frac{\log 2}{16\pi} \approx 0.0934—with Schoenfeld''s bound holding throughout
     the scanned range.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'kerr-zeta-lean: Lean 4 formalizations in analytic number theory (the first
