@@ -85,7 +85,11 @@ jobs:
           python3 -c "import yaml, requests, pytest" || { echo "missing deps"; exit 1; }
 
       - name: Run unit tests
-        run: python3 -m pytest
+        # -p no:langsmith: the shared fleet-runner's system site-packages
+        # carries a stray langsmith pytest plugin that imports httpx (not
+        # installed) and breaks plugin autoload; riemann is the only fleet
+        # repo that runs pytest in CI and hits it.
+        run: python3 -m pytest -p no:langsmith
 
   discover:
     if: github.event_name == 'schedule'
