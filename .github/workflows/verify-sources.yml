@@ -25,7 +25,7 @@ on:
     - cron: '30 7 * * 1'          # Monday 07:30 UTC — weekly link audit
   workflow_dispatch:
   push:
-    branches: [main]              # only main (nightly) pushes; auto-fix branch
+    branches: [master]            # default branch is master; auto-fix branch
                                   # pushes must NOT retrigger a fix loop
     paths:
       - 'papers.yaml'
