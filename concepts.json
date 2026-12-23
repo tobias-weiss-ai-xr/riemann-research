@@ -1,0 +1,3767 @@
+{
+  "count": 209,
+  "concepts": [
+    {
+      "term": "Number Theory",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2274,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "number-theory"
+      },
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "number-theory/modular-forms",
+        "number-theory/spectral-gaps"
+      ],
+      "papers": 2274
+    },
+    {
+      "term": "Spectral Theory & Graphs",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 1549,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "spectral-theory"
+      },
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "spectral-theory/ramanujan",
+        "spectral-theory/brandt-pizer"
+      ],
+      "papers": 1549
+    },
+    {
+      "term": "riemann hypothesis",
+      "kind": "curated",
+      "seed": true,
+      "df": 851,
+      "match": {
+        "type": "text",
+        "forms": [
+          "riemann hypothesis"
+        ]
+      },
+      "papers": 851,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/nyman-beurling",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "RH Equivalences & Bridges",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 739,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "equivalences"
+      },
+      "top_cells": [
+        "equivalences/nyman-beurling",
+        "equivalences/weil",
+        "equivalences/hilbert-polya",
+        "equivalences/granville"
+      ],
+      "papers": 739
+    },
+    {
+      "term": "Machine Learning",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 735,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "machine-learning"
+      },
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "machine-learning/ml-hecke",
+        "machine-learning/ml-zeros",
+        "machine-learning/gnn-fullgraph"
+      ],
+      "papers": 735
+    },
+    {
+      "term": "zeta function",
+      "kind": "curated",
+      "seed": true,
+      "df": 697,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zeta function"
+        ]
+      },
+      "papers": 697,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "riemann zeta",
+      "kind": "emergent",
+      "seed": false,
+      "df": 503,
+      "match": {
+        "type": "text",
+        "forms": [
+          "riemann zeta"
+        ]
+      },
+      "papers": 503,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "modular forms",
+      "kind": "curated",
+      "seed": true,
+      "df": 314,
+      "match": {
+        "type": "text",
+        "forms": [
+          "modular forms"
+        ]
+      },
+      "papers": 314,
+      "top_cells": [
+        "number-theory/hecke",
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "langlands",
+      "kind": "curated",
+      "seed": true,
+      "df": 293,
+      "match": {
+        "type": "text",
+        "forms": [
+          "langlands"
+        ]
+      },
+      "papers": 293,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "cayley graphs",
+      "kind": "emergent",
+      "seed": false,
+      "df": 279,
+      "match": {
+        "type": "text",
+        "forms": [
+          "cayley graphs"
+        ]
+      },
+      "papers": 279,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "Dynamical Systems",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 260,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "dynam-systems"
+      },
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "dynam-systems/selberg-zeta"
+      ],
+      "papers": 260
+    },
+    {
+      "term": "spectral gap",
+      "kind": "curated",
+      "seed": true,
+      "df": 233,
+      "match": {
+        "type": "text",
+        "forms": [
+          "spectral gap"
+        ]
+      },
+      "papers": 233,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "spectral-theory/spectral-gaps",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "explicit formula",
+      "kind": "curated",
+      "seed": true,
+      "df": 226,
+      "match": {
+        "type": "text",
+        "forms": [
+          "explicit formula"
+        ]
+      },
+      "papers": 226,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/weil",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "generalized riemann",
+      "kind": "emergent",
+      "seed": false,
+      "df": 209,
+      "match": {
+        "type": "text",
+        "forms": [
+          "generalized riemann"
+        ]
+      },
+      "papers": 209,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "critical line",
+      "kind": "curated",
+      "seed": true,
+      "df": 207,
+      "match": {
+        "type": "text",
+        "forms": [
+          "critical line"
+        ]
+      },
+      "papers": 207,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/nyman-beurling",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "random matrix",
+      "kind": "curated",
+      "seed": true,
+      "df": 201,
+      "match": {
+        "type": "text",
+        "forms": [
+          "random matrix"
+        ]
+      },
+      "papers": 201,
+      "top_cells": [
+        "equivalences/hilbert-polya",
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "machine-learning/ml-zeros"
+      ]
+    },
+    {
+      "term": "lower bound",
+      "kind": "emergent",
+      "seed": false,
+      "df": 199,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lower bound"
+        ]
+      },
+      "papers": 199,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "cayley graph",
+      "kind": "curated",
+      "seed": true,
+      "df": 196,
+      "match": {
+        "type": "text",
+        "forms": [
+          "cayley graph"
+        ]
+      },
+      "papers": 196,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "automorphic",
+      "kind": "curated",
+      "seed": true,
+      "df": 193,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automorphic"
+        ]
+      },
+      "papers": 193,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "eigenvalue",
+      "kind": "curated",
+      "seed": true,
+      "df": 188,
+      "match": {
+        "type": "text",
+        "forms": [
+          "eigenvalue"
+        ]
+      },
+      "papers": 188,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "equivalences/hilbert-polya",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "zeta functions",
+      "kind": "emergent",
+      "seed": false,
+      "df": 187,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zeta functions"
+        ]
+      },
+      "papers": 187,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/hilbert-polya",
+        "equivalences/nyman-beurling",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "l-function",
+      "kind": "curated",
+      "seed": true,
+      "df": 182,
+      "match": {
+        "type": "text",
+        "forms": [
+          "l-function"
+        ]
+      },
+      "papers": 182,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "dirichlet l-functions",
+      "kind": "emergent",
+      "seed": false,
+      "df": 174,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dirichlet l-functions"
+        ]
+      },
+      "papers": 174,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "upper bound",
+      "kind": "emergent",
+      "seed": false,
+      "df": 167,
+      "match": {
+        "type": "text",
+        "forms": [
+          "upper bound"
+        ]
+      },
+      "papers": 167,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "equivalences/granville"
+      ]
+    },
+    {
+      "term": "transfer operator",
+      "kind": "curated",
+      "seed": true,
+      "df": 166,
+      "match": {
+        "type": "text",
+        "forms": [
+          "transfer operator"
+        ]
+      },
+      "papers": 166,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "langlands correspondence",
+      "kind": "emergent",
+      "seed": false,
+      "df": 147,
+      "match": {
+        "type": "text",
+        "forms": [
+          "langlands correspondence"
+        ]
+      },
+      "papers": 147,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "elliptic curves",
+      "kind": "emergent",
+      "seed": false,
+      "df": 144,
+      "match": {
+        "type": "text",
+        "forms": [
+          "elliptic curves"
+        ]
+      },
+      "papers": 144,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "functional equation",
+      "kind": "curated",
+      "seed": true,
+      "df": 141,
+      "match": {
+        "type": "text",
+        "forms": [
+          "functional equation"
+        ]
+      },
+      "papers": 141,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/nyman-beurling",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "local langlands",
+      "kind": "emergent",
+      "seed": false,
+      "df": 136,
+      "match": {
+        "type": "text",
+        "forms": [
+          "local langlands"
+        ]
+      },
+      "papers": 136,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "number field",
+      "kind": "emergent",
+      "seed": false,
+      "df": 135,
+      "match": {
+        "type": "text",
+        "forms": [
+          "number field"
+        ]
+      },
+      "papers": 135,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "goldbach",
+      "kind": "curated",
+      "seed": true,
+      "df": 132,
+      "match": {
+        "type": "text",
+        "forms": [
+          "goldbach"
+        ]
+      },
+      "papers": 132,
+      "top_cells": [
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "hecke operators",
+      "kind": "emergent",
+      "seed": false,
+      "df": 129,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hecke operators"
+        ]
+      },
+      "papers": 129,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "lower bounds",
+      "kind": "emergent",
+      "seed": false,
+      "df": 119,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lower bounds"
+        ]
+      },
+      "papers": 119,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "sato-tate",
+      "kind": "curated",
+      "seed": true,
+      "df": 117,
+      "match": {
+        "type": "text",
+        "forms": [
+          "sato-tate"
+        ]
+      },
+      "papers": 117,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "number fields",
+      "kind": "emergent",
+      "seed": false,
+      "df": 110,
+      "match": {
+        "type": "text",
+        "forms": [
+          "number fields"
+        ]
+      },
+      "papers": 110,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "verified",
+      "kind": "curated",
+      "seed": true,
+      "df": 109,
+      "match": {
+        "type": "text",
+        "forms": [
+          "verified"
+        ]
+      },
+      "papers": 109,
+      "top_cells": [
+        "number-theory/l-functions",
+        "formalization/hecke",
+        "number-theory/hecke",
+        "formalization/lean-foundation"
+      ]
+    },
+    {
+      "term": "explicit formulas",
+      "kind": "emergent",
+      "seed": false,
+      "df": 109,
+      "match": {
+        "type": "text",
+        "forms": [
+          "explicit formulas"
+        ]
+      },
+      "papers": 109,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "transfer operators",
+      "kind": "emergent",
+      "seed": false,
+      "df": 107,
+      "match": {
+        "type": "text",
+        "forms": [
+          "transfer operators"
+        ]
+      },
+      "papers": 107,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "non-trivial zeros",
+      "kind": "emergent",
+      "seed": false,
+      "df": 106,
+      "match": {
+        "type": "text",
+        "forms": [
+          "non-trivial zeros"
+        ]
+      },
+      "papers": 106,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "asymptotic formula",
+      "kind": "emergent",
+      "seed": false,
+      "df": 106,
+      "match": {
+        "type": "text",
+        "forms": [
+          "asymptotic formula"
+        ]
+      },
+      "papers": 106,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "equivalences/granville"
+      ]
+    },
+    {
+      "term": "subconvexity",
+      "kind": "curated",
+      "seed": true,
+      "df": 104,
+      "match": {
+        "type": "text",
+        "forms": [
+          "subconvexity"
+        ]
+      },
+      "papers": 104,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "fourier coefficients",
+      "kind": "emergent",
+      "seed": false,
+      "df": 102,
+      "match": {
+        "type": "text",
+        "forms": [
+          "fourier coefficients"
+        ]
+      },
+      "papers": 102,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "prime number",
+      "kind": "emergent",
+      "seed": false,
+      "df": 101,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prime number"
+        ]
+      },
+      "papers": 101,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "cusp forms",
+      "kind": "emergent",
+      "seed": false,
+      "df": 101,
+      "match": {
+        "type": "text",
+        "forms": [
+          "cusp forms"
+        ]
+      },
+      "papers": 101,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "dirichlet series",
+      "kind": "curated",
+      "seed": true,
+      "df": 100,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dirichlet series"
+        ]
+      },
+      "papers": 100,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "upper bounds",
+      "kind": "emergent",
+      "seed": false,
+      "df": 100,
+      "match": {
+        "type": "text",
+        "forms": [
+          "upper bounds"
+        ]
+      },
+      "papers": 100,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "Proof & Formalization",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 99,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "formalization"
+      },
+      "top_cells": [
+        "formalization/hecke",
+        "formalization/verification",
+        "formalization/l-functions",
+        "formalization/lean-foundation"
+      ],
+      "papers": 99
+    },
+    {
+      "term": "there exists",
+      "kind": "emergent",
+      "seed": false,
+      "df": 98,
+      "match": {
+        "type": "text",
+        "forms": [
+          "there exists"
+        ]
+      },
+      "papers": 98,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator",
+        "equivalences/granville"
+      ]
+    },
+    {
+      "term": "sufficiently large",
+      "kind": "emergent",
+      "seed": false,
+      "df": 96,
+      "match": {
+        "type": "text",
+        "forms": [
+          "sufficiently large"
+        ]
+      },
+      "papers": 96,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "elliptic curve",
+      "kind": "curated",
+      "seed": true,
+      "df": 95,
+      "match": {
+        "type": "text",
+        "forms": [
+          "elliptic curve"
+        ]
+      },
+      "papers": 95,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "riemann zeta-function",
+      "kind": "emergent",
+      "seed": false,
+      "df": 92,
+      "match": {
+        "type": "text",
+        "forms": [
+          "riemann zeta-function"
+        ]
+      },
+      "papers": 92,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "prime numbers",
+      "kind": "emergent",
+      "seed": false,
+      "df": 92,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prime numbers"
+        ]
+      },
+      "papers": 92,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "error term",
+      "kind": "emergent",
+      "seed": false,
+      "df": 90,
+      "match": {
+        "type": "text",
+        "forms": [
+          "error term"
+        ]
+      },
+      "papers": 90,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/selberg-zeta"
+      ]
+    },
+    {
+      "term": "finite fields",
+      "kind": "emergent",
+      "seed": false,
+      "df": 89,
+      "match": {
+        "type": "text",
+        "forms": [
+          "finite fields"
+        ]
+      },
+      "papers": 89,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "number-theory/l-functions",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "modular form",
+      "kind": "curated",
+      "seed": true,
+      "df": 87,
+      "match": {
+        "type": "text",
+        "forms": [
+          "modular form"
+        ]
+      },
+      "papers": 87,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "nontrivial zeros",
+      "kind": "emergent",
+      "seed": false,
+      "df": 87,
+      "match": {
+        "type": "text",
+        "forms": [
+          "nontrivial zeros"
+        ]
+      },
+      "papers": 87,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "equivalences/hilbert-polya",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "expander",
+      "kind": "curated",
+      "seed": true,
+      "df": 86,
+      "match": {
+        "type": "text",
+        "forms": [
+          "expander"
+        ]
+      },
+      "papers": 86,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "main result",
+      "kind": "emergent",
+      "seed": false,
+      "df": 85,
+      "match": {
+        "type": "text",
+        "forms": [
+          "main result"
+        ]
+      },
+      "papers": 85,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "trace formula",
+      "kind": "curated",
+      "seed": true,
+      "df": 84,
+      "match": {
+        "type": "text",
+        "forms": [
+          "trace formula"
+        ]
+      },
+      "papers": 84,
+      "top_cells": [
+        "number-theory/hecke",
+        "number-theory/l-functions",
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "finite field",
+      "kind": "emergent",
+      "seed": false,
+      "df": 84,
+      "match": {
+        "type": "text",
+        "forms": [
+          "finite field"
+        ]
+      },
+      "papers": 84,
+      "top_cells": [
+        "equivalences/weil",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "eisenstein series",
+      "kind": "curated",
+      "seed": true,
+      "df": 83,
+      "match": {
+        "type": "text",
+        "forms": [
+          "eisenstein series"
+        ]
+      },
+      "papers": 83,
+      "top_cells": [
+        "number-theory/hecke",
+        "number-theory/l-functions",
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "mean value",
+      "kind": "curated",
+      "seed": true,
+      "df": 83,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mean value"
+        ]
+      },
+      "papers": 83,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "numerical experiments",
+      "kind": "emergent",
+      "seed": false,
+      "df": 83,
+      "match": {
+        "type": "text",
+        "forms": [
+          "numerical experiments"
+        ]
+      },
+      "papers": 83,
+      "top_cells": [
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/ml-hecke"
+      ]
+    },
+    {
+      "term": "newform",
+      "kind": "curated",
+      "seed": true,
+      "df": 81,
+      "match": {
+        "type": "text",
+        "forms": [
+          "newform"
+        ]
+      },
+      "papers": 81,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "critical strip",
+      "kind": "curated",
+      "seed": true,
+      "df": 79,
+      "match": {
+        "type": "text",
+        "forms": [
+          "critical strip"
+        ]
+      },
+      "papers": 79,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "time algorithm",
+      "kind": "emergent",
+      "seed": false,
+      "df": 76,
+      "match": {
+        "type": "text",
+        "forms": [
+          "time algorithm"
+        ]
+      },
+      "papers": 76,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "mathlib",
+      "kind": "curated",
+      "seed": true,
+      "df": 75,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mathlib"
+        ]
+      },
+      "papers": 75,
+      "top_cells": [
+        "formalization/hecke",
+        "formalization/l-functions",
+        "formalization/lean-foundation",
+        "formalization/ramanujan"
+      ]
+    },
+    {
+      "term": "special case",
+      "kind": "emergent",
+      "seed": false,
+      "df": 72,
+      "match": {
+        "type": "text",
+        "forms": [
+          "special case"
+        ]
+      },
+      "papers": 72,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "real part",
+      "kind": "emergent",
+      "seed": false,
+      "df": 69,
+      "match": {
+        "type": "text",
+        "forms": [
+          "real part"
+        ]
+      },
+      "papers": 69,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "arithmetic progressions",
+      "kind": "emergent",
+      "seed": false,
+      "df": 69,
+      "match": {
+        "type": "text",
+        "forms": [
+          "arithmetic progressions"
+        ]
+      },
+      "papers": 69,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "formalization",
+      "kind": "curated",
+      "seed": true,
+      "df": 67,
+      "match": {
+        "type": "text",
+        "forms": [
+          "formalization"
+        ]
+      },
+      "papers": 67,
+      "top_cells": [
+        "formalization/hecke",
+        "formalization/l-functions",
+        "formalization/lean-foundation",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "random matrices",
+      "kind": "emergent",
+      "seed": false,
+      "df": 67,
+      "match": {
+        "type": "text",
+        "forms": [
+          "random matrices"
+        ]
+      },
+      "papers": 67,
+      "top_cells": [
+        "equivalences/hilbert-polya",
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "analytic number",
+      "kind": "emergent",
+      "seed": false,
+      "df": 67,
+      "match": {
+        "type": "text",
+        "forms": [
+          "analytic number"
+        ]
+      },
+      "papers": 67,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "equivalences/granville",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "abelian groups",
+      "kind": "emergent",
+      "seed": false,
+      "df": 67,
+      "match": {
+        "type": "text",
+        "forms": [
+          "abelian groups"
+        ]
+      },
+      "papers": 67,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "number-theory/modular-forms",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "partition function",
+      "kind": "emergent",
+      "seed": false,
+      "df": 65,
+      "match": {
+        "type": "text",
+        "forms": [
+          "partition function"
+        ]
+      },
+      "papers": 65,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "odd prime",
+      "kind": "emergent",
+      "seed": false,
+      "df": 64,
+      "match": {
+        "type": "text",
+        "forms": [
+          "odd prime"
+        ]
+      },
+      "papers": 64,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/l-functions",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "function fields",
+      "kind": "emergent",
+      "seed": false,
+      "df": 63,
+      "match": {
+        "type": "text",
+        "forms": [
+          "function fields"
+        ]
+      },
+      "papers": 63,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "positive integer",
+      "kind": "emergent",
+      "seed": false,
+      "df": 62,
+      "match": {
+        "type": "text",
+        "forms": [
+          "positive integer"
+        ]
+      },
+      "papers": 62,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "equivalences/granville"
+      ]
+    },
+    {
+      "term": "gauss map",
+      "kind": "curated",
+      "seed": true,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "gauss map"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "complex plane",
+      "kind": "emergent",
+      "seed": false,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "complex plane"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "differential equations",
+      "kind": "emergent",
+      "seed": false,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "differential equations"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley",
+        "dynam-systems/transfer-operator",
+        "machine-learning/ml-hecke"
+      ]
+    },
+    {
+      "term": "language models",
+      "kind": "emergent",
+      "seed": false,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "language models"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/ml-hecke",
+        "machine-learning/ml-zeros"
+      ]
+    },
+    {
+      "term": "zero-free region",
+      "kind": "curated",
+      "seed": true,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zero-free region"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/nyman-beurling",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "euler product",
+      "kind": "curated",
+      "seed": true,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "euler product"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "formalization/hecke",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "zeta values",
+      "kind": "emergent",
+      "seed": false,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zeta values"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "fourier transform",
+      "kind": "emergent",
+      "seed": false,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "fourier transform"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "dirichlet characters",
+      "kind": "emergent",
+      "seed": false,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dirichlet characters"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "finite groups",
+      "kind": "emergent",
+      "seed": false,
+      "df": 57,
+      "match": {
+        "type": "text",
+        "forms": [
+          "finite groups"
+        ]
+      },
+      "papers": 57,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "every fixed",
+      "kind": "emergent",
+      "seed": false,
+      "df": 57,
+      "match": {
+        "type": "text",
+        "forms": [
+          "every fixed"
+        ]
+      },
+      "papers": 57,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "finite group",
+      "kind": "emergent",
+      "seed": false,
+      "df": 56,
+      "match": {
+        "type": "text",
+        "forms": [
+          "finite group"
+        ]
+      },
+      "papers": 56,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "number-theory/l-functions",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "positive integers",
+      "kind": "emergent",
+      "seed": false,
+      "df": 56,
+      "match": {
+        "type": "text",
+        "forms": [
+          "positive integers"
+        ]
+      },
+      "papers": 56,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "riemann zeros",
+      "kind": "emergent",
+      "seed": false,
+      "df": 55,
+      "match": {
+        "type": "text",
+        "forms": [
+          "riemann zeros"
+        ]
+      },
+      "papers": 55,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/hilbert-polya",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "hilbert space",
+      "kind": "emergent",
+      "seed": false,
+      "df": 54,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hilbert space"
+        ]
+      },
+      "papers": 54,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/hilbert-polya",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "automorphic forms",
+      "kind": "emergent",
+      "seed": false,
+      "df": 54,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automorphic forms"
+        ]
+      },
+      "papers": 54,
+      "top_cells": [
+        "number-theory/hecke",
+        "number-theory/l-functions",
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "approximation algorithm",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "approximation algorithm"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "machine-learning/ml-hecke"
+      ]
+    },
+    {
+      "term": "special values",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "special values"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "short intervals",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "short intervals"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "galois representations",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "galois representations"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "imaginary quadratic",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "imaginary quadratic"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "large language",
+      "kind": "emergent",
+      "seed": false,
+      "df": 53,
+      "match": {
+        "type": "text",
+        "forms": [
+          "large language"
+        ]
+      },
+      "papers": 53,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/ml-hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "abelian varieties",
+      "kind": "emergent",
+      "seed": false,
+      "df": 51,
+      "match": {
+        "type": "text",
+        "forms": [
+          "abelian varieties"
+        ]
+      },
+      "papers": 51,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "number-theory/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "exponential sums",
+      "kind": "emergent",
+      "seed": false,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "exponential sums"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "sufficient conditions",
+      "kind": "emergent",
+      "seed": false,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "sufficient conditions"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "dynam-systems/transfer-operator",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "automorphic representations",
+      "kind": "emergent",
+      "seed": false,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automorphic representations"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "zeta zeros",
+      "kind": "emergent",
+      "seed": false,
+      "df": 49,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zeta zeros"
+        ]
+      },
+      "papers": 49,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "finitely generated",
+      "kind": "emergent",
+      "seed": false,
+      "df": 49,
+      "match": {
+        "type": "text",
+        "forms": [
+          "finitely generated"
+        ]
+      },
+      "papers": 49,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "number-theory/l-functions",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "there exist",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "there exist"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "local field",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "local field"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "counting function",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "counting function"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "equivalences/hilbert-polya",
+        "equivalences/granville"
+      ]
+    },
+    {
+      "term": "approximate functional",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "approximate functional"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "langlands program",
+      "kind": "emergent",
+      "seed": false,
+      "df": 47,
+      "match": {
+        "type": "text",
+        "forms": [
+          "langlands program"
+        ]
+      },
+      "papers": 47,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "spectral gaps",
+      "kind": "emergent",
+      "seed": false,
+      "df": 47,
+      "match": {
+        "type": "text",
+        "forms": [
+          "spectral gaps"
+        ]
+      },
+      "papers": 47,
+      "top_cells": [
+        "spectral-theory/spectral-gaps",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "prime number theorem",
+      "kind": "curated",
+      "seed": true,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prime number theorem"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "character sums",
+      "kind": "emergent",
+      "seed": false,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "character sums"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/granville",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "dirichlet character",
+      "kind": "curated",
+      "seed": true,
+      "df": 45,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dirichlet character"
+        ]
+      },
+      "papers": 45,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/hecke",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "rankin-selberg",
+      "kind": "curated",
+      "seed": true,
+      "df": 45,
+      "match": {
+        "type": "text",
+        "forms": [
+          "rankin-selberg"
+        ]
+      },
+      "papers": 45,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "gue",
+      "kind": "curated",
+      "seed": true,
+      "df": 44,
+      "match": {
+        "type": "text",
+        "forms": [
+          "gue"
+        ]
+      },
+      "papers": 44,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "equivalences/hilbert-polya",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "goldbach conjecture",
+      "kind": "emergent",
+      "seed": false,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "goldbach conjecture"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "running time",
+      "kind": "emergent",
+      "seed": false,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "running time"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "machine-learning/ml-zeros"
+      ]
+    },
+    {
+      "term": "hecke operator",
+      "kind": "curated",
+      "seed": true,
+      "df": 38,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hecke operator"
+        ]
+      },
+      "papers": 38,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "obtain explicit",
+      "kind": "emergent",
+      "seed": false,
+      "df": 38,
+      "match": {
+        "type": "text",
+        "forms": [
+          "obtain explicit"
+        ]
+      },
+      "papers": 38,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "vertex-transitive",
+      "kind": "curated",
+      "seed": true,
+      "df": 37,
+      "match": {
+        "type": "text",
+        "forms": [
+          "vertex-transitive"
+        ]
+      },
+      "papers": 37,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "selberg zeta",
+      "kind": "curated",
+      "seed": true,
+      "df": 36,
+      "match": {
+        "type": "text",
+        "forms": [
+          "selberg zeta"
+        ]
+      },
+      "papers": 36,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "dynam-systems/selberg-zeta",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "give explicit",
+      "kind": "emergent",
+      "seed": false,
+      "df": 36,
+      "match": {
+        "type": "text",
+        "forms": [
+          "give explicit"
+        ]
+      },
+      "papers": 36,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "cheeger",
+      "kind": "curated",
+      "seed": true,
+      "df": 35,
+      "match": {
+        "type": "text",
+        "forms": [
+          "cheeger"
+        ]
+      },
+      "papers": 35,
+      "top_cells": [
+        "spectral-theory/spectral-gaps",
+        "spectral-theory/cayley-graphs",
+        "machine-learning/ml-hecke"
+      ]
+    },
+    {
+      "term": "lee-yang",
+      "kind": "curated",
+      "seed": true,
+      "df": 34,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lee-yang"
+        ]
+      },
+      "papers": 34,
+      "top_cells": [
+        "equivalences/nyman-beurling",
+        "equivalences/hilbert-polya",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "adjacency matrix",
+      "kind": "curated",
+      "seed": true,
+      "df": 30,
+      "match": {
+        "type": "text",
+        "forms": [
+          "adjacency matrix"
+        ]
+      },
+      "papers": 30,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/ramanujan",
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "continued fraction",
+      "kind": "curated",
+      "seed": true,
+      "df": 27,
+      "match": {
+        "type": "text",
+        "forms": [
+          "continued fraction"
+        ]
+      },
+      "papers": 27,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "ruelle",
+      "kind": "curated",
+      "seed": true,
+      "df": 27,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ruelle"
+        ]
+      },
+      "papers": 27,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "supersingular",
+      "kind": "curated",
+      "seed": true,
+      "df": 25,
+      "match": {
+        "type": "text",
+        "forms": [
+          "supersingular"
+        ]
+      },
+      "papers": 25,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/brandt-pizer"
+      ]
+    },
+    {
+      "term": "twin prime",
+      "kind": "curated",
+      "seed": true,
+      "df": 24,
+      "match": {
+        "type": "text",
+        "forms": [
+          "twin prime"
+        ]
+      },
+      "papers": 24,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/granville",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "galois representation",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "galois representation"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "number-theory/hecke",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "thermodynamic formalism",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "thermodynamic formalism"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "theta function",
+      "kind": "curated",
+      "seed": true,
+      "df": 22,
+      "match": {
+        "type": "text",
+        "forms": [
+          "theta function"
+        ]
+      },
+      "papers": 22,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/ramanujan",
+        "number-theory/l-functions",
+        "number-theory/modular-forms"
+      ]
+    },
+    {
+      "term": "gnns",
+      "kind": "curated",
+      "seed": true,
+      "df": 21,
+      "match": {
+        "type": "text",
+        "forms": [
+          "gnns"
+        ]
+      },
+      "papers": 21,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "spectral radius",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "spectral radius"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs",
+        "equivalences/hilbert-polya",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "schreier",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "schreier"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "certification",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "certification"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "number-theory/l-functions",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/spectral-gaps",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "mayer",
+      "kind": "curated",
+      "seed": true,
+      "df": 16,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mayer"
+        ]
+      },
+      "papers": 16,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "maass form",
+      "kind": "curated",
+      "seed": true,
+      "df": 15,
+      "match": {
+        "type": "text",
+        "forms": [
+          "maass form"
+        ]
+      },
+      "papers": 15,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "number-theory/modular-forms",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "nyman-beurling",
+      "kind": "curated",
+      "seed": true,
+      "df": 15,
+      "match": {
+        "type": "text",
+        "forms": [
+          "nyman-beurling"
+        ]
+      },
+      "papers": 15,
+      "top_cells": [
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "nontrivial zero",
+      "kind": "curated",
+      "seed": true,
+      "df": 14,
+      "match": {
+        "type": "text",
+        "forms": [
+          "nontrivial zero"
+        ]
+      },
+      "papers": 14,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/nyman-beurling",
+        "formalization/hecke",
+        "number-theory/hecke"
+      ]
+    },
+    {
+      "term": "prime gaps",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prime gaps"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/granville",
+        "number-theory/hecke",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "selberg class",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "selberg class"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "graph neural network",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "graph neural network"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "fredholm determinant",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "fredholm determinant"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator",
+        "equivalences/hilbert-polya",
+        "equivalences/nyman-beurling"
+      ]
+    },
+    {
+      "term": "nuclear",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "nuclear"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "machine-learning/gnn-cayley",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "bertini",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "bertini"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "equivalences/nyman-beurling",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "message passing",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "message passing"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "machine-learning/gnn-cayley",
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "formal proof",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "formal proof"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "formalization/hecke",
+        "number-theory/l-functions",
+        "formalization/l-functions",
+        "formalization/lean-riemann"
+      ]
+    },
+    {
+      "term": "hilbert-polya",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hilbert-polya"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "equivalences/hilbert-polya",
+        "spectral-theory/cayley-graphs",
+        "formalization/l-functions"
+      ]
+    },
+    {
+      "term": "lagarias",
+      "kind": "curated",
+      "seed": true,
+      "df": 10,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lagarias"
+        ]
+      },
+      "papers": 10,
+      "top_cells": [
+        "number-theory/l-functions",
+        "number-theory/hecke",
+        "spectral-theory/spectral-gaps",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "ramanujan graph",
+      "kind": "curated",
+      "seed": true,
+      "df": 9,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ramanujan graph"
+        ]
+      },
+      "papers": 9,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "lean formalization",
+      "kind": "curated",
+      "seed": true,
+      "df": 9,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lean formalization"
+        ]
+      },
+      "papers": 9,
+      "top_cells": [
+        "formalization/hecke",
+        "formalization/l-functions",
+        "formalization/lean-foundation",
+        "formalization/ramanujan"
+      ]
+    },
+    {
+      "term": "moments of zeta",
+      "kind": "curated",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "moments of zeta"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "hecke eigenvalue",
+      "kind": "curated",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hecke eigenvalue"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "log log",
+      "kind": "emergent",
+      "seed": false,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "log log"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "formalization/l-functions"
+      ]
+    },
+    {
+      "term": "de bruijn-newman",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "de bruijn-newman"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "number-theory/l-functions",
+        "formalization/hecke",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "selberg trace formula",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "selberg trace formula"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "dynam-systems/selberg-zeta",
+        "number-theory/l-functions",
+        "number-theory/modular-forms",
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "li criterion",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "li criterion"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "pressure function",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "pressure function"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "topological entropy",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "topological entropy"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "dynam-systems/transfer-operator",
+        "equivalences/hilbert-polya",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "anisotropic banach",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "anisotropic banach"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "totient",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "totient"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "number-theory/l-functions",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "alon-boppana",
+      "kind": "curated",
+      "seed": true,
+      "df": 5,
+      "match": {
+        "type": "text",
+        "forms": [
+          "alon-boppana"
+        ]
+      },
+      "papers": 5,
+      "top_cells": [
+        "spectral-theory/spectral-gaps",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "proof assistant",
+      "kind": "curated",
+      "seed": true,
+      "df": 5,
+      "match": {
+        "type": "text",
+        "forms": [
+          "proof assistant"
+        ]
+      },
+      "papers": 5,
+      "top_cells": [
+        "formalization/hecke",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "algebraic connectivity",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "algebraic connectivity"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "spectral-theory/spectral-gaps",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "denjoy",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "denjoy"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "equivalences/nyman-beurling",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "trivial zero",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "trivial zero"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "number-theory/l-functions",
+        "formalization/hecke"
+      ]
+    },
+    {
+      "term": "moebius function",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "moebius function"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "number-theory/l-functions",
+        "equivalences/hilbert-polya"
+      ]
+    },
+    {
+      "term": "laplacian eigenvalue",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "laplacian eigenvalue"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "machine-learning/gnn-cayley",
+        "spectral-theory/spectral-gaps"
+      ]
+    },
+    {
+      "term": "lasota-yorke",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lasota-yorke"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "dynam-systems/transfer-operator"
+      ]
+    },
+    {
+      "term": "quasi-compact",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "quasi-compact"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "tate conjecture",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tate conjecture"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "number-theory/hecke",
+        "spectral-theory/cayley-graphs",
+        "equivalences/weil"
+      ]
+    },
+    {
+      "term": "equivalent criterion",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "equivalent criterion"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "spectral-theory/cayley-graphs",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "isogeny graph",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "isogeny graph"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "number-theory/modular-forms",
+        "spectral-theory/brandt-pizer"
+      ]
+    },
+    {
+      "term": "operator learning",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "operator learning"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "dynam-systems/transfer-operator",
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "weil criterion",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "weil criterion"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "equivalences/weil",
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "prove every",
+      "kind": "emergent",
+      "seed": false,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prove every"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "machine-learning/ml-zeros",
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "mobius function",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mobius function"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "cayley digraph",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "cayley digraph"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "pizer",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "pizer"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "spectral-theory/cayley-graphs"
+      ]
+    },
+    {
+      "term": "redheffer",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "redheffer"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "weisfeiler-leman",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "weisfeiler-leman"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "neural net",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "neural net"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "machine-learning/gnn-cayley"
+      ]
+    },
+    {
+      "term": "formalisation",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "formalisation"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "automated theorem",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automated theorem"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "formalization/ramanujan"
+      ]
+    },
+    {
+      "term": "lean mathlib",
+      "kind": "emergent",
+      "seed": false,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lean mathlib"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "formalization/ramanujan"
+      ]
+    },
+    {
+      "term": "assuming generalized",
+      "kind": "emergent",
+      "seed": false,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "assuming generalized"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "number-theory/l-functions"
+      ]
+    },
+    {
+      "term": "levy constant",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "levy constant"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "khintchine",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "khintchine"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "möbius function",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "möbius function"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "rook polynomial",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "rook polynomial"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "absolute value bound",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "absolute value bound"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "sl(2,f",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "sl(2,f"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "psl(2,f",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "psl(2,f"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "brandt matrix",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "brandt matrix"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "random regular graph",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "random regular graph"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "isola",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "isola"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "kneading",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "kneading"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "bezout",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "bezout"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "beurling primes",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "beurling primes"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "robin inequality",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "robin inequality"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "inequality equivalent",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "inequality equivalent"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "beurling factorization",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "beurling factorization"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "spectral prediction",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "spectral prediction"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "zero classification",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "zero classification"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "learning the spectrum",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "learning the spectrum"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "granville criterion",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "granville criterion"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    }
+  ]
+}

@@ -130,7 +130,7 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt
 
       - name: Generate papers.json + stats + reports
         run: |
