@@ -100,7 +100,7 @@
   {
    "id": "formalization",
    "name": "Proof & Formalization",
-   "count": 97,
+   "count": 99,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -114,18 +114,18 @@
     "2022": 1,
     "2023": 1,
     "2025": 3,
-    "2026": 81
+    "2026": 83
    },
    "momentum": {
     "id": "formalization",
     "name": "Formalization",
-    "total": 97,
-    "recent": 82,
+    "total": 99,
+    "recent": 84,
     "prior": 2,
-    "growth_pct": 4000.0,
-    "recent_share": 0.845,
-    "papers_per_month": 6.8,
-    "score": 4084.5
+    "growth_pct": 4100.0,
+    "recent_share": 0.848,
+    "papers_per_month": 7.0,
+    "score": 4184.8
    }
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "number-theory",
    "name": "Number Theory",
-   "count": 2272,
+   "count": 2274,
    "trajectory": {
     "1859": 1,
     "1974": 1,
@@ -197,18 +197,18 @@
     "2023": 110,
     "2024": 240,
     "2025": 234,
-    "2026": 1005
+    "2026": 1007
    },
    "momentum": {
     "id": "number-theory",
     "name": "Number Theory",
-    "total": 2272,
-    "recent": 1035,
+    "total": 2274,
+    "recent": 1037,
     "prior": 231,
-    "growth_pct": 348.1,
+    "growth_pct": 348.9,
     "recent_share": 0.456,
-    "papers_per_month": 86.2,
-    "score": 393.7
+    "papers_per_month": 86.4,
+    "score": 394.5
    }
   },
   {
@@ -288,7 +288,7 @@
   {
    "id": "hecke",
    "name": "Hecke Operators",
-   "count": 438
+   "count": 439
   },
   {
    "id": "hilbert-polya",
@@ -298,7 +298,7 @@
   {
    "id": "l-functions",
    "name": "L-Functions & Zeta",
-   "count": 1572
+   "count": 1575
   },
   {
    "id": "lean-foundation",
@@ -28475,6 +28475,16 @@
   [
    "2026-12",
    "formalization",
+   "hecke"
+  ],
+  [
+   "2026-12",
+   "formalization",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "formalization",
    "l-functions"
   ],
   [
@@ -28610,6 +28620,16 @@
   [
    "2026-12",
    "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
+   "l-functions"
+  ],
+  [
+   "2026-12",
+   "number-theory",
    "modular-forms"
   ],
   [
@@ -28626,7 +28646,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 145
+   "papers": 149
   },
   {
    "name": "MED",
@@ -28688,38 +28708,38 @@
  "keyword_bursts": [
   {
    "keyword": "benchmark",
-   "recent": 124,
-   "total": 168,
+   "recent": 125,
+   "total": 169,
    "burst_score": 1.79,
-   "recent_share": 0.0531
+   "recent_share": 0.0535
   },
   {
    "keyword": "framework",
-   "recent": 399,
-   "total": 581,
+   "recent": 400,
+   "total": 582,
    "burst_score": 1.66,
-   "recent_share": 0.171
+   "recent_share": 0.1711
   },
   {
    "keyword": "autonomous",
-   "recent": 12,
-   "total": 18,
-   "burst_score": 1.61,
-   "recent_share": 0.0051
+   "recent": 13,
+   "total": 19,
+   "burst_score": 1.66,
+   "recent_share": 0.0056
   },
   {
    "keyword": "human",
-   "recent": 53,
-   "total": 81,
-   "burst_score": 1.58,
-   "recent_share": 0.0227
+   "recent": 54,
+   "total": 82,
+   "burst_score": 1.59,
+   "recent_share": 0.0231
   },
   {
    "keyword": "evaluation",
-   "recent": 130,
-   "total": 205,
+   "recent": 131,
+   "total": 206,
    "burst_score": 1.54,
-   "recent_share": 0.0557
+   "recent_share": 0.056
   },
   {
    "keyword": "scalable",
@@ -28730,64 +28750,64 @@
   },
   {
    "keyword": "model",
-   "recent": 523,
-   "total": 940,
+   "recent": 526,
+   "total": 943,
    "burst_score": 1.35,
-   "recent_share": 0.2241
+   "recent_share": 0.225
   },
   {
    "keyword": "tool",
-   "recent": 113,
-   "total": 214,
+   "recent": 114,
+   "total": 215,
    "burst_score": 1.28,
-   "recent_share": 0.0484
+   "recent_share": 0.0488
   },
   {
    "keyword": "system",
-   "recent": 351,
-   "total": 687,
+   "recent": 352,
+   "total": 688,
    "burst_score": 1.24,
-   "recent_share": 0.1504
+   "recent_share": 0.1506
   },
   {
    "keyword": "analysis",
-   "recent": 248,
-   "total": 513,
+   "recent": 249,
+   "total": 514,
    "burst_score": 1.17,
-   "recent_share": 0.1063
+   "recent_share": 0.1065
   },
   {
    "keyword": "dataset",
    "recent": 95,
    "total": 198,
    "burst_score": 1.16,
-   "recent_share": 0.0407
+   "recent_share": 0.0406
   },
   {
    "keyword": "learning",
    "recent": 193,
    "total": 406,
    "burst_score": 1.15,
-   "recent_share": 0.0827
+   "recent_share": 0.0825
   },
   {
    "keyword": "real-world",
    "recent": 37,
    "total": 78,
    "burst_score": 1.15,
-   "recent_share": 0.0159
+   "recent_share": 0.0158
   },
   {
    "keyword": "review",
-   "recent": 44,
-   "total": 96,
-   "burst_score": 1.11,
-   "recent_share": 0.0189
+   "recent": 45,
+   "total": 97,
+   "burst_score": 1.12,
+   "recent_share": 0.0192
   },
   {
    "keyword": "method",
-   "recent": 491,
-   "total": 1108,
+   "recent": 492,
+   "total": 1109,
    "burst_score": 1.07,
    "recent_share": 0.2104
   }
