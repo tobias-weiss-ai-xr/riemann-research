@@ -90,6 +90,9 @@ jobs:
             git add verify-sources-cache.json
             git commit -m "ci: refresh link-verification cache"
             git fetch origin
-            git rebase origin/main || { git rebase --abort; }
+            # rebase onto the repo's default branch (GITHUB_REF names it; riemann
+            # is master-default, the rest main) then push to the single-writer
+            # autofix branch
+            git rebase "origin/${GITHUB_REF##*/}" || { git rebase --abort; }
             git push origin HEAD:refs/heads/ci/autofix
           fi
