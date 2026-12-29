@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 5,656 papers across 6 categories
+**Generated:** 2026-12-29  
+**Corpus:** 5,666 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,15 +11,15 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Number Theory | 2274 |
+| 1 | Number Theory | 2277 |
 | 2 | Spectral Theory & Graphs | 1549 |
 | 3 | RH Equivalences & Bridges | 739 |
 | 4 | Machine Learning | 735 |
 | 5 | Dynamical Systems | 260 |
-| 6 | Proof & Formalization | 99 |
+| 6 | Proof & Formalization | 106 |
 
 **Time span:** 1859–2026 (median year 2006)
-**Dominant aspects:** L-Functions & Zeta (1575), Cayley Graphs (1382), GNNs on Cayley Graphs (522)
+**Dominant aspects:** L-Functions & Zeta (1578), Cayley Graphs (1382), GNNs on Cayley Graphs (522)
 
 ---
 
@@ -27,9 +27,9 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Formalization | 99 | 84 | 2 | +4100% | 85% | 7.0 |
+| Formalization | 106 | 91 | 2 | +4450% | 86% | 7.6 |
 | Machine Learning | 735 | 357 | 36 | +892% | 49% | 29.8 |
-| Number Theory | 2274 | 1037 | 231 | +349% | 46% | 86.4 |
+| Number Theory | 2277 | 1040 | 231 | +350% | 46% | 86.7 |
 | Spectral Theory | 1549 | 486 | 133 | +265% | 31% | 40.5 |
 | Equivalences | 739 | 297 | 97 | +206% | 40% | 24.8 |
 | Dynam Systems | 260 | 77 | 26 | +196% | 30% | 6.4 |
@@ -56,7 +56,7 @@
 
 ### Number Theory (`number-theory`)
 
-**Corpus size:** 2274 papers
+**Corpus size:** 2277 papers
 
 **Recent papers:**
 
@@ -116,7 +116,7 @@
 
 ### Proof & Formalization (`formalization`)
 
-**Corpus size:** 99 papers
+**Corpus size:** 106 papers
 
 **Recent papers:**
 

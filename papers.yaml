@@ -132367,57 +132367,55 @@ papers:
     Opus 5.5 and others; see each project''s AUTHORS.md/README.md). All review so
     far is by AI systems; no human referee has checked this work.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Factoring every integer $N \ge 2$ in expected randomized bit time $L_N[1/3,
-    C_m + o(1)] = L_N[1/3, 1.901883612\dots]$
+- title: Factoring every integer N \ge 2 in expected randomized bit time L_N[1/3,
+    C_m + o(1)] = L_N[1/3, 1.901883612\dots]
   date: 2026-12
   url: https://hexagonmath.org/2612.03591
   category: formalization
   subcategory: hecke
   authors:
   - Diana Sulmone
-  abstract: 'We prove that every integer $N \ge 2$ can be completely factored into
-    primes by a single Las Vegas randomized Turing machine in expected bit complexity
-    $L_N[1/3, C_m + o(1)] = \exp((C_m + o(1))(\log N)^{1/3}(\log\log N)^{2/3})$, where
-    $C_m = ((92 + 26\sqrt{13})/27)^{1/3} = 1.9018836118648394\dots$ is Coppersmith''s
-    multiple-polynomial number-field sieve constant, without any bulk matrix-rank
-    or random-hypergraph corank hypothesis. Analytically, our reduction uses only
-    the Riemann Hypothesis (RH) for $\zeta(s)$ and the Generalized Riemann Hypothesis
-    (GRH) for primitive Dirichlet $L$-functions $L(s, \chi)$ together with the Dedekind
-    zero-free strip of Cureton--Thorner (hexagon:2610.00200v2) and the single-field
-    infrastructure of Brown (hexagon:2612.02791v1) and Sulmone (hexagon:2611.01427v1);
-    formally, the complete Las Vegas Turing-machine theorem (OneNorm.completeFactorisation)
-    is unconditionally machine-verified in Lean 4.36.0 down to the three standard
-    axioms [propext, Classical.choice, Quot.sound] by composing our conditional closure
-    with a Lean 4.36.0 formalization of RH and primitive Dirichlet GRH building on
-    Alpoege (lsernau/grh-lean). This closes $100\%$ of the exponent gap below the
-    single-field special-$\mathfrak{q}$ number-field sieve bound $L_N[1/3, (64/9)^{1/3}
-    + o(1)] = L_N[1/3, 1.922999427076\dots]$ while eliminating the dense cross-field
-    $\mathbb{F}_2$-corank hypothesis previously required by multi-field relation pooling.
-    The proof combines two complementary multi-field mechanisms preserving a strictly
-    upper-triangular $\mathbb{F}_2$ high-prime pivot block throughout: (1) relaxing
-    the rational cofactor cutoff of single-field auxiliary special-$\mathfrak{q}$
-    descent from $L_N[1/3, B]$ to $L_N[1/3, R_{\mathrm{aux}}]$ ($R_{\mathrm{aux}}
-    > B$) weakens $9 B^3 \ge 8$ to $1/B + 1/R_{\mathrm{aux}} \le \frac{9}{4} B^2$,
-    achieving the exact depressed-cubic constant $C_{\triangle} = 1.903812586242\dots$
-    ($z_*^3 - 36 z_* + 27 = 0$, optimal among unpeeled $M = 0$ schedules); and (2)
-    one-pass ($M = 1$) bulk unary anchor peeling on a Cartesian prime-denominator
-    bulk strip of width $L_N[1/3, B]$ across the universal Coppersmith shared-root
-    pool $(\kappa_u, \eta_{\mathrm{copp}})$, lazily instantiating only those valuation-$1$
-    unary anchor rows referenced by the $\le L_N[1/3, B + o(1)]$ Stage-3 rational
-    pivots (ordered by minimum rational cofactor greatest-prime-factor bound) to close
-    the remaining $C_{\triangle} - C_m = 0.001929$ gap in a single peeling pass. We
-    also prove a matching lower bound $C_m \le \max(2 B_{\mathrm{col}}, 2 e_{\mathrm{bulk}})$
-    with equality uniquely at Coppersmith''s tuple, certify an explicit $12$-step
-    rational schedule at $2 B_{\mathrm{peel}} = 1.9019 < C_{\triangle}$, and exhibit
-    deterministic zero-export obstructions for dense $\mathbb{F}_2$ block pooling.
-    The complete unconditional Las Vegas Turing-machine complexity theorem at $C_m$
-    (OneNorm.completeFactorisation) is kernel-checked in Lean 4.36.0 and replayed
-    with leanchecker against a standalone Mathlib-only problem specification (Challenge.lean)
-    using only [propext, Classical.choice, Quot.sound] and zero sorry, complemented
-    by nine standalone Lean 4.35.0 variational, schedule, lower-bound, and linear-algebra
-    modules ($54$ checks); Proposition 5.1 (negative dense-pooling counterexamples)
-    remains a standalone paper proof, and no human referee has yet audited the standalone
-    problem specification or prose manuscript.'
+  abstract: 'We prove that every integer N \ge 2 can be completely factored into primes
+    by a single Las Vegas randomized Turing machine in expected bit complexity L_N[1/3,
+    C_m + o(1)] = \exp((C_m + o(1))(\log N)^{1/3}(\log\log N)^{2/3}), where C_m =
+    ((92 + 26\sqrt{13})/27)^{1/3} = 1.9018836118648394\dots is Coppersmith''s multiple-polynomial
+    number-field sieve constant, without any bulk matrix-rank or random-hypergraph
+    corank hypothesis. Analytically, our reduction uses only the Riemann Hypothesis
+    (RH) for \zeta(s) and the Generalized Riemann Hypothesis (GRH) for primitive Dirichlet
+    L-functions L(s, \chi) together with the Dedekind zero-free strip of Cureton--Thorner
+    (hexagon:2610.00200v2) and the single-field infrastructure of Brown (hexagon:2612.02791v1)
+    and Sulmone (hexagon:2611.01427v1); formally, the complete Las Vegas Turing-machine
+    theorem (OneNorm.completeFactorisation) is unconditionally machine-verified in
+    Lean 4.36.0 down to the three standard axioms [propext, Classical.choice, Quot.sound]
+    by composing our conditional closure with a Lean 4.36.0 formalization of RH and
+    primitive Dirichlet GRH building on Alpoege (lsernau/grh-lean). This closes 100\%
+    of the exponent gap below the single-field special-\mathfrak{q} number-field sieve
+    bound L_N[1/3, (64/9)^{1/3} + o(1)] = L_N[1/3, 1.922999427076\dots] while eliminating
+    the dense cross-field \mathbb{F}_2-corank hypothesis previously required by multi-field
+    relation pooling. The proof combines two complementary multi-field mechanisms
+    preserving a strictly upper-triangular \mathbb{F}_2 high-prime pivot block throughout:
+    (1) relaxing the rational cofactor cutoff of single-field auxiliary special-\mathfrak{q}
+    descent from L_N[1/3, B] to L_N[1/3, R_{aux}] (R_{aux} > B) weakens 9 B^3 \ge
+    8 to 1/B + 1/R_{aux} \le \frac{9}{4} B^2, achieving the exact depressed-cubic
+    constant C_{\triangle} = 1.903812586242\dots (z_*^3 - 36 z_* + 27 = 0, optimal
+    among unpeeled M = 0 schedules); and (2) one-pass (M = 1) bulk unary anchor peeling
+    on a Cartesian prime-denominator bulk strip of width L_N[1/3, B] across the universal
+    Coppersmith shared-root pool (\kappa_u, \eta_{copp}), lazily instantiating only
+    those valuation-1 unary anchor rows referenced by the \le L_N[1/3, B + o(1)] Stage-3
+    rational pivots (ordered by minimum rational cofactor greatest-prime-factor bound)
+    to close the remaining C_{\triangle} - C_m = 0.001929 gap in a single peeling
+    pass. We also prove a matching lower bound C_m \le \max(2 B_{col}, 2 e_{bulk})
+    with equality uniquely at Coppersmith''s tuple, certify an explicit 12-step rational
+    schedule at 2 B_{peel} = 1.9019 < C_{\triangle}, and exhibit deterministic zero-export
+    obstructions for dense \mathbb{F}_2 block pooling. The complete unconditional
+    Las Vegas Turing-machine complexity theorem at C_m (OneNorm.completeFactorisation)
+    is kernel-checked in Lean 4.36.0 and replayed with leanchecker against a standalone
+    Mathlib-only problem specification (Challenge.lean) using only [propext, Classical.choice,
+    Quot.sound] and zero sorry, complemented by nine standalone Lean 4.35.0 variational,
+    schedule, lower-bound, and linear-algebra modules (54 checks); Proposition 5.1
+    (negative dense-pooling counterexamples) remains a standalone paper proof, and
+    no human referee has yet audited the standalone problem specification or prose
+    manuscript.'
   venue: Hexagon
 - title: 'A Mellin–Barnes formula for the prime sum of log P_n((q²+1)/(q²−1)): error
     bounds and polylogarithmic operation count'
