@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-29  
-**Window:** since 2025-12 — 2348 of 5666 papers
+**Generated:** 2026-12-30  
+**Window:** since 2025-12 — 2349 of 5667 papers
 
 ## 🔥 Keyword Bursts
 
@@ -12,10 +12,10 @@
 | autonomous | 14 | 20 | 1.7× |
 | human | 58 | 86 | 1.6× |
 | evaluation | 131 | 206 | 1.5× |
-| model | 530 | 947 | 1.4× |
+| model | 531 | 948 | 1.4× |
 | scalable | 18 | 32 | 1.4× |
 | tool | 118 | 219 | 1.3× |
-| system | 353 | 689 | 1.2× |
+| system | 354 | 690 | 1.2× |
 | analysis | 249 | 514 | 1.2× |
 | dataset | 95 | 198 | 1.2× |
 | review | 48 | 100 | 1.2× |
@@ -28,7 +28,7 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `spectral-theory/brandt-pizer` | 4 | 4 | 100% |
-| `formalization/l-functions` | 19 | 19 | 100% |
+| `formalization/l-functions` | 20 | 20 | 100% |
 | `formalization/hecke` | 45 | 45 | 100% |
 | `formalization/spectral-gaps` | 1 | 1 | 100% |
 | `formalization/ramanujan` | 5 | 5 | 100% |

@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-29  
-**Corpus:** 5,666 papers across 6 categories
+**Generated:** 2026-12-30  
+**Corpus:** 5,667 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -16,10 +16,10 @@
 | 3 | RH Equivalences & Bridges | 739 |
 | 4 | Machine Learning | 735 |
 | 5 | Dynamical Systems | 260 |
-| 6 | Proof & Formalization | 106 |
+| 6 | Proof & Formalization | 107 |
 
 **Time span:** 1859–2026 (median year 2006)
-**Dominant aspects:** L-Functions & Zeta (1578), Cayley Graphs (1382), GNNs on Cayley Graphs (522)
+**Dominant aspects:** L-Functions & Zeta (1579), Cayley Graphs (1382), GNNs on Cayley Graphs (522)
 
 ---
 
@@ -27,7 +27,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Formalization | 106 | 91 | 2 | +4450% | 86% | 7.6 |
+| Formalization | 107 | 92 | 2 | +4500% | 86% | 7.7 |
 | Machine Learning | 735 | 357 | 36 | +892% | 49% | 29.8 |
 | Number Theory | 2277 | 1040 | 231 | +350% | 46% | 86.7 |
 | Spectral Theory | 1549 | 486 | 133 | +265% | 31% | 40.5 |
@@ -116,7 +116,7 @@
 
 ### Proof & Formalization (`formalization`)
 
-**Corpus size:** 106 papers
+**Corpus size:** 107 papers
 
 **Recent papers:**
 
