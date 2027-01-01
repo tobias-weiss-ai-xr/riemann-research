@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5667,
+    "total_papers": 5668,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 6,
@@ -11,13 +11,13 @@
       "empty_cells": 94
     },
     "analysis_window": {
-      "last_12m_start": "2025-12"
+      "last_12m_start": "2026-01"
     }
   },
   "by_category": {
     "dynam-systems": 260,
     "equivalences": 739,
-    "formalization": 107,
+    "formalization": 108,
     "machine-learning": 735,
     "number-theory": 2277,
     "spectral-theory": 1549
@@ -30,7 +30,7 @@
     "granville": 129,
     "hecke": 446,
     "hilbert-polya": 197,
-    "l-functions": 1579,
+    "l-functions": 1580,
     "lean-foundation": 13,
     "lean-riemann": 4,
     "ml-hecke": 163,
@@ -86,7 +86,7 @@
     "2023": 329,
     "2024": 564,
     "2025": 526,
-    "2026": 2295
+    "2026": 2296
   },
   "by_cell": {
     "number-theory/l-functions": 1559,
@@ -104,7 +104,7 @@
     "spectral-theory/ramanujan": 52,
     "machine-learning/ml-zeros": 47,
     "formalization/hecke": 45,
-    "formalization/l-functions": 20,
+    "formalization/l-functions": 21,
     "formalization/verification": 18,
     "dynam-systems/selberg-zeta": 17,
     "formalization/lean-foundation": 13,
@@ -119,23 +119,23 @@
   "emerging_themes_12m": [
     {
       "keyword": "benchmark",
-      "papers": 125
+      "papers": 124
     },
     {
       "keyword": "autonomous",
       "papers": 14
     },
     {
-      "keyword": "framework",
-      "papers": 401
-    },
-    {
       "keyword": "human",
       "papers": 58
     },
     {
+      "keyword": "framework",
+      "papers": 388
+    },
+    {
       "keyword": "evaluation",
-      "papers": 131
+      "papers": 130
     },
     {
       "keyword": "scalable",
@@ -143,87 +143,87 @@
     },
     {
       "keyword": "model",
-      "papers": 531
+      "papers": 522
     },
     {
       "keyword": "tool",
-      "papers": 118
+      "papers": 117
     },
     {
       "keyword": "system",
-      "papers": 354
+      "papers": 345
     },
     {
-      "keyword": "analysis",
-      "papers": 249
+      "keyword": "review",
+      "papers": 48
     }
   ],
   "momentum": [
     {
       "id": "formalization",
       "name": "Formalization",
-      "total": 107,
+      "total": 108,
       "recent": 92,
-      "prior": 2,
-      "growth_pct": 4500.0,
-      "recent_share": 0.86,
+      "prior": 3,
+      "growth_pct": 2966.7,
+      "recent_share": 0.852,
       "papers_per_month": 7.7,
-      "score": 4586.0
+      "score": 3051.9
     },
     {
       "id": "machine-learning",
       "name": "Machine Learning",
       "total": 735,
-      "recent": 357,
+      "recent": 355,
       "prior": 36,
-      "growth_pct": 891.7,
-      "recent_share": 0.486,
-      "papers_per_month": 29.8,
-      "score": 940.3
+      "growth_pct": 886.1,
+      "recent_share": 0.483,
+      "papers_per_month": 29.6,
+      "score": 934.4
     },
     {
       "id": "number-theory",
       "name": "Number Theory",
       "total": 2277,
-      "recent": 1040,
-      "prior": 231,
-      "growth_pct": 350.2,
-      "recent_share": 0.457,
-      "papers_per_month": 86.7,
-      "score": 395.9
+      "recent": 1010,
+      "prior": 234,
+      "growth_pct": 331.6,
+      "recent_share": 0.444,
+      "papers_per_month": 84.2,
+      "score": 376.0
     },
     {
       "id": "spectral-theory",
       "name": "Spectral Theory",
       "total": 1549,
-      "recent": 486,
-      "prior": 133,
-      "growth_pct": 265.4,
-      "recent_share": 0.314,
-      "papers_per_month": 40.5,
-      "score": 296.8
+      "recent": 476,
+      "prior": 130,
+      "growth_pct": 266.2,
+      "recent_share": 0.307,
+      "papers_per_month": 39.7,
+      "score": 296.9
     },
     {
       "id": "equivalences",
       "name": "Equivalences",
       "total": 739,
-      "recent": 297,
-      "prior": 97,
-      "growth_pct": 206.2,
-      "recent_share": 0.402,
-      "papers_per_month": 24.8,
-      "score": 246.4
+      "recent": 290,
+      "prior": 96,
+      "growth_pct": 202.1,
+      "recent_share": 0.392,
+      "papers_per_month": 24.2,
+      "score": 241.3
     },
     {
       "id": "dynam-systems",
       "name": "Dynam Systems",
       "total": 260,
-      "recent": 77,
-      "prior": 26,
-      "growth_pct": 196.2,
-      "recent_share": 0.296,
-      "papers_per_month": 6.4,
-      "score": 225.8
+      "recent": 73,
+      "prior": 27,
+      "growth_pct": 170.4,
+      "recent_share": 0.281,
+      "papers_per_month": 6.1,
+      "score": 198.5
     }
   ],
   "category_trajectory": {
@@ -305,7 +305,7 @@
       "2022": 1,
       "2023": 1,
       "2025": 3,
-      "2026": 91
+      "2026": 92
     },
     "machine-learning": {
       "2006": 1,
@@ -393,119 +393,119 @@
   "keyword_bursts": [
     {
       "keyword": "benchmark",
-      "recent": 125,
+      "recent": 124,
       "total": 169,
-      "burst_score": 1.78,
-      "recent_share": 0.0532
+      "burst_score": 1.81,
+      "recent_share": 0.054
     },
     {
       "keyword": "autonomous",
       "recent": 14,
       "total": 20,
-      "burst_score": 1.69,
-      "recent_share": 0.006
-    },
-    {
-      "keyword": "framework",
-      "recent": 401,
-      "total": 583,
-      "burst_score": 1.66,
-      "recent_share": 0.1707
+      "burst_score": 1.73,
+      "recent_share": 0.0061
     },
     {
       "keyword": "human",
       "recent": 58,
       "total": 86,
-      "burst_score": 1.63,
-      "recent_share": 0.0247
+      "burst_score": 1.66,
+      "recent_share": 0.0253
+    },
+    {
+      "keyword": "framework",
+      "recent": 388,
+      "total": 584,
+      "burst_score": 1.64,
+      "recent_share": 0.169
     },
     {
       "keyword": "evaluation",
-      "recent": 131,
+      "recent": 130,
       "total": 206,
-      "burst_score": 1.53,
-      "recent_share": 0.0558
+      "burst_score": 1.56,
+      "recent_share": 0.0566
     },
     {
       "keyword": "scalable",
       "recent": 18,
       "total": 32,
-      "burst_score": 1.36,
-      "recent_share": 0.0077
+      "burst_score": 1.39,
+      "recent_share": 0.0078
     },
     {
       "keyword": "model",
-      "recent": 531,
+      "recent": 522,
       "total": 948,
-      "burst_score": 1.35,
-      "recent_share": 0.2261
+      "burst_score": 1.36,
+      "recent_share": 0.2274
     },
     {
       "keyword": "tool",
-      "recent": 118,
+      "recent": 117,
       "total": 219,
-      "burst_score": 1.3,
-      "recent_share": 0.0502
+      "burst_score": 1.32,
+      "recent_share": 0.051
     },
     {
       "keyword": "system",
-      "recent": 354,
-      "total": 690,
-      "burst_score": 1.24,
-      "recent_share": 0.1507
-    },
-    {
-      "keyword": "analysis",
-      "recent": 249,
-      "total": 514,
-      "burst_score": 1.17,
-      "recent_share": 0.106
-    },
-    {
-      "keyword": "dataset",
-      "recent": 95,
-      "total": 198,
-      "burst_score": 1.16,
-      "recent_share": 0.0404
+      "recent": 345,
+      "total": 691,
+      "burst_score": 1.23,
+      "recent_share": 0.1503
     },
     {
       "keyword": "review",
       "recent": 48,
       "total": 100,
-      "burst_score": 1.16,
-      "recent_share": 0.0204
+      "burst_score": 1.18,
+      "recent_share": 0.0209
     },
     {
-      "keyword": "learning",
-      "recent": 193,
-      "total": 406,
-      "burst_score": 1.15,
-      "recent_share": 0.0822
+      "keyword": "analysis",
+      "recent": 245,
+      "total": 515,
+      "burst_score": 1.17,
+      "recent_share": 0.1067
+    },
+    {
+      "keyword": "dataset",
+      "recent": 94,
+      "total": 198,
+      "burst_score": 1.17,
+      "recent_share": 0.0409
     },
     {
       "keyword": "real-world",
       "recent": 37,
       "total": 78,
-      "burst_score": 1.14,
-      "recent_share": 0.0158
+      "burst_score": 1.17,
+      "recent_share": 0.0161
+    },
+    {
+      "keyword": "learning",
+      "recent": 191,
+      "total": 406,
+      "burst_score": 1.16,
+      "recent_share": 0.0832
     },
     {
       "keyword": "method",
-      "recent": 495,
+      "recent": 478,
       "total": 1112,
-      "burst_score": 1.07,
-      "recent_share": 0.2107
+      "burst_score": 1.06,
+      "recent_share": 0.2082
     }
   ],
   "source_breakdown": {
     "arxiv": 5437,
-    "doi": 211,
+    "doi": 212,
     "other": 19
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 159
+      "papers": 160
     },
     {
       "name": "MED",
@@ -610,8 +610,8 @@
     "white_space": [
       {
         "cell": "formalization/l-functions",
-        "total": 20,
-        "recent": 20,
+        "total": 21,
+        "recent": 21,
         "recent_share": 1.0
       },
       {
@@ -635,8 +635,8 @@
       {
         "cell": "formalization/lean-foundation",
         "total": 13,
-        "recent": 9,
-        "recent_share": 0.69
+        "recent": 8,
+        "recent_share": 0.62
       },
       {
         "cell": "formalization/verification",
